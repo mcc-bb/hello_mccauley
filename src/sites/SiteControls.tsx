@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useEffect, useRef, useState, useSyncExternalStore } from 'react'
 
 const navigation = [
   { label: 'mccauley', href: '/', instance: 'mccauley bair', node: '5:41' },
@@ -44,6 +44,49 @@ export function UnavailableVideo({ className, name, nodeId }: { className: strin
   return (
     <div className={`${className} grid place-items-center bg-[#faf5f0] text-center font-['DM_Mono:Regular',sans-serif] text-sm text-[#6b4d42]`} data-name={name} data-node-id={nodeId}>
       Video unavailable
+    </div>
+  )
+}
+
+const motionQuery = '(prefers-reduced-motion: reduce)'
+
+function subscribeToMotion(onChange: () => void) {
+  const preference = window.matchMedia(motionQuery)
+  preference.addEventListener('change', onChange)
+  return () => preference.removeEventListener('change', onChange)
+}
+
+export function PortfolioVideo({ className, fit = 'cover', name, nodeId, src, title }: {
+  className: string
+  fit?: 'cover' | 'fill'
+  name: string
+  nodeId: string
+  src: string
+  title: string
+}) {
+  const [failed, setFailed] = useState(false)
+  const video = useRef<HTMLVideoElement>(null)
+  const reduceMotion = useSyncExternalStore(subscribeToMotion, () => window.matchMedia(motionQuery).matches, () => false)
+
+  useEffect(() => {
+    if (reduceMotion) video.current?.pause()
+  }, [reduceMotion])
+
+  return failed ? <UnavailableVideo className={className} name={name} nodeId={nodeId} /> : (
+    <div className={className} data-name={name} data-node-id={nodeId}>
+      <video
+        ref={video}
+        className={`block size-full focus-visible:outline-2 focus-visible:outline-offset-2 ${fit === 'fill' ? 'object-fill' : 'object-cover'}`}
+        aria-label={title}
+        src={src}
+        autoPlay={!reduceMotion}
+        loop
+        muted
+        playsInline
+        controls
+        preload="metadata"
+        onError={() => setFailed(true)}
+      />
     </div>
   )
 }

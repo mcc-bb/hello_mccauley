@@ -1,5 +1,5 @@
 import { useActiveBreakpoint } from "./breakpoint";
-import { NavLinks, SiteImage, returnToTop, UnavailableVideo } from "../SiteControls";
+import { NavLinks, PortfolioVideo, SiteImage, returnToTop, UnavailableVideo } from "../SiteControls";
 const imgPinkButterfly1 = "/assets/94da57e83009c760d414bca5deb93c62be779d96.png";
 const imgUntitled21 = "/assets/da934278f7e9e7153679731fa74ebaf412490c70.png";
 const imgBlueButterfly1 = "/assets/da6c72b52a0d40b21bb5962a3612c4d02a969944.png";
@@ -15,6 +15,12 @@ const imgUntitledArtworkCopy111 = "/assets/7a75668012b72d081af1be99ec64fdb575c3c
 const imgFrame11 = "/assets/f788efccdfcdb5f54c2e083ac253352149a72a0f.png";
 const imgScreenshot20261109At115730Am1 = "/assets/9b5068f518513daa13012a94f2f5a736c0961d60.png";
 const imgForAnnabel1 = "/assets/ce2c5dbf566f81b311353e180b1d6f5aaa4b7851.png";
+
+const portfolioVideos = {
+  duck: { src: "/assets/duck-type-animation.mp4", title: "duck type animation" },
+  sesamee: { src: "/assets/sesamee.mp4", title: "sesamee" },
+  tomatoGirls: { src: "/assets/the-tomato-girls.mp4", title: "the tomato girls" },
+};
 
 function Frame2Mobile() {
   return (
@@ -69,13 +75,25 @@ function Frame2Mobile() {
   );
 }
 
+function DuckTypeMobile() {
+  return (
+    <div className="flex w-[319px] flex-col items-start gap-[15px] justify-self-center self-center" data-node-id="149:36">
+      <p className="font-['Fraunces:Light_Italic',sans-serif] font-light italic leading-[normal] text-[13px] text-black tracking-[0.09em]" style={{ fontVariationSettings: '"SOFT" 0, "WONK" 1' }}>
+        duck type animation
+      </p>
+      <PortfolioVideo {...portfolioVideos.duck} className="aspect-[4/3] w-full" name="water-duck-web 1" nodeId="149:38" />
+      <p className="font-['DM_Mono:Light',sans-serif] leading-[normal] text-[12px] text-black">{`2026 // adobe after effects`}</p>
+    </div>
+  );
+}
+
 function Frame6Mobile() {
   return (
     <div className="content-stretch flex flex-col gap-[14px] items-start justify-center justify-self-center relative self-center shrink-0" data-node-id="132:752">
       <p className="[word-break:break-word] font-['Fraunces:Light_Italic',sans-serif] font-light italic leading-[normal] relative shrink-0 text-[13px] text-black tracking-[0.09em] w-[74px]" style={{ fontVariationSettings: '"SOFT" 0, "WONK" 1' }} data-node-id="132:753">
         sesamee
       </p>
-      <UnavailableVideo className="h-[213px] relative shrink-0 w-[320px]" name="sesamee_timepiece_web_v2 1" nodeId="132:754" />
+      <PortfolioVideo {...portfolioVideos.sesamee} fit="fill" className="h-[213px] relative shrink-0 w-[320px]" name="sesamee_timepiece_web_v2 1" nodeId="132:754" />
       <div className="[word-break:break-word] font-['DM_Mono:Light',sans-serif] leading-[0] not-italic relative shrink-0 text-[12px] text-black whitespace-nowrap" data-node-id="132:755">
         <p className="leading-[normal] mb-0">{`2026 // stop motion video`}</p>
         <p className="leading-[normal]">paper, colored pencils</p>
@@ -90,7 +108,7 @@ function Frame32Mobile() {
       <p className="[word-break:break-word] font-['Fraunces:Light_Italic',sans-serif] font-light italic leading-[normal] relative shrink-0 text-[13px] text-black tracking-[0.09em] whitespace-nowrap" style={{ fontVariationSettings: '"SOFT" 0, "WONK" 1' }} data-node-id="176:50">
         the tomato girls
       </p>
-      <UnavailableVideo className="h-[213px] relative shrink-0 w-[320px]" name="sesamee_timepiece_web_v2 1" nodeId="176:51" />
+      <PortfolioVideo {...portfolioVideos.tomatoGirls} fit="fill" className="h-[213px] relative shrink-0 w-[320px]" name="sesamee_timepiece_web_v2 1" nodeId="176:51" />
       <p className="[word-break:break-word] font-['DM_Mono:Light',sans-serif] leading-[normal] not-italic relative shrink-0 text-[12px] text-black whitespace-nowrap" data-node-id="176:52">{`2026 // video, premiere pro`}</p>
     </div>
   );
@@ -272,7 +290,8 @@ function Frame9Mobile() {
 
 function Frame5Mobile() {
   return (
-    <div className="grid-cols-[minmax(0,1fr)] grid-rows-[350px_500px_620px_350px_650px_500px_500px_500px_500px_500px_500px_500px_500px_500px_500px_500px] inline-grid w-[368px] max-w-[calc(100vw-28px)] pb-[44px] pl-[clamp(0px,calc(100vw-375px),20px)] pr-[clamp(0px,calc(100vw-375px),28px)] pt-[14px] relative shrink-0 [&>div]:max-w-full [&>div>div]:max-w-full max-[347px]:[&_p]:whitespace-normal" data-node-id="132:751">
+    <div className="grid-cols-[minmax(0,1fr)] grid-rows-[350px_350px_500px_620px_350px_650px_500px_500px_500px_500px_500px_500px_500px_500px_500px_500px_500px] inline-grid w-[368px] max-w-[calc(100vw-28px)] pb-[44px] pl-[clamp(0px,calc(100vw-375px),20px)] pr-[clamp(0px,calc(100vw-375px),28px)] pt-[14px] relative shrink-0 [&>div]:max-w-full [&>div>div]:max-w-full max-[347px]:[&_p]:whitespace-normal" data-node-id="132:751">
+      <DuckTypeMobile />
       <Frame6Mobile />
       <Frame32Mobile />
       <Frame7Mobile />
@@ -313,7 +332,7 @@ function HeroSectionMobile() {
 
 function MobileMobile() {
   return (
-    <div className="bg-white content-stretch flex flex-col items-start relative size-full" data-breakpoint="true" data-breakpoint-id="node-132_740" data-height="8098" data-name="Mobile" data-node-id="132:740" data-width="447">
+    <div className="bg-white content-stretch flex flex-col items-start relative size-full" data-breakpoint="true" data-breakpoint-id="node-132_740" data-height="8448" data-name="Mobile" data-node-id="132:740" data-width="447">
       <HeroSectionMobile />
     </div>
   );
@@ -378,7 +397,7 @@ function Frame31Desktop() {
       <p className="[word-break:break-word] font-['Fraunces:Light_Italic',sans-serif] font-light italic leading-[normal] relative shrink-0 text-[13px] text-black tracking-[0.09em] w-[509px]" style={{ fontVariationSettings: '"SOFT" 0, "WONK" 1' }} data-node-id="146:25">
         duck type animation
       </p>
-      <UnavailableVideo className="h-[377px] relative shrink-0 w-[503px]" name="water-duck-web 1" nodeId="148:27" />
+      <PortfolioVideo {...portfolioVideos.duck} className="h-[377px] relative shrink-0 w-[503px]" name="water-duck-web 1" nodeId="148:27" />
       <p className="[word-break:break-word] font-['DM_Mono:Light',sans-serif] leading-[normal] not-italic relative shrink-0 text-[12px] text-black w-[509px]" data-node-id="146:36">{`2026 // adobe after effects`}</p>
     </div>
   );
@@ -390,7 +409,7 @@ function Frame6Desktop() {
       <p className="[word-break:break-word] font-['Fraunces:Light_Italic',sans-serif] font-light italic leading-[normal] relative shrink-0 text-[13px] text-black tracking-[0.09em] w-[74px]" style={{ fontVariationSettings: '"SOFT" 0, "WONK" 1' }} data-node-id="60:882">
         sesamee
       </p>
-      <UnavailableVideo className="h-[366px] relative shrink-0 w-[557px]" name="sesamee_timepiece_web_v2 1" nodeId="60:848" />
+      <PortfolioVideo {...portfolioVideos.sesamee} fit="fill" className="h-[366px] relative shrink-0 w-[557px]" name="sesamee_timepiece_web_v2 1" nodeId="60:848" />
       <div className="[word-break:break-word] font-['DM_Mono:Light',sans-serif] leading-[0] not-italic relative shrink-0 text-[12px] text-black whitespace-nowrap" data-node-id="60:1030">
         <p className="leading-[normal] mb-0">{`2026 // stop motion video`}</p>
         <p className="leading-[normal]">paper, colored pencils</p>
@@ -405,7 +424,7 @@ function Frame32Desktop() {
       <p className="[word-break:break-word] font-['Fraunces:Light_Italic',sans-serif] font-light italic leading-[normal] relative shrink-0 text-[13px] text-black tracking-[0.09em] whitespace-nowrap" style={{ fontVariationSettings: '"SOFT" 0, "WONK" 1' }} data-node-id="176:46">
         the tomato girls
       </p>
-      <UnavailableVideo className="h-[366px] relative shrink-0 w-[557px]" name="sesamee_timepiece_web_v2 1" nodeId="176:47" />
+      <PortfolioVideo {...portfolioVideos.tomatoGirls} fit="fill" className="h-[366px] relative shrink-0 w-[557px]" name="sesamee_timepiece_web_v2 1" nodeId="176:47" />
       <p className="[word-break:break-word] font-['DM_Mono:Light',sans-serif] leading-[normal] not-italic relative shrink-0 text-[12px] text-black whitespace-nowrap" data-node-id="176:48">{`2026 // video, premiere pro`}</p>
     </div>
   );
