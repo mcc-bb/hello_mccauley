@@ -15,7 +15,7 @@ const imgForAnnabel1 = "/assets/ce2c5dbf566f81b311353e180b1d6f5aaa4b7851.png";
 
 const portfolioVideos = {
   duck: { src: "/assets/duck-type-animation.mp4", title: "duck type animation" },
-  sesamee: { src: "/assets/sesamee.mp4", title: "sesamee" },
+  sesamee: { src: "/assets/sesamee-mobile-crop.mp4", title: "sesamee" },
   tomatoGirls: { src: "/assets/the-tomato-girls.mp4", title: "the tomato girls" },
 };
 
@@ -90,7 +90,7 @@ function Frame6Mobile() {
       <p className="[word-break:break-word] font-['Fraunces:Light_Italic',sans-serif] font-light italic leading-[normal] relative shrink-0 text-[13px] text-black tracking-[0.09em] w-[74px]" style={{ fontVariationSettings: '"SOFT" 0, "WONK" 1' }} data-node-id="132:753">
         sesamee
       </p>
-      <PortfolioVideo {...portfolioVideos.sesamee} src="/assets/sesamee-mobile-crop.mp4" fit="fill" className="h-[213px] relative shrink-0 w-[320px] bg-white" name="sesamee_timepiece_web_v2 1" nodeId="132:754" />
+      <PortfolioVideo {...portfolioVideos.sesamee} fit="fill" className="h-[213px] relative shrink-0 w-[320px] bg-white" name="sesamee_timepiece_web_v2 1" nodeId="132:754" />
       <div className="[word-break:break-word] font-['DM_Mono:Light',sans-serif] leading-[0] not-italic relative shrink-0 text-[12px] text-black whitespace-nowrap" data-node-id="132:755">
         <p className="leading-[normal]">paper, colored pencils</p>
       </div>
