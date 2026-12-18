@@ -12,7 +12,6 @@ const imgImg67171 = "/assets/3688606299681b66756e069fe0096264108c439a.png";
 const imgFloralSesamee1 = "/assets/457f1a4ad021beea4091a571aed838ee212caeab.png";
 const imgMeAndSoffffff51 = "/assets/838702e4830da586505da63126a7914d401918a7.png";
 const imgUntitledArtworkCopy111 = "/assets/7a75668012b72d081af1be99ec64fdb575c3c5b7.png";
-const imgScreenshot20261109At115730Am1 = "/assets/9b5068f518513daa13012a94f2f5a736c0961d60.png";
 const imgForAnnabel1 = "/assets/ce2c5dbf566f81b311353e180b1d6f5aaa4b7851.png";
 
 const portfolioVideos = {
@@ -213,20 +212,6 @@ function Frame20Mobile() {
   );
 }
 
-function Frame19Mobile() {
-  return (
-    <div className="content-stretch flex flex-col gap-[11px] items-start justify-center justify-self-center overflow-clip relative self-center shrink-0 w-[313px]" data-node-id="132:800">
-      <p className="[word-break:break-word] font-['Fraunces:Light_Italic',sans-serif] font-light italic leading-[normal] min-w-full relative shrink-0 text-[13px] text-black tracking-[0.09em] w-[min-content]" style={{ fontVariationSettings: '"SOFT" 0, "WONK" 1' }} data-node-id="132:801">
-        touching butterflies
-      </p>
-      <div className="aspect-[1554/1008] relative shrink-0 w-full" data-name="Screenshot 2026-11-09 at 11.57.30 AM 1" data-node-id="132:802">
-        <SiteImage alt="Touching butterflies" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgScreenshot20261109At115730Am1} />
-      </div>
-      <p className="[word-break:break-word] font-['DM_Mono:Light',sans-serif] leading-[normal] not-italic relative shrink-0 text-[12px] text-black whitespace-nowrap" data-node-id="132:803">{`2025 // watercolor, acrylic`}</p>
-    </div>
-  );
-}
-
 function Frame9Mobile() {
   return (
     <div className="content-stretch flex flex-col gap-[10px] items-start justify-self-center relative self-center shrink-0" data-node-id="132:809">
@@ -254,7 +239,6 @@ function Frame5Mobile() {
       <Frame29Mobile />
       <Frame8Mobile />
       <Frame20Mobile />
-      <Frame19Mobile />
       <Frame9Mobile />
     </div>
   );
@@ -462,20 +446,6 @@ function Frame8Desktop() {
   );
 }
 
-function Frame19Desktop() {
-  return (
-    <div className="content-stretch flex flex-col gap-[11px] items-start justify-center justify-self-stretch overflow-clip relative self-center shrink-0" data-node-id="112:67">
-      <p className="[word-break:break-word] font-['Fraunces:Light_Italic',sans-serif] font-light italic leading-[normal] min-w-full relative shrink-0 text-[13px] text-black tracking-[0.09em] w-[min-content]" style={{ fontVariationSettings: '"SOFT" 0, "WONK" 1' }} data-node-id="112:69">
-        touching butterflies
-      </p>
-      <div className="aspect-[1554/1008] relative shrink-0 w-full" data-name="Screenshot 2026-11-09 at 11.57.30 AM 1" data-node-id="73:1229">
-        <SiteImage alt="Touching butterflies" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgScreenshot20261109At115730Am1} />
-      </div>
-      <p className="[word-break:break-word] font-['DM_Mono:Light',sans-serif] leading-[normal] not-italic relative shrink-0 text-[12px] text-black whitespace-nowrap" data-node-id="112:77">{`2025 // watercolor, acrylic`}</p>
-    </div>
-  );
-}
-
 function Frame9Desktop() {
   return (
     <div className="content-stretch flex flex-col gap-[10px] items-start justify-self-center relative self-center shrink-0" data-node-id="63:1074">
@@ -491,7 +461,7 @@ function Frame9Desktop() {
 }
 
 const desktopProjectColumns = [
-  { id: "left", projects: [Frame31Desktop, Frame32Desktop, Frame7Desktop, Frame28Desktop, Frame8Desktop, Frame19Desktop] },
+  { id: "left", projects: [Frame31Desktop, Frame32Desktop, Frame7Desktop, Frame28Desktop, Frame8Desktop] },
   { id: "right", projects: [Frame6Desktop, Frame10Desktop, Frame27Desktop, Frame29Desktop, Frame9Desktop] },
 ];
 
