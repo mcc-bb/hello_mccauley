@@ -164,11 +164,6 @@ function Frame28Mobile() {
       <p className="[word-break:break-word] font-['Fraunces:Light_Italic',sans-serif] font-light italic leading-[normal] min-w-full relative shrink-0 text-[13px] text-black tracking-[0.09em] w-[min-content]" style={{ fontVariationSettings: '"SOFT" 0, "WONK" 1' }} data-node-id="132:769">
         angel kitties
       </p>
-      <div className="h-[316px] relative shrink-0 w-[308px]" data-name="IMG_6717 1" data-node-id="132:770">
-        <div className="absolute inset-0 overflow-hidden pointer-events-none">
-          <SiteImage alt="Angel kitties" className="absolute h-[110%] left-0 max-w-none top-[-10.07%] w-full" src={imgImg67171} />
-        </div>
-      </div>
       <p className="[word-break:break-word] font-['DM_Mono:Light',sans-serif] leading-[normal] not-italic relative shrink-0 text-[12px] text-black whitespace-nowrap" data-node-id="132:771">{`2025 // pen, paper`}</p>
     </div>
   );
