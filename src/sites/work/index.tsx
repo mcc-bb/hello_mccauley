@@ -462,17 +462,20 @@ function Frame9Desktop() {
 
 const desktopProjectColumns = [
   { id: "left", projects: [Frame31Desktop, Frame32Desktop, Frame7Desktop, Frame28Desktop, Frame29Desktop] },
-  { id: "right", projects: [Frame6Desktop, Frame10Desktop, Frame27Desktop, Frame9Desktop, Frame8Desktop] },
+  { id: "right", projects: [Frame6Desktop, Frame10Desktop, Frame27Desktop, Frame9Desktop] },
 ];
 
 function Frame5Desktop() {
   return (
-    <div className="grid w-full shrink-0 grid-cols-[repeat(2,minmax(0,1fr))] items-start gap-x-[41px] pl-[43px] pr-[50px] pt-[28px]" data-node-id="60:1028">
+    <div className="grid w-full shrink-0 grid-cols-[repeat(2,minmax(0,1fr))] items-start gap-x-[41px] gap-y-[50px] pl-[43px] pr-[50px] pt-[28px]" data-node-id="60:1028">
       {desktopProjectColumns.map(({ id, projects }) => (
         <div key={id} className="grid min-w-0 grid-cols-[minmax(0,1fr)] gap-y-[50px] [&>div]:max-w-full [&>div>*]:max-w-full max-[1280px]:[&>div>p]:whitespace-normal">
           {projects.map((Project) => <Project key={Project.name} />)}
         </div>
       ))}
+      <div className="col-span-2 grid min-w-0">
+        <Frame8Desktop />
+      </div>
     </div>
   );
 }
