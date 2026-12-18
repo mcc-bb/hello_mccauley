@@ -220,20 +220,9 @@ function Frame20Mobile() {
   );
 }
 
-function Frame11Mobile() {
-  return (
-    <div className="h-[248px] mb-[-5px] relative shrink-0 w-[309px]" data-node-id="132:798">
-      <div className="absolute inset-0 overflow-hidden pointer-events-none">
-        <SiteImage alt="You can have your cake and eat it too but that makes you annoying" className="absolute h-[196.8%] left-[-11.07%] max-w-none top-[-48.21%] w-[115.07%]" src={imgFrame11} />
-      </div>
-    </div>
-  );
-}
-
 function Frame15Mobile() {
   return (
     <div className="content-stretch flex flex-col items-start justify-self-center relative self-center shrink-0" data-node-id="132:796">
-      <Frame11Mobile />
       <div className="[word-break:break-word] font-['DM_Mono:Light',sans-serif] leading-[0] not-italic relative shrink-0 text-[12px] text-black whitespace-nowrap" data-node-id="132:799">
         <p className="leading-[normal] mb-0">{`2025 // character`}</p>
         <p className="leading-[normal]">pen, paper</p>
