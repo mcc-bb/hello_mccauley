@@ -95,7 +95,6 @@ function Frame6Mobile() {
       </p>
       <PortfolioVideo {...portfolioVideos.sesamee} fit="fill" className="h-[213px] relative shrink-0 w-[320px]" name="sesamee_timepiece_web_v2 1" nodeId="132:754" />
       <div className="[word-break:break-word] font-['DM_Mono:Light',sans-serif] leading-[0] not-italic relative shrink-0 text-[12px] text-black whitespace-nowrap" data-node-id="132:755">
-        <p className="leading-[normal] mb-0">{`2026 // stop motion video`}</p>
         <p className="leading-[normal]">paper, colored pencils</p>
       </div>
     </div>
@@ -219,7 +218,6 @@ function Frame15Mobile() {
   return (
     <div className="content-stretch flex flex-col items-start justify-self-center relative self-center shrink-0" data-node-id="132:796">
       <div className="[word-break:break-word] font-['DM_Mono:Light',sans-serif] leading-[0] not-italic relative shrink-0 text-[12px] text-black whitespace-nowrap" data-node-id="132:799">
-        <p className="leading-[normal] mb-0">{`2025 // character`}</p>
         <p className="leading-[normal]">pen, paper</p>
       </div>
     </div>
@@ -256,7 +254,7 @@ function Frame9Mobile() {
 
 function Frame5Mobile() {
   return (
-    <div className="grid-cols-[minmax(0,1fr)] auto-rows-auto inline-grid gap-y-6 w-[368px] max-w-[calc(100vw-28px)] pl-[clamp(0px,calc(100vw-375px),20px)] pr-[clamp(0px,calc(100vw-375px),28px)] pt-[14px] relative shrink-0 [&>div]:max-w-full [&>div>div]:max-w-full max-[347px]:[&_p]:whitespace-normal" data-node-id="132:751">
+    <div className="grid-cols-[minmax(0,1fr)] auto-rows-auto inline-grid gap-x-0 gap-y-[13px] w-[368px] max-w-[calc(100vw-28px)] pl-[clamp(0px,calc(100vw-375px),20px)] pr-[clamp(0px,calc(100vw-375px),28px)] pt-[14px] relative shrink-0 [&>div]:max-w-full [&>div>div]:max-w-full max-[347px]:[&_p]:whitespace-normal" data-node-id="132:751">
       <DuckTypeMobile />
       <Frame6Mobile />
       <Frame32Mobile />
