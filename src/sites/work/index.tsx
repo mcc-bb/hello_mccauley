@@ -8,7 +8,6 @@ const imgRedButterfly1 = "/assets/7badd0d611bb7b2dc02dd5fd79dc31f40080fcda.png";
 const imgDressGirlButterfly1 = "/assets/04d46ac51d31c2e4fc2d3098b7d6eb4560f41573.png";
 const imgHomeForSummer2ISeeTheGreenFlash1 = "/assets/aaec431b4570461ce7d1458c825501c2fe7a824a.png";
 const imgScreenshot20261110At12452Am1 = "/assets/97ec6c815e2758b8f7fe86082348a48ebe515566.png";
-const imgImg67171 = "/assets/3688606299681b66756e069fe0096264108c439a.png";
 const imgFloralSesamee1 = "/assets/457f1a4ad021beea4091a571aed838ee212caeab.png";
 const imgMeAndSoffffff51 = "/assets/838702e4830da586505da63126a7914d401918a7.png";
 const imgUntitledArtworkCopy111 = "/assets/7a75668012b72d081af1be99ec64fdb575c3c5b7.png";
@@ -155,17 +154,6 @@ function Frame27Mobile() {
   );
 }
 
-function Frame28Mobile() {
-  return (
-    <div className="content-stretch flex flex-col items-start justify-self-center overflow-clip relative self-center shrink-0" data-node-id="132:768">
-      <p className="[word-break:break-word] font-['Fraunces:Light_Italic',sans-serif] font-light italic leading-[normal] min-w-full relative shrink-0 text-[13px] text-black tracking-[0.09em] w-[min-content]" style={{ fontVariationSettings: '"SOFT" 0, "WONK" 1' }} data-node-id="132:769">
-        angel kitties
-      </p>
-      <p className="[word-break:break-word] font-['DM_Mono:Light',sans-serif] leading-[normal] not-italic relative shrink-0 text-[12px] text-black whitespace-nowrap" data-node-id="132:771">{`2025 // pen, paper`}</p>
-    </div>
-  );
-}
-
 function Frame29Mobile() {
   return (
     <div className="content-stretch flex flex-col gap-[6px] items-start justify-self-center overflow-clip px-px relative self-center shrink-0" data-node-id="132:776">
@@ -235,7 +223,6 @@ function Frame5Mobile() {
       <Frame7Mobile />
       <Frame10Mobile />
       <Frame27Mobile />
-      <Frame28Mobile />
       <Frame29Mobile />
       <Frame8Mobile />
       <Frame20Mobile />
@@ -400,22 +387,6 @@ function Frame27Desktop() {
   );
 }
 
-function Frame28Desktop() {
-  return (
-    <div className="content-stretch flex flex-col items-start justify-self-center overflow-clip relative self-center shrink-0" data-node-id="117:631">
-      <p className="[word-break:break-word] font-['Fraunces:Light_Italic',sans-serif] font-light italic leading-[normal] min-w-full relative shrink-0 text-[13px] text-black tracking-[0.09em] w-[min-content]" style={{ fontVariationSettings: '"SOFT" 0, "WONK" 1' }} data-node-id="117:633">
-        angel kitties
-      </p>
-      <div className="aspect-[481/494] relative shrink-0 w-[481px]" data-name="IMG_6717 1" data-node-id="117:629">
-        <div className="absolute inset-0 overflow-hidden pointer-events-none">
-          <SiteImage alt="Angel kitties" className="absolute h-[110%] left-0 max-w-none top-[-10.07%] w-full" src={imgImg67171} />
-        </div>
-      </div>
-      <p className="[word-break:break-word] font-['DM_Mono:Light',sans-serif] leading-[normal] not-italic relative shrink-0 text-[12px] text-black whitespace-nowrap" data-node-id="117:637">{`2025 // pen, paper`}</p>
-    </div>
-  );
-}
-
 function Frame29Desktop() {
   return (
     <div className="content-stretch flex flex-col gap-[6px] items-start justify-self-center overflow-clip px-px relative self-center shrink-0" data-node-id="124:700">
@@ -461,7 +432,7 @@ function Frame9Desktop() {
 }
 
 const desktopProjectColumns = [
-  { id: "left", projects: [Frame31Desktop, Frame32Desktop, Frame7Desktop, Frame28Desktop, Frame29Desktop] },
+  { id: "left", projects: [Frame31Desktop, Frame32Desktop, Frame7Desktop, Frame29Desktop] },
   { id: "right", projects: [Frame6Desktop, Frame10Desktop, Frame27Desktop, Frame9Desktop] },
 ];
 
