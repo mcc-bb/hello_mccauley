@@ -104,7 +104,7 @@ function HeroSectionMobile() {
         <div className="flex min-w-0 flex-col items-start gap-2">
           <div className="flex h-[29.384px] w-[85.678px] items-center justify-center pointer-events-none" data-node-id="132:844">
             <div className="flex-none rotate-[-7.91deg]">
-              <p className="[word-break:break-word] font-['Fraunces:Light_Italic',sans-serif] font-light italic leading-[normal] relative text-[15px] text-black tracking-[0.07em] whitespace-nowrap" style={{ fontVariationSettings: '"SOFT" 0, "WONK" 1' }}>
+              <p className="[word-break:break-word] font-['Fraunces:Light_Italic',sans-serif] font-light italic leading-[normal] relative translate-y-2 text-[15px] text-black tracking-[0.07em] whitespace-nowrap" style={{ fontVariationSettings: '"SOFT" 0, "WONK" 1' }}>
                 contact me!
               </p>
             </div>
