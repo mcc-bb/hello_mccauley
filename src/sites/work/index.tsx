@@ -233,9 +233,6 @@ function Frame11Mobile() {
 function Frame15Mobile() {
   return (
     <div className="content-stretch flex flex-col items-start justify-self-center relative self-center shrink-0" data-node-id="132:796">
-      <p className="[word-break:break-word] font-['Fraunces:Light_Italic',sans-serif] font-light h-[51px] italic leading-[normal] mb-[-5px] relative shrink-0 text-[13px] text-black tracking-[0.09em] w-[317px]" style={{ fontVariationSettings: '"SOFT" 0, "WONK" 1' }} data-node-id="132:797">
-        you can have your cake and eat it too but that makes you annoying
-      </p>
       <Frame11Mobile />
       <div className="[word-break:break-word] font-['DM_Mono:Light',sans-serif] leading-[0] not-italic relative shrink-0 text-[12px] text-black whitespace-nowrap" data-node-id="132:799">
         <p className="leading-[normal] mb-0">{`2025 // character`}</p>
@@ -275,7 +272,7 @@ function Frame9Mobile() {
 
 function Frame5Mobile() {
   return (
-    <div className="grid-cols-[minmax(0,1fr)] grid-rows-[350px_350px_500px_620px_350px_650px_repeat(7,500px)] inline-grid w-[368px] max-w-[calc(100vw-28px)] pl-[clamp(0px,calc(100vw-375px),20px)] pr-[clamp(0px,calc(100vw-375px),28px)] pt-[14px] relative shrink-0 [&>div]:max-w-full [&>div>div]:max-w-full max-[347px]:[&_p]:whitespace-normal" data-node-id="132:751">
+    <div className="grid-cols-[minmax(0,1fr)] grid-rows-[350px_350px_500px_620px_350px_650px_repeat(7,500px)] inline-grid gap-0 w-[368px] max-w-[calc(100vw-28px)] pl-[clamp(0px,calc(100vw-375px),20px)] pr-[clamp(0px,calc(100vw-375px),28px)] pt-[14px] relative shrink-0 [&>div]:max-w-full [&>div>div]:max-w-full max-[347px]:[&_p]:whitespace-normal" data-node-id="132:751">
       <DuckTypeMobile />
       <Frame6Mobile />
       <Frame32Mobile />
