@@ -79,7 +79,7 @@ function Frame23Mobile() {
 
 function Frame24Mobile2() {
   return (
-    <div className="content-stretch mx-4 my-1 flex shrink-0 flex-col items-center justify-start px-[15px] relative" data-node-id="169:25">
+    <div className="content-stretch my-1 flex shrink-0 flex-col items-center justify-start relative sm:mx-4 sm:px-[15px]" data-node-id="169:25">
       <p className="[word-break:break-word] font-['DM_Mono:Regular',sans-serif] leading-[normal] not-italic relative shrink-0 text-[15px] text-black w-full max-w-[38ch]" data-node-id="169:26">{`hi, i'm mccauley — a designer and illustrator in brooklyn, currently getting my mfa in communications design at pratt. i make playful, handmade work across type, motion, illustration and collage, usually with a little bit of weirdness and a lot of color.`}</p>
     </div>
   );
@@ -87,20 +87,18 @@ function Frame24Mobile2() {
 
 function Frame24Mobile1() {
   return (
-    <div className="-translate-x-1/2 absolute bottom-[462px] content-stretch flex flex-col h-[120px] items-start left-1/2 w-[319px] max-w-[calc(100%-40px)]" data-node-id="169:24">
+    <div className="min-w-0" data-node-id="169:24">
       <Frame24Mobile2 />
     </div>
   );
 }
 
-function HeroSectionMobile() {
+function AboutHero({ desktop = false }: { desktop?: boolean }) {
   return (
-    <div className="bg-[#fffefc] flex min-h-[max(791px,100dvh)] w-full shrink-0 flex-col items-center overflow-clip px-[28px] py-[20px] relative" data-name="Hero Section" data-node-id="132:838">
-      <Frame2Mobile />
-      <div className="grid w-full max-w-[760px] flex-1 grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)] items-center gap-[clamp(16px,5vw,64px)] py-10 pb-[74px]">
-        <div className="min-w-0 [&>div]:static [&>div]:h-auto [&>div]:w-full [&>div]:max-w-none [&>div]:translate-x-0">
-          <Frame24Mobile1 />
-        </div>
+    <div className="bg-[#fffefc] flex min-h-[max(791px,100dvh)] w-full shrink-0 flex-col items-center overflow-clip px-[28px] py-[20px] relative" data-name="Hero Section" data-node-id={desktop ? "60:174" : "132:838"}>
+      {desktop ? <Frame2Desktop /> : <Frame2Mobile />}
+      <div className="grid w-full max-w-[360px] flex-1 grid-cols-1 content-center items-center gap-10 pt-10 pb-[74px] sm:max-w-[760px] sm:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)] sm:gap-[clamp(16px,5vw,64px)]">
+        <Frame24Mobile1 />
         <div className="flex min-w-0 flex-col items-start gap-2">
           <div className="flex h-[29.384px] w-[85.678px] items-center justify-center pointer-events-none" data-node-id="132:844">
             <div className="flex-none rotate-[-7.91deg]">
@@ -119,45 +117,7 @@ function HeroSectionMobile() {
 function MobileMobile() {
   return (
     <div className="bg-white content-stretch flex flex-col items-start relative min-h-[791px] w-full" data-breakpoint="true" data-breakpoint-id="node-132_837" data-height="791" data-name="Mobile" data-node-id="132:837" data-width="375">
-      <HeroSectionMobile />
-    </div>
-  );
-}
-
-function Frame24Desktop() {
-  return (
-    <div className="[word-break:break-word] content-stretch flex flex-col font-['DM_Mono:Regular',sans-serif] gap-[4px] items-start leading-[0] not-italic relative shrink-0 text-[15px] text-black whitespace-nowrap" data-node-id="114:149">
-      <a className="block relative shrink-0" href="mailto:hello.mccauley@gmail.com" target="_self" data-node-id="67:1164">
-        <p className="[text-underline-position:from-font] cursor-pointer decoration-from-font decoration-solid leading-[normal] underline">hello.mccauley@gmail.com</p>
-      </a>
-      <a className="block cursor-pointer relative shrink-0" href="https://www.linkedin.com/in/mccauley-bair" target="_self" data-node-id="114:105">
-        <p className="[text-underline-position:from-font] decoration-from-font decoration-solid leading-[normal] mb-0 underline">www.linkedin.com/in/mccauley-bair</p>
-        <p className="[text-underline-position:from-font] decoration-from-font decoration-solid leading-[normal]">​</p>
-      </a>
-    </div>
-  );
-}
-
-function Frame23Desktop() {
-  return (
-    <div className="-translate-x-1/2 absolute bottom-[322px] content-stretch flex flex-col h-[118px] items-start left-[calc(50%+0.5px)]" data-node-id="114:143">
-      <Frame24Desktop />
-    </div>
-  );
-}
-
-function Frame24Desktop2() {
-  return (
-    <div className="content-stretch flex flex-col items-start relative shrink-0" data-node-id="169:29">
-      <p className="[word-break:break-word] font-['DM_Mono:Regular',sans-serif] leading-[normal] not-italic relative shrink-0 text-[15px] text-black w-[300px]" data-node-id="169:30">{`hi, i'm mccauley — a designer and illustrator in brooklyn, currently getting my mfa in communications design at pratt. i make playful, handmade work across type, motion, illustration and collage, usually with a little bit of weirdness and a lot of color.`}</p>
-    </div>
-  );
-}
-
-function Frame24Desktop1() {
-  return (
-    <div className="-translate-x-1/2 absolute bottom-[582px] content-stretch flex flex-col h-[120px] items-start left-1/2" data-node-id="169:28">
-      <Frame24Desktop2 />
+      <AboutHero />
     </div>
   );
 }
@@ -215,27 +175,10 @@ function Frame2Desktop() {
   );
 }
 
-function HeroSectionDesktop() {
-  return (
-    <div className="bg-[#fffefc] content-stretch flex flex-col h-[765px] items-start justify-between overflow-clip px-[28px] py-[20px] relative shrink-0 w-full" data-name="Hero Section" data-node-id="60:174">
-      <Frame23Desktop />
-      <Frame24Desktop1 />
-      <Frame2Desktop />
-      <div className="absolute bottom-[479px] flex h-[29.384px] items-center justify-center left-[calc(50%-11px)] translate-y-full w-[85.678px] pointer-events-none" data-node-id="67:1158">
-        <div className="flex-none rotate-[-7.91deg]">
-          <p className="[word-break:break-word] font-['Fraunces:Light_Italic',sans-serif] font-light italic leading-[normal] relative text-[15px] text-black tracking-[0.07em] whitespace-nowrap" style={{ fontVariationSettings: '"SOFT" 0, "WONK" 1' }}>
-            contact me!
-          </p>
-        </div>
-      </div>
-    </div>
-  );
-}
-
 function DesktopDesktop() {
   return (
     <div className="bg-white content-stretch flex flex-col items-start relative min-h-[791px] w-full" data-breakpoint="true" data-breakpoint-id="node-60_171" data-height="791" data-name="Desktop" data-node-id="60:171" data-width="1280">
-      <HeroSectionDesktop />
+      <AboutHero desktop />
     </div>
   );
 }
