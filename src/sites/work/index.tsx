@@ -515,21 +515,19 @@ function Frame9Desktop() {
   );
 }
 
+const desktopProjectColumns = [
+  { id: "left", projects: [Frame31Desktop, Frame32Desktop, Frame7Desktop, Frame28Desktop, Frame8Desktop, Frame19Desktop] },
+  { id: "right", projects: [Frame6Desktop, Frame10Desktop, Frame27Desktop, Frame29Desktop, Frame20Desktop, Frame9Desktop] },
+];
+
 function Frame5Desktop() {
   return (
-    <div className="gap-x-[41px] gap-y-[50px] grid grid-cols-[repeat(2,minmax(0,1fr))] grid-rows-[466px_468px_573px_561px_557px_521.742px] overflow-clip pl-[43px] pr-[50px] pt-[28px] relative shrink-0 w-full max-[1280px]:grid-rows-[repeat(6,auto)] max-[1280px]:[&>div]:max-w-full max-[1280px]:[&>div>*]:max-w-full max-[1280px]:[&>div>p]:whitespace-normal" data-node-id="60:1028">
-      <Frame31Desktop />
-      <Frame6Desktop />
-      <Frame32Desktop />
-      <Frame10Desktop />
-      <Frame7Desktop />
-      <Frame27Desktop />
-      <Frame28Desktop />
-      <Frame29Desktop />
-      <Frame8Desktop />
-      <Frame20Desktop />
-      <Frame19Desktop />
-      <Frame9Desktop />
+    <div className="grid w-full shrink-0 grid-cols-[repeat(2,minmax(0,1fr))] items-start gap-x-[41px] pl-[43px] pr-[50px] pt-[28px]" data-node-id="60:1028">
+      {desktopProjectColumns.map(({ id, projects }) => (
+        <div key={id} className="grid min-w-0 grid-cols-[minmax(0,1fr)] gap-y-[50px] [&>div]:max-w-full [&>div>*]:max-w-full max-[1280px]:[&>div>p]:whitespace-normal">
+          {projects.map((Project) => <Project key={Project.name} />)}
+        </div>
+      ))}
     </div>
   );
 }
