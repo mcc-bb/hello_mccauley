@@ -75,7 +75,7 @@ function Frame24Mobile() {
 
 function Frame23Mobile() {
   return (
-    <div className="-translate-x-1/2 absolute bottom-[202px] content-stretch flex flex-col h-[119px] items-start left-1/2 w-[319px] max-w-[calc(100%-40px)]" data-node-id="132:839">
+    <div className="min-w-0 [&_a]:grid [&_a]:min-h-11 [&_a]:max-w-full [&_a]:content-center" data-node-id="132:839">
       <Frame24Mobile />
     </div>
   );
@@ -84,7 +84,7 @@ function Frame23Mobile() {
 function Frame24Mobile2() {
   return (
     <div className="content-stretch flex flex-col items-start relative shrink-0" data-node-id="169:25">
-      <p className="[word-break:break-word] font-['DM_Mono:Regular',sans-serif] leading-[normal] not-italic relative shrink-0 text-[15px] text-black w-[300px] max-w-[calc(100vw-40px)]" data-node-id="169:26">{`hi, i'm mccauley — a designer and illustrator in brooklyn, currently getting my mfa in communications design at pratt. i make playful, handmade work across type, motion, illustration and collage, usually with a little bit of weirdness and a lot of color.`}</p>
+      <p className="[word-break:break-word] font-['DM_Mono:Regular',sans-serif] leading-[normal] not-italic relative shrink-0 text-[15px] text-black w-full max-w-[38ch]" data-node-id="169:26">{`hi, i'm mccauley — a designer and illustrator in brooklyn, currently getting my mfa in communications design at pratt. i make playful, handmade work across type, motion, illustration and collage, usually with a little bit of weirdness and a lot of color.`}</p>
     </div>
   );
 }
@@ -99,15 +99,21 @@ function Frame24Mobile1() {
 
 function HeroSectionMobile() {
   return (
-    <div className="bg-[#fffefc] content-stretch flex flex-col h-[791px] items-center justify-between overflow-clip px-[28px] py-[20px] relative shrink-0 w-full" data-name="Hero Section" data-node-id="132:838">
+    <div className="bg-[#fffefc] flex min-h-[max(791px,100dvh)] w-full shrink-0 flex-col items-center overflow-clip px-[28px] py-[20px] relative" data-name="Hero Section" data-node-id="132:838">
       <Frame2Mobile />
-      <Frame23Mobile />
-      <Frame24Mobile1 />
-      <div className="absolute bottom-[361px] flex h-[29.384px] items-center justify-center left-[max(18px,calc(50%-161.5px))] translate-y-full w-[85.678px] pointer-events-none" data-node-id="132:844">
-        <div className="flex-none rotate-[-7.91deg]">
-          <p className="[word-break:break-word] font-['Fraunces:Light_Italic',sans-serif] font-light italic leading-[normal] relative text-[15px] text-black tracking-[0.07em] whitespace-nowrap" style={{ fontVariationSettings: '"SOFT" 0, "WONK" 1' }}>
-            contact me!
-          </p>
+      <div className="grid w-full max-w-[760px] flex-1 grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)] items-center gap-[clamp(16px,5vw,64px)] py-10 pb-[74px]">
+        <div className="min-w-0 [&>div]:static [&>div]:h-auto [&>div]:w-full [&>div]:max-w-none [&>div]:translate-x-0">
+          <Frame24Mobile1 />
+        </div>
+        <div className="flex min-w-0 flex-col items-start gap-2">
+          <div className="flex h-[29.384px] w-[85.678px] items-center justify-center pointer-events-none" data-node-id="132:844">
+            <div className="flex-none rotate-[-7.91deg]">
+              <p className="[word-break:break-word] font-['Fraunces:Light_Italic',sans-serif] font-light italic leading-[normal] relative text-[15px] text-black tracking-[0.07em] whitespace-nowrap" style={{ fontVariationSettings: '"SOFT" 0, "WONK" 1' }}>
+                contact me!
+              </p>
+            </div>
+          </div>
+          <Frame23Mobile />
         </div>
       </div>
     </div>
