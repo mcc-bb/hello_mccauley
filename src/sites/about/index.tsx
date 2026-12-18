@@ -65,10 +65,6 @@ function Frame24Mobile() {
       <a className="block relative shrink-0" href="mailto:hello.mccauley@gmail.com" target="_self" data-node-id="132:842">
         <p className="[text-underline-position:from-font] cursor-pointer decoration-from-font decoration-solid leading-[normal] underline">hello.mccauley@gmail.com</p>
       </a>
-      <a className="block cursor-pointer relative shrink-0" href="https://www.linkedin.com/in/mccauley-bair" target="_self" data-node-id="132:843">
-        <p className="[text-underline-position:from-font] decoration-from-font decoration-solid leading-[normal] mb-0 underline">www.linkedin.com/in/mccauley-bair</p>
-        <p className="[text-underline-position:from-font] decoration-from-font decoration-solid leading-[normal]">​</p>
-      </a>
     </div>
   );
 }
@@ -83,7 +79,7 @@ function Frame23Mobile() {
 
 function Frame24Mobile2() {
   return (
-    <div className="content-stretch flex flex-col items-start relative shrink-0" data-node-id="169:25">
+    <div className="content-stretch mx-4 my-1 flex shrink-0 flex-col items-center justify-start px-[15px] relative" data-node-id="169:25">
       <p className="[word-break:break-word] font-['DM_Mono:Regular',sans-serif] leading-[normal] not-italic relative shrink-0 text-[15px] text-black w-full max-w-[38ch]" data-node-id="169:26">{`hi, i'm mccauley — a designer and illustrator in brooklyn, currently getting my mfa in communications design at pratt. i make playful, handmade work across type, motion, illustration and collage, usually with a little bit of weirdness and a lot of color.`}</p>
     </div>
   );
