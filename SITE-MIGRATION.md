@@ -19,7 +19,7 @@ The export provided no playable video files. The follow-up attachments restored 
 | duck type animation | `148:27`, `149:38` | Restored; the card is now shown on mobile as requested |
 | sesamee | `60:848`, `132:754` | Restored |
 | the tomato girls | `176:47`, `176:51` | Restored |
-| ladybugs dream | `77:29`, `132:774` | Still missing (`489ef578f3d2ad1e42b7045ba1e93d08a1646258`); the slot shows “Video unavailable” |
+| ladybugs dream | `77:29`, `132:774` | Removed from the gallery on desktop and mobile |
 
 The export also omitted `7783f53d177add071485cf0604a8c77e8de2c055` and `97f433b0572a4c80b554e16366bc1c84dd94da84`, which occur only in hidden projects.
 

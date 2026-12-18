@@ -1,5 +1,5 @@
 import { useActiveBreakpoint } from "./breakpoint";
-import { NavLinks, PortfolioVideo, SiteImage, returnToTop, UnavailableVideo } from "../SiteControls";
+import { NavLinks, PortfolioVideo, SiteImage, returnToTop } from "../SiteControls";
 const imgPinkButterfly1 = "/assets/94da57e83009c760d414bca5deb93c62be779d96.png";
 const imgUntitled21 = "/assets/da934278f7e9e7153679731fa74ebaf412490c70.png";
 const imgBlueButterfly1 = "/assets/da6c72b52a0d40b21bb5962a3612c4d02a969944.png";
@@ -174,21 +174,6 @@ function Frame28Mobile() {
   );
 }
 
-function Frame18Mobile() {
-  return (
-    <div className="content-stretch flex flex-col gap-[11px] items-start justify-self-center overflow-clip relative self-center shrink-0" data-node-id="132:772">
-      <p className="[word-break:break-word] font-['Fraunces:Light_Italic',sans-serif] font-light italic leading-[normal] min-w-full relative shrink-0 text-[13px] text-black tracking-[0.09em] w-[min-content]" style={{ fontVariationSettings: '"SOFT" 0, "WONK" 1' }} data-node-id="132:773">
-        ladybugs dream
-      </p>
-      <UnavailableVideo className="h-[202px] relative shrink-0 w-[313px]" name="ladybug dream 1" nodeId="132:774" />
-      <div className="[word-break:break-word] font-['DM_Mono:Light',sans-serif] leading-[0] not-italic relative shrink-0 text-[12px] text-black whitespace-nowrap" data-node-id="132:775">
-        <p className="leading-[normal] mb-0">{`2026 // stop motion`}</p>
-        <p className="leading-[normal]">procreate dreams</p>
-      </div>
-    </div>
-  );
-}
-
 function Frame29Mobile() {
   return (
     <div className="content-stretch flex flex-col gap-[6px] items-start justify-self-center overflow-clip px-px relative self-center shrink-0" data-node-id="132:776">
@@ -290,7 +275,7 @@ function Frame9Mobile() {
 
 function Frame5Mobile() {
   return (
-    <div className="grid-cols-[minmax(0,1fr)] grid-rows-[350px_350px_500px_620px_350px_650px_repeat(8,500px)] inline-grid w-[368px] max-w-[calc(100vw-28px)] pl-[clamp(0px,calc(100vw-375px),20px)] pr-[clamp(0px,calc(100vw-375px),28px)] pt-[14px] relative shrink-0 [&>div]:max-w-full [&>div>div]:max-w-full max-[347px]:[&_p]:whitespace-normal" data-node-id="132:751">
+    <div className="grid-cols-[minmax(0,1fr)] grid-rows-[350px_350px_500px_620px_350px_650px_repeat(7,500px)] inline-grid w-[368px] max-w-[calc(100vw-28px)] pl-[clamp(0px,calc(100vw-375px),20px)] pr-[clamp(0px,calc(100vw-375px),28px)] pt-[14px] relative shrink-0 [&>div]:max-w-full [&>div>div]:max-w-full max-[347px]:[&_p]:whitespace-normal" data-node-id="132:751">
       <DuckTypeMobile />
       <Frame6Mobile />
       <Frame32Mobile />
@@ -298,7 +283,6 @@ function Frame5Mobile() {
       <Frame10Mobile />
       <Frame27Mobile />
       <Frame28Mobile />
-      <Frame18Mobile />
       <Frame29Mobile />
       <Frame8Mobile />
       <Frame20Mobile />
@@ -490,21 +474,6 @@ function Frame28Desktop() {
   );
 }
 
-function Frame18Desktop() {
-  return (
-    <div className="content-stretch flex flex-col gap-[11px] items-start justify-self-center overflow-clip relative self-center shrink-0" data-node-id="112:57">
-      <p className="[word-break:break-word] font-['Fraunces:Light_Italic',sans-serif] font-light italic leading-[normal] min-w-full relative shrink-0 text-[13px] text-black tracking-[0.09em] w-[min-content]" style={{ fontVariationSettings: '"SOFT" 0, "WONK" 1' }} data-node-id="112:63">
-        ladybugs dream
-      </p>
-      <UnavailableVideo className="aspect-[540/348] relative shrink-0 w-[540px]" name="ladybug dream 1" nodeId="77:29" />
-      <div className="[word-break:break-word] font-['DM_Mono:Light',sans-serif] leading-[0] not-italic relative shrink-0 text-[12px] text-black whitespace-nowrap" data-node-id="112:59">
-        <p className="leading-[normal] mb-0">{`2026 // stop motion`}</p>
-        <p className="leading-[normal]">procreate dreams</p>
-      </div>
-    </div>
-  );
-}
-
 function Frame29Desktop() {
   return (
     <div className="content-stretch flex flex-col gap-[6px] items-start justify-self-center overflow-clip px-px relative self-center shrink-0" data-node-id="124:700">
@@ -606,7 +575,7 @@ function Frame9Desktop() {
 
 function Frame5Desktop() {
   return (
-    <div className="gap-x-[41px] gap-y-[50px] grid grid-cols-[repeat(2,minmax(0,1fr))] grid-rows-[466px_468px_573px_526px_561px_557px_521.742px] overflow-clip pl-[43px] pr-[50px] pt-[28px] relative shrink-0 w-full max-[1280px]:grid-rows-[repeat(7,auto)] max-[1280px]:[&>div]:max-w-full max-[1280px]:[&>div>*]:max-w-full max-[1280px]:[&>div>p]:whitespace-normal" data-node-id="60:1028">
+    <div className="gap-x-[41px] gap-y-[50px] grid grid-cols-[repeat(2,minmax(0,1fr))] grid-rows-[466px_468px_573px_561px_557px_408px_521.742px] overflow-clip pl-[43px] pr-[50px] pt-[28px] relative shrink-0 w-full max-[1280px]:grid-rows-[repeat(7,auto)] max-[1280px]:[&>div]:max-w-full max-[1280px]:[&>div>*]:max-w-full max-[1280px]:[&>div>p]:whitespace-normal" data-node-id="60:1028">
       <Frame31Desktop />
       <Frame6Desktop />
       <Frame32Desktop />
@@ -614,7 +583,6 @@ function Frame5Desktop() {
       <Frame7Desktop />
       <Frame27Desktop />
       <Frame28Desktop />
-      <Frame18Desktop />
       <Frame29Desktop />
       <Frame8Desktop />
       <Frame20Desktop />
