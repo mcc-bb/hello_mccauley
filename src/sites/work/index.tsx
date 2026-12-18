@@ -461,8 +461,8 @@ function Frame9Desktop() {
 }
 
 const desktopProjectColumns = [
-  { id: "left", projects: [Frame31Desktop, Frame32Desktop, Frame7Desktop, Frame28Desktop, Frame8Desktop] },
-  { id: "right", projects: [Frame6Desktop, Frame10Desktop, Frame27Desktop, Frame29Desktop, Frame9Desktop] },
+  { id: "left", projects: [Frame31Desktop, Frame32Desktop, Frame7Desktop, Frame28Desktop, Frame29Desktop] },
+  { id: "right", projects: [Frame6Desktop, Frame10Desktop, Frame27Desktop, Frame9Desktop, Frame8Desktop] },
 ];
 
 function Frame5Desktop() {
