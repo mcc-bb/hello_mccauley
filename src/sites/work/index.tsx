@@ -397,7 +397,7 @@ function Frame31Desktop() {
       <p className="[word-break:break-word] font-['Fraunces:Light_Italic',sans-serif] font-light italic leading-[normal] relative shrink-0 text-[13px] text-black tracking-[0.09em] w-[509px]" style={{ fontVariationSettings: '"SOFT" 0, "WONK" 1' }} data-node-id="146:25">
         duck type animation
       </p>
-      <PortfolioVideo {...portfolioVideos.duck} className="h-[377px] relative shrink-0 w-[503px]" name="water-duck-web 1" nodeId="148:27" />
+      <PortfolioVideo {...portfolioVideos.duck} className="aspect-[503/377] relative shrink-0 w-[503px]" name="water-duck-web 1" nodeId="148:27" />
       <p className="[word-break:break-word] font-['DM_Mono:Light',sans-serif] leading-[normal] not-italic relative shrink-0 text-[12px] text-black w-[509px]" data-node-id="146:36">{`2026 // adobe after effects`}</p>
     </div>
   );
@@ -409,7 +409,7 @@ function Frame6Desktop() {
       <p className="[word-break:break-word] font-['Fraunces:Light_Italic',sans-serif] font-light italic leading-[normal] relative shrink-0 text-[13px] text-black tracking-[0.09em] w-[74px]" style={{ fontVariationSettings: '"SOFT" 0, "WONK" 1' }} data-node-id="60:882">
         sesamee
       </p>
-      <PortfolioVideo {...portfolioVideos.sesamee} fit="fill" className="h-[366px] relative shrink-0 w-[557px]" name="sesamee_timepiece_web_v2 1" nodeId="60:848" />
+      <PortfolioVideo {...portfolioVideos.sesamee} fit="fill" className="aspect-[557/366] relative shrink-0 w-[557px]" name="sesamee_timepiece_web_v2 1" nodeId="60:848" />
       <div className="[word-break:break-word] font-['DM_Mono:Light',sans-serif] leading-[0] not-italic relative shrink-0 text-[12px] text-black whitespace-nowrap" data-node-id="60:1030">
         <p className="leading-[normal] mb-0">{`2026 // stop motion video`}</p>
         <p className="leading-[normal]">paper, colored pencils</p>
@@ -424,7 +424,7 @@ function Frame32Desktop() {
       <p className="[word-break:break-word] font-['Fraunces:Light_Italic',sans-serif] font-light italic leading-[normal] relative shrink-0 text-[13px] text-black tracking-[0.09em] whitespace-nowrap" style={{ fontVariationSettings: '"SOFT" 0, "WONK" 1' }} data-node-id="176:46">
         the tomato girls
       </p>
-      <PortfolioVideo {...portfolioVideos.tomatoGirls} fit="fill" className="h-[366px] relative shrink-0 w-[557px]" name="sesamee_timepiece_web_v2 1" nodeId="176:47" />
+      <PortfolioVideo {...portfolioVideos.tomatoGirls} fit="fill" className="aspect-[557/366] relative shrink-0 w-[557px]" name="sesamee_timepiece_web_v2 1" nodeId="176:47" />
       <p className="[word-break:break-word] font-['DM_Mono:Light',sans-serif] leading-[normal] not-italic relative shrink-0 text-[12px] text-black whitespace-nowrap" data-node-id="176:48">{`2026 // video, premiere pro`}</p>
     </div>
   );
@@ -436,7 +436,7 @@ function Frame10Desktop() {
       <p className="[word-break:break-word] font-['Fraunces:Light_Italic',sans-serif] font-light italic leading-[normal] relative shrink-0 text-[13px] text-black tracking-[0.09em] whitespace-nowrap" style={{ fontVariationSettings: '"SOFT" 0, "WONK" 1' }} data-node-id="64:1088">
         home for the summer, i see the green flash
       </p>
-      <div className="h-[408px] relative shrink-0 w-[513px]" data-name="home for summer 2 , i see the green flash 1" data-node-id="73:1231">
+      <div className="aspect-[513/408] relative shrink-0 w-[513px]" data-name="home for summer 2 , i see the green flash 1" data-node-id="73:1231">
         <SiteImage alt="Home for the summer, I see the green flash" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgHomeForSummer2ISeeTheGreenFlash1} />
       </div>
       <p className="[word-break:break-word] font-['DM_Mono:Light',sans-serif] leading-[normal] not-italic relative shrink-0 text-[12px] text-black whitespace-nowrap" data-node-id="63:1082">{`2025 // pastels`}</p>
@@ -450,7 +450,7 @@ function Frame7Desktop() {
       <p className="[word-break:break-word] font-['Fraunces:Light_Italic',sans-serif] font-light italic leading-[normal] min-w-full relative shrink-0 text-[13px] text-black tracking-[0.09em] w-[min-content]" style={{ fontVariationSettings: '"SOFT" 0, "WONK" 1' }} data-node-id="60:1044">
         queen
       </p>
-      <div className="h-[465px] relative shrink-0 w-[361px]" data-name="dress girl butterfly 1" data-node-id="60:1040">
+      <div className="aspect-[361/465] relative shrink-0 w-[361px]" data-name="dress girl butterfly 1" data-node-id="60:1040">
         <div className="absolute inset-0 overflow-hidden pointer-events-none">
           <SiteImage alt="Queen, a collage of a crowned figure surrounded by butterflies" className="absolute h-[108.39%] left-0 max-w-none top-[-4.1%] w-[99.72%]" src={imgDressGirlButterfly1} />
         </div>
@@ -466,7 +466,7 @@ function Frame27Desktop() {
       <p className="[word-break:break-word] font-['Fraunces:Light_Italic',sans-serif] font-light italic leading-[normal] min-w-full relative shrink-0 text-[13px] text-black tracking-[0.09em] w-[min-content]" style={{ fontVariationSettings: '"SOFT" 0, "WONK" 1' }} data-node-id="115:621">
         phantom of the opera silent film poster
       </p>
-      <div className="h-[531px] relative shrink-0 w-[353px]" data-name="Screenshot 2026-11-10 at 1.24.52 AM 1" data-node-id="115:617">
+      <div className="aspect-[353/531] relative shrink-0 w-[353px]" data-name="Screenshot 2026-11-10 at 1.24.52 AM 1" data-node-id="115:617">
         <SiteImage alt="Phantom of the Opera silent film poster" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgScreenshot20261110At12452Am1} />
       </div>
       <p className="[word-break:break-word] font-['DM_Mono:Light',sans-serif] leading-[normal] min-w-full not-italic relative shrink-0 text-[12px] text-black w-[min-content]" data-node-id="115:625">{`2026 // mixed media`}</p>
@@ -480,7 +480,7 @@ function Frame28Desktop() {
       <p className="[word-break:break-word] font-['Fraunces:Light_Italic',sans-serif] font-light italic leading-[normal] min-w-full relative shrink-0 text-[13px] text-black tracking-[0.09em] w-[min-content]" style={{ fontVariationSettings: '"SOFT" 0, "WONK" 1' }} data-node-id="117:633">
         angel kitties
       </p>
-      <div className="h-[494px] relative shrink-0 w-[481px]" data-name="IMG_6717 1" data-node-id="117:629">
+      <div className="aspect-[481/494] relative shrink-0 w-[481px]" data-name="IMG_6717 1" data-node-id="117:629">
         <div className="absolute inset-0 overflow-hidden pointer-events-none">
           <SiteImage alt="Angel kitties" className="absolute h-[110%] left-0 max-w-none top-[-10.07%] w-full" src={imgImg67171} />
         </div>
@@ -496,7 +496,7 @@ function Frame18Desktop() {
       <p className="[word-break:break-word] font-['Fraunces:Light_Italic',sans-serif] font-light italic leading-[normal] min-w-full relative shrink-0 text-[13px] text-black tracking-[0.09em] w-[min-content]" style={{ fontVariationSettings: '"SOFT" 0, "WONK" 1' }} data-node-id="112:63">
         ladybugs dream
       </p>
-      <UnavailableVideo className="h-[348px] relative shrink-0 w-[540px]" name="ladybug dream 1" nodeId="77:29" />
+      <UnavailableVideo className="aspect-[540/348] relative shrink-0 w-[540px]" name="ladybug dream 1" nodeId="77:29" />
       <div className="[word-break:break-word] font-['DM_Mono:Light',sans-serif] leading-[0] not-italic relative shrink-0 text-[12px] text-black whitespace-nowrap" data-node-id="112:59">
         <p className="leading-[normal] mb-0">{`2026 // stop motion`}</p>
         <p className="leading-[normal]">procreate dreams</p>
@@ -511,7 +511,7 @@ function Frame29Desktop() {
       <p className="[word-break:break-word] font-['Fraunces:Light_Italic',sans-serif] font-light italic leading-[normal] min-w-full relative shrink-0 text-[13px] text-black tracking-[0.09em] w-[min-content]" style={{ fontVariationSettings: '"SOFT" 0, "WONK" 1' }} data-node-id="124:702">
         brooklyn arts poster design
       </p>
-      <div className="h-[517px] relative shrink-0 w-[388px]" data-name="floral sesamee 1" data-node-id="124:698">
+      <div className="aspect-[388/517] relative shrink-0 w-[388px]" data-name="floral sesamee 1" data-node-id="124:698">
         <SiteImage alt="Brooklyn arts poster design" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgFloralSesamee1} />
       </div>
       <p className="[word-break:break-word] font-['DM_Mono:Light',sans-serif] leading-[normal] min-w-full not-italic relative shrink-0 text-[12px] text-black w-[min-content]" data-node-id="124:706">{`2026 // mixed media`}</p>
@@ -525,7 +525,7 @@ function Frame8Desktop() {
       <p className="[word-break:break-word] font-['Fraunces:Light_Italic',sans-serif] font-light italic leading-[normal] relative shrink-0 text-[13px] text-black tracking-[0.09em] whitespace-nowrap" style={{ fontVariationSettings: '"SOFT" 0, "WONK" 1' }} data-node-id="60:1056">
         girls
       </p>
-      <div className="h-[357px] relative shrink-0 w-[519px]" data-name="me and soffffff-5 1" data-node-id="60:1054">
+      <div className="aspect-[519/357] relative shrink-0 w-[519px]" data-name="me and soffffff-5 1" data-node-id="60:1054">
         <div className="absolute inset-0 overflow-hidden pointer-events-none">
           <SiteImage alt="Girls" className="absolute h-full left-[-0.03%] max-w-none top-[-0.02%] w-[104.35%]" src={imgMeAndSoffffff51} />
         </div>
@@ -541,7 +541,7 @@ function Frame20Desktop() {
       <p className="[word-break:break-word] font-['Fraunces:Light_Italic',sans-serif] font-light italic leading-[normal] min-w-full relative shrink-0 text-[13px] text-black tracking-[0.09em] w-[min-content]" style={{ fontVariationSettings: '"SOFT" 0, "WONK" 1' }} data-node-id="113:83">
         ladybug book cover design
       </p>
-      <div className="h-[509px] relative shrink-0 w-[390px]" data-name="Untitled_Artwork copy 11 1" data-node-id="76:13">
+      <div className="aspect-[390/509] relative shrink-0 w-[390px]" data-name="Untitled_Artwork copy 11 1" data-node-id="76:13">
         <div className="absolute inset-0 overflow-hidden pointer-events-none">
           <SiteImage alt="Ladybug book cover design" className="absolute h-[121.52%] left-[-4.95%] max-w-none top-[-10.5%] w-[111.79%]" src={imgUntitledArtworkCopy111} />
         </div>
@@ -553,7 +553,7 @@ function Frame20Desktop() {
 
 function Frame11Desktop() {
   return (
-    <div className="h-[332px] relative shrink-0 w-[426px]" data-node-id="65:1106">
+    <div className="aspect-[426/332] relative shrink-0 w-[426px]" data-node-id="65:1106">
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
         <SiteImage alt="You can have your cake and eat it too but that makes you annoying" className="absolute h-[196.8%] left-[-11.07%] max-w-none top-[-48.21%] w-[115.07%]" src={imgFrame11} />
       </div>
@@ -596,7 +596,7 @@ function Frame9Desktop() {
       <p className="[word-break:break-word] font-['Fraunces:Light_Italic',sans-serif] font-light italic leading-[normal] relative shrink-0 text-[13px] text-black tracking-[0.09em] whitespace-nowrap" style={{ fontVariationSettings: '"SOFT" 0, "WONK" 1' }} data-node-id="63:1068">
         for annabel
       </p>
-      <div className="h-[469.742px] relative shrink-0 w-[377px]" data-name="for annabel 1" data-node-id="63:1066">
+      <div className="aspect-[377/469.742] relative shrink-0 w-[377px]" data-name="for annabel 1" data-node-id="63:1066">
         <SiteImage alt="For Annabel" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgForAnnabel1} />
       </div>
       <p className="[word-break:break-word] font-['DM_Mono:Light',sans-serif] leading-[normal] not-italic relative shrink-0 text-[12px] text-black whitespace-nowrap" data-node-id="63:1076">{`2025 // pen, watercolor`}</p>
@@ -606,7 +606,7 @@ function Frame9Desktop() {
 
 function Frame5Desktop() {
   return (
-    <div className="gap-x-[41px] gap-y-[50px] grid grid-cols-[repeat(2,minmax(0,1fr))] grid-rows-[466px_468px_573px_526px_561px_557px_521.742px_476.876px_476.876px] overflow-clip pb-[44px] pl-[43px] pr-[50px] pt-[28px] relative shrink-0 w-full" data-node-id="60:1028">
+    <div className="gap-x-[41px] gap-y-[50px] grid grid-cols-[repeat(2,minmax(0,1fr))] grid-rows-[466px_468px_573px_526px_561px_557px_521.742px_476.876px_476.876px] overflow-clip pb-[44px] pl-[43px] pr-[50px] pt-[28px] relative shrink-0 w-full max-[1280px]:grid-rows-[repeat(7,auto)_476.876px_476.876px] max-[1280px]:[&>div]:max-w-full max-[1280px]:[&>div>*]:max-w-full max-[1280px]:[&>div>p]:whitespace-normal" data-node-id="60:1028">
       <Frame31Desktop />
       <Frame6Desktop />
       <Frame32Desktop />
@@ -656,7 +656,7 @@ function DesktopDesktop() {
 
 function Desktop() {
   const { width } = useActiveBreakpoint();
-  if (width < 1280) {
+  if (width < 900) {
     return <MobileMobile />;
   }
   return <DesktopDesktop />;
