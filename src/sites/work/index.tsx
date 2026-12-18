@@ -12,7 +12,6 @@ const imgImg67171 = "/assets/3688606299681b66756e069fe0096264108c439a.png";
 const imgFloralSesamee1 = "/assets/457f1a4ad021beea4091a571aed838ee212caeab.png";
 const imgMeAndSoffffff51 = "/assets/838702e4830da586505da63126a7914d401918a7.png";
 const imgUntitledArtworkCopy111 = "/assets/7a75668012b72d081af1be99ec64fdb575c3c5b7.png";
-const imgFrame11 = "/assets/f788efccdfcdb5f54c2e083ac253352149a72a0f.png";
 const imgScreenshot20261109At115730Am1 = "/assets/9b5068f518513daa13012a94f2f5a736c0961d60.png";
 const imgForAnnabel1 = "/assets/ce2c5dbf566f81b311353e180b1d6f5aaa4b7851.png";
 
@@ -214,16 +213,6 @@ function Frame20Mobile() {
   );
 }
 
-function Frame15Mobile() {
-  return (
-    <div className="content-stretch flex flex-col items-start justify-self-center relative self-center shrink-0" data-node-id="132:796">
-      <div className="[word-break:break-word] font-['DM_Mono:Light',sans-serif] leading-[0] not-italic relative shrink-0 text-[12px] text-black whitespace-nowrap" data-node-id="132:799">
-        <p className="leading-[normal]">pen, paper</p>
-      </div>
-    </div>
-  );
-}
-
 function Frame19Mobile() {
   return (
     <div className="content-stretch flex flex-col gap-[11px] items-start justify-center justify-self-center overflow-clip relative self-center shrink-0 w-[313px]" data-node-id="132:800">
@@ -265,7 +254,6 @@ function Frame5Mobile() {
       <Frame29Mobile />
       <Frame8Mobile />
       <Frame20Mobile />
-      <Frame15Mobile />
       <Frame19Mobile />
       <Frame9Mobile />
     </div>
@@ -499,31 +487,6 @@ function Frame20Desktop() {
   );
 }
 
-function Frame11Desktop() {
-  return (
-    <div className="aspect-[426/332] relative shrink-0 w-[426px]" data-node-id="65:1106">
-      <div className="absolute inset-0 overflow-hidden pointer-events-none">
-        <SiteImage alt="You can have your cake and eat it too but that makes you annoying" className="absolute h-[196.8%] left-[-11.07%] max-w-none top-[-48.21%] w-[115.07%]" src={imgFrame11} />
-      </div>
-    </div>
-  );
-}
-
-function Frame15Desktop() {
-  return (
-    <div className="content-stretch flex flex-col gap-[10px] items-start justify-self-center relative self-center shrink-0" data-node-id="72:1195">
-      <p className="[word-break:break-word] font-['Fraunces:Light_Italic',sans-serif] font-light italic leading-[normal] relative shrink-0 text-[13px] text-black tracking-[0.09em] whitespace-nowrap" style={{ fontVariationSettings: '"SOFT" 0, "WONK" 1' }} data-node-id="72:1191">
-        you can have your cake and eat it too but that makes you annoying
-      </p>
-      <Frame11Desktop />
-      <div className="[word-break:break-word] font-['DM_Mono:Light',sans-serif] leading-[0] min-w-full not-italic relative shrink-0 text-[12px] text-black w-[min-content]" data-node-id="72:1197">
-        <p className="leading-[normal] mb-0">{`2025 // character`}</p>
-        <p className="leading-[normal]">pen, paper</p>
-      </div>
-    </div>
-  );
-}
-
 function Frame19Desktop() {
   return (
     <div className="content-stretch flex flex-col gap-[11px] items-start justify-center justify-self-stretch overflow-clip relative self-center shrink-0" data-node-id="112:67">
@@ -554,7 +517,7 @@ function Frame9Desktop() {
 
 function Frame5Desktop() {
   return (
-    <div className="gap-x-[41px] gap-y-[50px] grid grid-cols-[repeat(2,minmax(0,1fr))] grid-rows-[466px_468px_573px_561px_557px_408px_521.742px] overflow-clip pl-[43px] pr-[50px] pt-[28px] relative shrink-0 w-full max-[1280px]:grid-rows-[repeat(7,auto)] max-[1280px]:[&>div]:max-w-full max-[1280px]:[&>div>*]:max-w-full max-[1280px]:[&>div>p]:whitespace-normal" data-node-id="60:1028">
+    <div className="gap-x-[41px] gap-y-[50px] grid grid-cols-[repeat(2,minmax(0,1fr))] grid-rows-[466px_468px_573px_561px_557px_521.742px] overflow-clip pl-[43px] pr-[50px] pt-[28px] relative shrink-0 w-full max-[1280px]:grid-rows-[repeat(6,auto)] max-[1280px]:[&>div]:max-w-full max-[1280px]:[&>div>*]:max-w-full max-[1280px]:[&>div>p]:whitespace-normal" data-node-id="60:1028">
       <Frame31Desktop />
       <Frame6Desktop />
       <Frame32Desktop />
@@ -565,7 +528,6 @@ function Frame5Desktop() {
       <Frame29Desktop />
       <Frame8Desktop />
       <Frame20Desktop />
-      <Frame15Desktop />
       <Frame19Desktop />
       <Frame9Desktop />
     </div>
