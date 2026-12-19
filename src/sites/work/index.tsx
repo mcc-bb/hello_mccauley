@@ -220,7 +220,7 @@ function WebAndInteractive({ compactPreview = false }: { compactPreview?: boolea
       <h1 id="web-interactive" className="border-b border-[#e6cfc9] pb-3 text-left font-['DM_Mono:Regular',monospace] text-xs tracking-[0.09em] text-[#a13a31]">
         web &amp; interactive
       </h1>
-      <article className={`mx-auto grid items-center gap-5 py-5 ${compactPreview ? "max-w-[740px] grid-cols-[minmax(0,380px)_minmax(0,1fr)] gap-x-10" : "max-w-[480px]"}`}>
+      <article className={`mx-auto grid items-center gap-5 pt-[28px] pb-5 ${compactPreview ? "max-w-[740px] grid-cols-[minmax(0,380px)_minmax(0,1fr)] gap-x-10" : "max-w-[480px]"}`}>
         <div className="overflow-hidden rounded-lg border border-[#e6cfc9]">
           <div className={`flex items-center bg-[#f9eee9] text-[#793a32] ${compactPreview ? "gap-2 px-2 py-1 text-xs" : "gap-3 px-3 py-2 text-sm"}`}>
             <span aria-hidden="true" className="flex shrink-0 gap-1">
@@ -263,7 +263,7 @@ function SelectedWork({ desktop = false }: { desktop?: boolean }) {
 
 function Frame5Mobile() {
   return (
-    <div className="grid-cols-[minmax(0,1fr)] auto-rows-auto inline-grid gap-x-0 gap-y-[13px] w-[368px] max-w-[calc(100vw-28px)] pl-[clamp(0px,calc(100vw-375px),20px)] pr-[clamp(0px,calc(100vw-375px),28px)] pt-[14px] relative shrink-0 [&>div]:max-w-full [&>div>div]:max-w-full max-[347px]:[&_p]:whitespace-normal" data-node-id="132:751">
+    <div className="grid-cols-[minmax(0,1fr)] auto-rows-auto inline-grid gap-x-0 gap-y-[13px] w-[368px] max-w-[calc(100vw-28px)] pl-[clamp(0px,calc(100vw-375px),20px)] pr-[clamp(0px,calc(100vw-375px),28px)] pt-[28px] relative shrink-0 [&>div]:max-w-full [&>div>div]:max-w-full max-[347px]:[&_p]:whitespace-normal" data-node-id="132:751">
       <DuckTypeMobile />
       <Frame6Mobile />
       <Frame32Mobile />
