@@ -228,21 +228,24 @@ function WebAndInteractive() {
               <span className="size-1.5 rounded-full bg-current" />
               <span className="size-1.5 rounded-full bg-current" />
             </span>
-            <span className="min-w-0 break-all font-['DM_Mono:Regular',monospace] text-sm">hellomccauley.com</span>
+            <span className="min-w-0 break-all font-['DM_Mono:Regular',monospace] text-sm">mcc-bb.github.io</span>
           </div>
-          <div className="relative h-[clamp(148px,27vw,220px)]">
-            <SiteImage alt="Collage of a crowned figure with butterflies from the portfolio homepage" className="absolute inset-0 size-full object-contain p-3" src={imgDressGirlButterfly1} />
+          <div className="grid h-[clamp(148px,27vw,220px)] place-items-center bg-[#f5f0e9] text-[#372922]">
+            <div aria-hidden="true" className="grid justify-items-center gap-2 font-['DM_Mono:Regular',monospace]">
+              <pre className="text-xl leading-none">{`   . ~ .\n /  o o  \\\n(    ^    )\n \\  ---  /\n   ' - '`}</pre>
+              <span className="text-sm">small poems, strange portraits.</span>
+            </div>
           </div>
         </div>
         <div className="max-w-[38ch]">
           <h2 className="font-['Fraunces:Light_Italic',serif] text-2xl font-light italic text-black">
-            hello mccauley
+            typographic haiku anthology
           </h2>
           <p className="mt-2 font-['DM_Mono:Regular',monospace] text-sm leading-relaxed text-black">
-            you’re here! a responsive portfolio for my type, illustration, motion, and collage work.
+            a living anthology of three-line poems, each translated into a portrait made of keyboard marks.
           </p>
-          <a href="/" className="mt-1 inline-flex min-h-11 items-center gap-2 font-['DM_Mono:Regular',monospace] text-sm text-[#a13a31] underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-4">
-            visit the homepage <span aria-hidden="true">→</span>
+          <a href="https://mcc-bb.github.io/typographic-haiku-anthology/" className="mt-1 inline-flex min-h-11 items-center gap-2 font-['DM_Mono:Regular',monospace] text-sm text-[#a13a31] underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-4">
+            explore the anthology <span aria-hidden="true">↗</span>
           </a>
         </div>
       </article>
