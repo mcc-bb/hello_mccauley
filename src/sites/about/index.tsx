@@ -79,7 +79,7 @@ function Frame23Mobile() {
 
 function Frame24Mobile2() {
   return (
-    <div className="content-stretch my-1 flex shrink-0 flex-col items-center justify-start relative" data-node-id="169:25">
+    <div className="content-stretch my-1 flex shrink-0 flex-col items-center justify-start relative sm:mx-4 sm:px-[15px]" data-node-id="169:25">
       <p className="[word-break:break-word] font-['DM_Mono:Regular',sans-serif] leading-[normal] not-italic relative shrink-0 text-[15px] text-black w-full max-w-[38ch]" data-node-id="169:26">{`hi, i'm mccauley — a designer and illustrator in brooklyn, currently getting my mfa in communications design at pratt. i make playful, handmade work across type, motion, illustration, and collage.`}</p>
     </div>
   );
@@ -95,9 +95,9 @@ function Frame24Mobile1() {
 
 function AboutHero({ desktop = false }: { desktop?: boolean }) {
   return (
-    <div className="bg-[#fffefc] flex min-h-[max(791px,100dvh)] w-full shrink-0 flex-col items-center overflow-clip px-[28px] py-[20px] relative" data-name="Hero Section" data-node-id={desktop ? "60:174" : "132:838"}>
+    <div className="bg-[#fffefc] flex min-h-[max(791px,100dvh)] w-full shrink-0 flex-col items-center overflow-clip px-[28px] py-[20px] relative sm:grid sm:min-h-dvh sm:grid-rows-[minmax(min-content,1fr)_auto_minmax(0,1fr)] sm:items-start sm:justify-items-center" data-name="Hero Section" data-node-id={desktop ? "60:174" : "132:838"}>
       {desktop ? <Frame2Desktop /> : <Frame2Mobile />}
-      <div className="grid w-full max-w-[360px] flex-1 grid-cols-1 content-center items-center gap-10 pt-10 pb-[74px] sm:w-fit sm:max-w-full sm:grid-cols-[minmax(0,342px)_minmax(0,max-content)] sm:gap-[clamp(16px,5vw,64px)]">
+      <div className="grid w-full max-w-[360px] flex-1 grid-cols-1 content-center items-center gap-10 pt-10 pb-[74px] sm:max-w-[760px] sm:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)] sm:gap-[clamp(16px,5vw,64px)] sm:py-0">
         <Frame24Mobile1 />
         <div className="flex min-w-0 flex-col items-start gap-2">
           <div className="flex h-[29.384px] w-[85.678px] items-center justify-center pointer-events-none" data-node-id="132:844">
@@ -116,7 +116,7 @@ function AboutHero({ desktop = false }: { desktop?: boolean }) {
 
 function MobileMobile() {
   return (
-    <div className="bg-white content-stretch flex flex-col items-start relative min-h-[791px] w-full" data-breakpoint="true" data-breakpoint-id="node-132_837" data-height="791" data-name="Mobile" data-node-id="132:837" data-width="375">
+    <div className="bg-white content-stretch flex flex-col items-start relative min-h-[791px] w-full sm:min-h-0" data-breakpoint="true" data-breakpoint-id="node-132_837" data-height="791" data-name="Mobile" data-node-id="132:837" data-width="375">
       <AboutHero />
     </div>
   );
@@ -177,7 +177,7 @@ function Frame2Desktop() {
 
 function DesktopDesktop() {
   return (
-    <div className="bg-white content-stretch flex flex-col items-start relative min-h-[791px] w-full" data-breakpoint="true" data-breakpoint-id="node-60_171" data-height="791" data-name="Desktop" data-node-id="60:171" data-width="1280">
+    <div className="bg-white content-stretch flex flex-col items-start relative w-full" data-breakpoint="true" data-breakpoint-id="node-60_171" data-height="791" data-name="Desktop" data-node-id="60:171" data-width="1280">
       <AboutHero desktop />
     </div>
   );
