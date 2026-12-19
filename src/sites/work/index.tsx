@@ -222,13 +222,13 @@ function WebAndInteractive({ compactPreview = false }: { compactPreview?: boolea
       </h1>
       <article className={`grid items-center gap-5 border-y border-[#e6cfc9] py-5 ${compactPreview ? "grid-cols-[minmax(0,340px)_minmax(0,1fr)] gap-x-10" : ""}`}>
         <div className="overflow-hidden rounded-lg border border-[#e6cfc9]">
-          <div aria-hidden="true" className={`flex items-center border-b border-[#e6cfc9] bg-[#f9eee9] text-[#793a32] ${compactPreview ? "gap-2 px-2 py-1 text-xs" : "gap-3 px-3 py-2 text-sm"}`}>
-            <span className="flex shrink-0 gap-1">
+          <div className={`flex items-center border-b border-[#e6cfc9] bg-[#f9eee9] text-[#793a32] ${compactPreview ? "gap-2 px-2 py-1 text-xs" : "gap-3 px-3 py-2 text-sm"}`}>
+            <span aria-hidden="true" className="flex shrink-0 gap-1">
               <span className="size-1.5 rounded-full bg-current" />
               <span className="size-1.5 rounded-full bg-current" />
               <span className="size-1.5 rounded-full bg-current" />
             </span>
-            <span className="min-w-0 break-all font-['DM_Mono:Regular',monospace]">mcc-bb.github.io</span>
+            <span className="min-w-0 font-['DM_Mono:Regular',monospace]">small poems, strange portraits</span>
           </div>
           <div className="relative aspect-[1262/892]">
             <SiteImage alt="A butterfly, heart, and scattered stars drawn with keyboard symbols" className="block size-full object-contain" src="/assets/haiku-anthology-cover.png" />
