@@ -80,7 +80,7 @@ function Frame23Mobile() {
 function Frame24Mobile2() {
   return (
     <div className="content-stretch my-1 flex shrink-0 flex-col items-center justify-start relative sm:mx-4 sm:px-[15px]" data-node-id="169:25">
-      <p className="[word-break:break-word] font-['DM_Mono:Regular',sans-serif] leading-[normal] not-italic relative top-0 right-0 bottom-0 left-[10px] shrink-0 text-black w-full max-w-[38ch] text-pretty mx-[18px] my-0 p-0 text-[14px] lg:w-[39ch] lg:max-w-none lg:text-wrap" data-node-id="169:26">
+      <p className="[word-break:break-word] font-['DM_Mono:Regular',sans-serif] leading-[normal] not-italic relative top-0 right-0 bottom-0 sm:left-[10px] shrink-0 text-black w-full max-w-[38ch] text-pretty sm:mx-[18px] my-0 p-0 text-[14px] lg:w-[39ch] lg:max-w-none lg:text-wrap" data-node-id="169:26">
         {`hi, i'm mccauley — a designer and`}<br className="hidden lg:block" />{" "}
         {`illustrator in brooklyn, currently`}<br className="hidden lg:block" />{" "}
         {`getting my mfa in communications`}<br className="hidden lg:block" />{" "}
@@ -104,9 +104,9 @@ function AboutHero({ desktop = false }: { desktop?: boolean }) {
   return (
     <div className="bg-[#fffefc] flex min-h-[max(791px,100dvh)] w-full shrink-0 flex-col items-center overflow-clip px-[28px] py-[20px] relative sm:grid sm:min-h-dvh sm:grid-rows-[minmax(min-content,1fr)_auto_minmax(0,1fr)] sm:items-start sm:justify-items-center" data-name="Hero Section" data-node-id={desktop ? "60:174" : "132:838"}>
       {desktop ? <Frame2Desktop /> : <Frame2Mobile />}
-      <div className="grid w-full max-w-[360px] flex-1 grid-cols-1 content-center items-center gap-10 pt-10 pb-[74px] sm:max-w-[760px] sm:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)] sm:gap-[clamp(16px,5vw,64px)] sm:py-0">
+      <div className="grid w-full max-w-[360px] flex-1 grid-cols-1 content-center items-center gap-10 pt-10 pb-[74px] text-center sm:text-left sm:max-w-[760px] sm:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)] sm:gap-[clamp(16px,5vw,64px)] sm:py-0">
         <Frame24Mobile1 />
-        <div className="flex min-w-0 flex-col items-start gap-2">
+        <div className="flex min-w-0 flex-col items-center gap-2 sm:items-start">
           <div className="flex h-[29.384px] w-[85.678px] items-center justify-center pointer-events-none" data-node-id="132:844">
             <div className="flex-none rotate-[-7.91deg]">
               <p className="[word-break:break-word] font-['Fraunces:Light_Italic',sans-serif] font-light italic leading-[normal] relative translate-y-2 text-[15px] text-black tracking-[0.07em] whitespace-nowrap" style={{ fontVariationSettings: '"SOFT" 0, "WONK" 1' }}>
