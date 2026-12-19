@@ -214,6 +214,42 @@ function Frame9Mobile() {
   );
 }
 
+function WebAndInteractive() {
+  return (
+    <section aria-labelledby="web-interactive" className="w-full max-w-[960px] self-center pt-3">
+      <h1 id="web-interactive" className="mb-4 font-['DM_Mono:Regular',monospace] text-sm tracking-[0.09em] text-[#a13a31]">
+        web &amp; interactive
+      </h1>
+      <article className="grid items-center gap-5 border-y border-[#e6cfc9] py-5 min-[900px]:grid-cols-[minmax(0,1.2fr)_minmax(0,1fr)] min-[900px]:gap-10">
+        <div className="overflow-hidden rounded-lg border border-[#e6cfc9] bg-[#fffefc]">
+          <div aria-hidden="true" className="flex items-center gap-3 border-b border-[#e6cfc9] bg-[#f9eee9] px-3 py-2 text-[#793a32]">
+            <span className="flex shrink-0 gap-1">
+              <span className="size-1.5 rounded-full bg-current" />
+              <span className="size-1.5 rounded-full bg-current" />
+              <span className="size-1.5 rounded-full bg-current" />
+            </span>
+            <span className="min-w-0 break-all font-['DM_Mono:Regular',monospace] text-sm">hellomccauley.com</span>
+          </div>
+          <div className="relative h-[clamp(148px,27vw,220px)]">
+            <SiteImage alt="Collage of a crowned figure with butterflies from the portfolio homepage" className="absolute inset-0 size-full object-contain p-3" src={imgDressGirlButterfly1} />
+          </div>
+        </div>
+        <div className="max-w-[38ch]">
+          <h2 className="font-['Fraunces:Light_Italic',serif] text-2xl font-light italic text-black">
+            hello mccauley
+          </h2>
+          <p className="mt-2 font-['DM_Mono:Regular',monospace] text-sm leading-relaxed text-black">
+            you’re here! a responsive portfolio for my type, illustration, motion, and collage work.
+          </p>
+          <a href="/" className="mt-1 inline-flex min-h-11 items-center gap-2 font-['DM_Mono:Regular',monospace] text-sm text-[#a13a31] underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-4">
+            visit the homepage <span aria-hidden="true">→</span>
+          </a>
+        </div>
+      </article>
+    </section>
+  );
+}
+
 function Frame5Mobile() {
   return (
     <div className="grid-cols-[minmax(0,1fr)] auto-rows-auto inline-grid gap-x-0 gap-y-[13px] w-[368px] max-w-[calc(100vw-28px)] pl-[clamp(0px,calc(100vw-375px),20px)] pr-[clamp(0px,calc(100vw-375px),28px)] pt-[14px] relative shrink-0 [&>div]:max-w-full [&>div>div]:max-w-full max-[347px]:[&_p]:whitespace-normal" data-node-id="132:751">
@@ -235,6 +271,7 @@ function HeroSectionMobile() {
   return (
     <div className="bg-[#fffefc] content-stretch flex flex-col gap-[36px] items-start overflow-clip pt-[20px] pb-4 px-[28px] max-[347px]:px-[14px] relative shrink-0 w-full" data-name="Hero Section" data-node-id="132:741">
       <Frame2Mobile />
+      <WebAndInteractive />
       <Frame5Mobile />
       <button type="button" onClick={returnToTop} className="group min-h-11 shrink-0 self-center cursor-pointer px-4" data-name="return to top" data-node-id="132:831">
         <div className="flex flex-row items-center justify-center max-w-[inherit] size-full">
@@ -464,6 +501,7 @@ function HeroSectionDesktop() {
   return (
     <div className="bg-[#fffefc] content-stretch flex flex-col gap-[36px] items-start overflow-clip pt-[20px] pb-4 px-[28px] relative shrink-0 w-full" data-name="Hero Section" data-node-id="60:813">
       <Frame2Desktop />
+      <WebAndInteractive />
       <Frame5Desktop />
       <button type="button" onClick={returnToTop} className="group min-h-11 shrink-0 self-center cursor-pointer px-4" data-name="return to top" data-node-id="118:686">
         <div className="flex flex-row items-center justify-center size-full">
