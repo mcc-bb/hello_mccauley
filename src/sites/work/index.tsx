@@ -234,7 +234,7 @@ function WebAndInteractive({ compactPreview = false }: { compactPreview?: boolea
             <SiteImage alt="A butterfly, heart, and scattered stars drawn with keyboard symbols" className="block size-full object-contain" src="/assets/haiku-anthology-cover.png" />
           </div>
         </div>
-        <div className={`min-w-0 ${compactPreview ? "self-start pt-6" : "justify-self-center text-center"}`}>
+        <div className={`min-w-0 ${compactPreview ? "self-start" : "justify-self-center text-center"}`}>
           <h2 className="font-['Fraunces:Light_Italic',sans-serif] font-light italic leading-[normal] text-[13px] text-black tracking-[0.09em]" style={{ fontVariationSettings: '"SOFT" 0, "WONK" 1' }}>
             typographic haiku anthology
           </h2>
