@@ -216,7 +216,7 @@ function Frame9Mobile() {
 
 function WebAndInteractive({ compactPreview = false }: { compactPreview?: boolean }) {
   return (
-    <section aria-labelledby="web-interactive" className="w-full self-center border-b border-[#e6cfc9] pt-3">
+    <section aria-labelledby="web-interactive" className="w-full self-center pt-3">
       <h1 id="web-interactive" className="border-b border-[#e6cfc9] pb-3 text-left font-['DM_Mono:Regular',monospace] text-xs tracking-[0.09em] text-[#a13a31]">
         web &amp; interactive
       </h1>
