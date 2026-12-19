@@ -22,6 +22,7 @@ export default defineConfig(({ mode }) => {
 react(),
       tailwindcss(),
       figmaSiteConfiguration(siteConfiguration),
+      aboutPageEntries(),
       figmaPublicDirSync(),
       figmaErrorOverlayReplay(),
       figmaMissedUpdateReload(),
@@ -51,6 +52,24 @@ react(),
     },
   }
 })
+
+function aboutPageEntries(): Plugin {
+  return {
+    name: 'about-page-entries',
+    apply: 'build',
+    writeBundle({ dir }) {
+      if (!dir) return
+
+      // Static hosts need a file at both URLs before the app can handle the route.
+      const entry = path.join(dir, 'index.html')
+      for (const route of ['about', 'about-me']) {
+        const directory = path.join(dir, route)
+        fs.mkdirSync(directory, { recursive: true })
+        fs.copyFileSync(entry, path.join(directory, 'index.html'))
+      }
+    },
+  }
+}
 
 type FigmaSiteConfiguration = {
   title?: string

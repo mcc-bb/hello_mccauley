@@ -5,7 +5,7 @@ import './sites/home/styles.css'
 import './sites/about/styles.css'
 import './sites/work/styles.css'
 
-const pages = { '/': Home, '/about-me': About, '/my-work': Work } as const
+const pages = { '/': Home, '/about': About, '/my-work': Work } as const
 
 export default function App() {
   const path = (window.location.pathname.replace(/\/+$/, '') || '/') as keyof typeof pages

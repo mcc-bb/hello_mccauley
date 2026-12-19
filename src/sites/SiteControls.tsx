@@ -3,7 +3,7 @@ import { useEffect, useRef, useState, useSyncExternalStore } from 'react'
 const navigation = [
   { label: 'mccauley', href: '/', instance: 'mccauley bair', node: '5:41' },
   { label: 'my work', href: '/my-work', instance: 'work', node: '5:40' },
-  { label: 'about', href: '/about-me', instance: 'about', node: '5:42' },
+  { label: 'about', href: '/about', instance: 'about', node: '5:42' },
 ]
 
 export function NavLinks({ ids, desktop }: { ids: [string, string, string]; desktop?: boolean }) {
