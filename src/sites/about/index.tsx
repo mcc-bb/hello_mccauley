@@ -80,7 +80,14 @@ function Frame23Mobile() {
 function Frame24Mobile2() {
   return (
     <div className="content-stretch my-1 flex shrink-0 flex-col items-center justify-start relative sm:mx-4 sm:px-[15px]" data-node-id="169:25">
-      <p className="[word-break:break-word] font-['DM_Mono:Regular',sans-serif] leading-[normal] not-italic relative shrink-0 text-[15px] text-black w-full max-w-[38ch] text-pretty md:text-balance" data-node-id="169:26">{`hi, i'm mccauley — a designer and illustrator in brooklyn, currently getting my mfa in communications design at pratt. i make playful work across type, motion, illustration, and collage, both by hand and digitally.`}</p>
+      <p className="[word-break:break-word] font-['DM_Mono:Regular',sans-serif] leading-[normal] not-italic relative top-0 right-0 bottom-0 left-[10px] shrink-0 text-black w-full max-w-[38ch] text-pretty mx-[18px] my-0 p-0 text-[14px] lg:w-[39ch] lg:max-w-none lg:text-wrap" data-node-id="169:26">
+        {`hi, i'm mccauley — a designer and`}<br className="hidden lg:block" />{" "}
+        {`illustrator in brooklyn, currently`}<br className="hidden lg:block" />{" "}
+        {`getting my mfa in communications`}<br className="hidden lg:block" />{" "}
+        {`design at pratt. i make playful work`}<br className="hidden lg:block" />{" "}
+        {`across type, illustration, motion, and`}<br className="hidden lg:block" />{" "}
+        {`collage, both by hand and digitally.`}
+      </p>
     </div>
   );
 }
