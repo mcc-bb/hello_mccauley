@@ -220,7 +220,10 @@ function WebAndInteractive() {
       <h1 id="web-interactive" className="mb-3 font-['DM_Mono:Regular',monospace] text-sm tracking-[0.09em] text-[#a13a31]">
         web &amp; interactive
       </h1>
-      <article className="flex items-center justify-between gap-3 border-y border-[#e6cfc9] pt-3">
+      <article className="grid items-center gap-3 border-y border-[#e6cfc9] pt-3 sm:grid-cols-[minmax(0,1fr)_minmax(0,1.15fr)] sm:gap-5 sm:pb-3">
+        <div className="relative aspect-[1262/892] w-full max-w-[280px] overflow-hidden border border-[#e6cfc9]">
+          <SiteImage alt="A butterfly, heart, and scattered stars drawn with keyboard symbols" className="block size-full object-contain" src="/assets/haiku-anthology-cover.png" />
+        </div>
         <div className="min-w-0">
           <h2 className="font-['Fraunces:Light_Italic',sans-serif] font-light italic leading-[normal] text-[13px] text-black tracking-[0.09em]" style={{ fontVariationSettings: '"SOFT" 0, "WONK" 1' }}>
             typographic haiku anthology
@@ -231,9 +234,6 @@ function WebAndInteractive() {
           <a href="https://mcc-bb.github.io/typographic-haiku-anthology/" className="inline-flex min-h-11 items-center gap-2 font-['DM_Mono:Regular',monospace] text-sm text-[#a13a31] underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-4">
             explore the anthology <span aria-hidden="true">↗</span>
           </a>
-        </div>
-        <div className="relative mb-3 size-16 shrink-0 sm:size-[76px]">
-          <SiteImage alt="The anthology’s butterfly made of keyboard symbols" className="size-full object-contain" src="/assets/haiku-anthology-butterfly.png" />
         </div>
       </article>
     </section>
