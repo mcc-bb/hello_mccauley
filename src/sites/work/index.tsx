@@ -220,7 +220,7 @@ function WebAndInteractive({ compactPreview = false }: { compactPreview?: boolea
       <h1 id="web-interactive" className="border-b border-[#e6cfc9] pb-3 text-left font-['DM_Mono:Regular',monospace] text-xs tracking-[0.09em] text-[#a13a31]">
         web &amp; interactive
       </h1>
-      <article className={`mx-auto grid items-center gap-5 py-5 ${compactPreview ? "max-w-[700px] grid-cols-[minmax(0,340px)_minmax(0,1fr)] gap-x-10" : "max-w-[480px]"}`}>
+      <article className={`mx-auto grid items-center gap-5 py-5 ${compactPreview ? "max-w-[740px] grid-cols-[minmax(0,380px)_minmax(0,1fr)] gap-x-10" : "max-w-[480px]"}`}>
         <div className="overflow-hidden rounded-lg border border-[#e6cfc9]">
           <div className={`flex items-center bg-[#f9eee9] text-[#793a32] ${compactPreview ? "gap-2 px-2 py-1 text-xs" : "gap-3 px-3 py-2 text-sm"}`}>
             <span aria-hidden="true" className="flex shrink-0 gap-1">
@@ -234,7 +234,7 @@ function WebAndInteractive({ compactPreview = false }: { compactPreview?: boolea
             <SiteImage alt="A butterfly, heart, and scattered stars drawn with keyboard symbols" className="block size-full object-contain" src="/assets/haiku-anthology-cover.png" />
           </div>
         </div>
-        <div className={`min-w-0 ${compactPreview ? "" : "justify-self-center text-center"}`}>
+        <div className={`min-w-0 ${compactPreview ? "self-start pt-6" : "justify-self-center text-center"}`}>
           <h2 className="font-['Fraunces:Light_Italic',sans-serif] font-light italic leading-[normal] text-[13px] text-black tracking-[0.09em]" style={{ fontVariationSettings: '"SOFT" 0, "WONK" 1' }}>
             typographic haiku anthology
           </h2>
