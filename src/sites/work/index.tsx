@@ -250,6 +250,17 @@ function WebAndInteractive({ compactPreview = false }: { compactPreview?: boolea
   );
 }
 
+function SelectedWork({ desktop = false }: { desktop?: boolean }) {
+  return (
+    <section aria-labelledby="selected-work" className="w-full">
+      <h2 id="selected-work" className="text-left font-['DM_Mono:Regular',monospace] text-xs tracking-[0.09em] text-[#a13a31]">
+        selected work
+      </h2>
+      {desktop ? <Frame5Desktop /> : <Frame5Mobile />}
+    </section>
+  );
+}
+
 function Frame5Mobile() {
   return (
     <div className="grid-cols-[minmax(0,1fr)] auto-rows-auto inline-grid gap-x-0 gap-y-[13px] w-[368px] max-w-[calc(100vw-28px)] pl-[clamp(0px,calc(100vw-375px),20px)] pr-[clamp(0px,calc(100vw-375px),28px)] pt-[14px] relative shrink-0 [&>div]:max-w-full [&>div>div]:max-w-full max-[347px]:[&_p]:whitespace-normal" data-node-id="132:751">
@@ -272,7 +283,7 @@ function HeroSectionMobile() {
     <div className="bg-[#fffefc] content-stretch flex flex-col gap-[36px] items-start overflow-clip pt-[20px] pb-4 px-[28px] max-[347px]:px-[14px] relative shrink-0 w-full" data-name="Hero Section" data-node-id="132:741">
       <Frame2Mobile />
       <WebAndInteractive />
-      <Frame5Mobile />
+      <SelectedWork />
       <button type="button" onClick={returnToTop} className="group min-h-11 shrink-0 self-center cursor-pointer px-4" data-name="return to top" data-node-id="132:831">
         <div className="flex flex-row items-center justify-center max-w-[inherit] size-full">
           <div className="content-stretch flex items-center justify-center max-w-[inherit] relative size-full">
@@ -502,7 +513,7 @@ function HeroSectionDesktop() {
     <div className="bg-[#fffefc] content-stretch flex flex-col gap-[36px] items-start overflow-clip pt-[20px] pb-4 px-[28px] relative shrink-0 w-full" data-name="Hero Section" data-node-id="60:813">
       <Frame2Desktop />
       <WebAndInteractive compactPreview />
-      <Frame5Desktop />
+      <SelectedWork desktop />
       <button type="button" onClick={returnToTop} className="group min-h-11 shrink-0 self-center cursor-pointer px-4" data-name="return to top" data-node-id="118:686">
         <div className="flex flex-row items-center justify-center size-full">
           <div className="content-stretch flex items-center justify-center relative size-full">
