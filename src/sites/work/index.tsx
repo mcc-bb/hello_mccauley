@@ -222,7 +222,7 @@ function WebAndInteractive({ compactPreview = false }: { compactPreview?: boolea
       </h1>
       <article className={`mx-auto grid items-center gap-5 py-5 ${compactPreview ? "max-w-[700px] grid-cols-[minmax(0,340px)_minmax(0,1fr)] gap-x-10" : "max-w-[480px]"}`}>
         <div className="overflow-hidden rounded-lg border border-[#e6cfc9]">
-          <div className={`flex items-center border-b border-[#e6cfc9] bg-[#f9eee9] text-[#793a32] ${compactPreview ? "gap-2 px-2 py-1 text-xs" : "gap-3 px-3 py-2 text-sm"}`}>
+          <div className={`flex items-center bg-[#f9eee9] text-[#793a32] ${compactPreview ? "gap-2 px-2 py-1 text-xs" : "gap-3 px-3 py-2 text-sm"}`}>
             <span aria-hidden="true" className="flex shrink-0 gap-1">
               <span className="size-1.5 rounded-full bg-current" />
               <span className="size-1.5 rounded-full bg-current" />
@@ -253,7 +253,7 @@ function WebAndInteractive({ compactPreview = false }: { compactPreview?: boolea
 function SelectedWork({ desktop = false }: { desktop?: boolean }) {
   return (
     <section aria-labelledby="selected-work" className="w-full">
-      <h2 id="selected-work" className="text-left font-['DM_Mono:Regular',monospace] text-xs tracking-[0.09em] text-[#a13a31]">
+      <h2 id="selected-work" className="border-b border-[#e6cfc9] pb-3 text-left font-['DM_Mono:Regular',monospace] text-xs tracking-[0.09em] text-[#a13a31]">
         selected work
       </h2>
       {desktop ? <Frame5Desktop /> : <Frame5Mobile />}
