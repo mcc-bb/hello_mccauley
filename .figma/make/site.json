@@ -1,1 +1,11 @@
-{}
+{
+  "title": "hello mccauley",
+  "description": "Recreates the website from an archived site package, providing visitors with a faithful, accessible browsing experience.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
