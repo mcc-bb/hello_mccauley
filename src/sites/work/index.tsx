@@ -216,38 +216,20 @@ function Frame9Mobile() {
 
 function WebAndInteractive() {
   return (
-    <section aria-labelledby="web-interactive" className="w-full max-w-[960px] self-center pt-3">
-      <h1 id="web-interactive" className="mb-4 font-['DM_Mono:Regular',monospace] text-sm tracking-[0.09em] text-[#a13a31]">
+    <section aria-labelledby="web-interactive" className="w-full max-w-[560px] self-center pt-3">
+      <h1 id="web-interactive" className="mb-3 font-['DM_Mono:Regular',monospace] text-sm tracking-[0.09em] text-[#a13a31]">
         web &amp; interactive
       </h1>
-      <article className="grid items-center gap-5 border-y border-[#e6cfc9] py-5 min-[900px]:grid-cols-[minmax(0,1.2fr)_minmax(0,1fr)] min-[900px]:gap-10">
-        <div className="overflow-hidden rounded-lg border border-[#e6cfc9] bg-[#fffefc]">
-          <div aria-hidden="true" className="flex items-center gap-3 border-b border-[#e6cfc9] bg-[#f9eee9] px-3 py-2 text-[#793a32]">
-            <span className="flex shrink-0 gap-1">
-              <span className="size-1.5 rounded-full bg-current" />
-              <span className="size-1.5 rounded-full bg-current" />
-              <span className="size-1.5 rounded-full bg-current" />
-            </span>
-            <span className="min-w-0 break-all font-['DM_Mono:Regular',monospace] text-sm">mcc-bb.github.io</span>
-          </div>
-          <div className="grid h-[clamp(148px,27vw,220px)] place-items-center bg-[#f5f0e9] text-[#372922]">
-            <div aria-hidden="true" className="grid justify-items-center gap-2 font-['DM_Mono:Regular',monospace]">
-              <pre className="text-xl leading-none">{`   . ~ .\n /  o o  \\\n(    ^    )\n \\  ---  /\n   ' - '`}</pre>
-              <span className="text-sm">small poems, strange portraits.</span>
-            </div>
-          </div>
-        </div>
-        <div className="max-w-[38ch]">
-          <h2 className="font-['Fraunces:Light_Italic',serif] text-2xl font-light italic text-black">
-            typographic haiku anthology
-          </h2>
-          <p className="mt-2 font-['DM_Mono:Regular',monospace] text-sm leading-relaxed text-black">
-            a living anthology of three-line poems, each translated into a portrait made of keyboard marks.
-          </p>
-          <a href="https://mcc-bb.github.io/typographic-haiku-anthology/" className="mt-1 inline-flex min-h-11 items-center gap-2 font-['DM_Mono:Regular',monospace] text-sm text-[#a13a31] underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-4">
-            explore the anthology <span aria-hidden="true">↗</span>
-          </a>
-        </div>
+      <article className="border-y border-[#e6cfc9] pt-3">
+        <h2 className="font-['Fraunces:Light_Italic',sans-serif] font-light italic leading-[normal] text-[13px] text-black tracking-[0.09em]" style={{ fontVariationSettings: '"SOFT" 0, "WONK" 1' }}>
+          typographic haiku anthology
+        </h2>
+        <p className="mt-2 max-w-[45ch] font-['DM_Mono:Regular',monospace] text-sm leading-relaxed text-black">
+          a living anthology of three-line poems, each translated into a portrait made of keyboard marks.
+        </p>
+        <a href="https://mcc-bb.github.io/typographic-haiku-anthology/" className="inline-flex min-h-11 items-center gap-2 font-['DM_Mono:Regular',monospace] text-sm text-[#a13a31] underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-4">
+          explore the anthology <span aria-hidden="true">↗</span>
+        </a>
       </article>
     </section>
   );
