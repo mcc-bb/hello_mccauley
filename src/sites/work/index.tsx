@@ -216,13 +216,23 @@ function Frame9Mobile() {
 
 function WebAndInteractive() {
   return (
-    <section aria-labelledby="web-interactive" className="w-full max-w-[560px] self-center pt-3">
+    <section aria-labelledby="web-interactive" className="w-full max-w-[960px] self-center pt-3">
       <h1 id="web-interactive" className="mb-3 font-['DM_Mono:Regular',monospace] text-sm tracking-[0.09em] text-[#a13a31]">
         web &amp; interactive
       </h1>
-      <article className="grid items-center gap-3 border-y border-[#e6cfc9] pt-3 sm:grid-cols-[minmax(0,1fr)_minmax(0,1.15fr)] sm:gap-5 sm:pb-3">
-        <div className="relative aspect-[1262/892] w-full max-w-[280px] overflow-hidden border border-[#e6cfc9]">
-          <SiteImage alt="A butterfly, heart, and scattered stars drawn with keyboard symbols" className="block size-full object-contain" src="/assets/haiku-anthology-cover.png" />
+      <article className="grid items-center gap-5 border-y border-[#e6cfc9] py-5 min-[900px]:grid-cols-[minmax(0,1.2fr)_minmax(0,1fr)] min-[900px]:gap-10">
+        <div className="overflow-hidden rounded-lg border border-[#e6cfc9]">
+          <div aria-hidden="true" className="flex items-center gap-3 border-b border-[#e6cfc9] bg-[#f9eee9] px-3 py-2 text-[#793a32]">
+            <span className="flex shrink-0 gap-1">
+              <span className="size-1.5 rounded-full bg-current" />
+              <span className="size-1.5 rounded-full bg-current" />
+              <span className="size-1.5 rounded-full bg-current" />
+            </span>
+            <span className="min-w-0 break-all font-['DM_Mono:Regular',monospace] text-sm">mcc-bb.github.io</span>
+          </div>
+          <div className="relative aspect-[1262/892]">
+            <SiteImage alt="A butterfly, heart, and scattered stars drawn with keyboard symbols" className="block size-full object-contain" src="/assets/haiku-anthology-cover.png" />
+          </div>
         </div>
         <div className="min-w-0">
           <h2 className="font-['Fraunces:Light_Italic',sans-serif] font-light italic leading-[normal] text-[13px] text-black tracking-[0.09em]" style={{ fontVariationSettings: '"SOFT" 0, "WONK" 1' }}>
@@ -231,7 +241,7 @@ function WebAndInteractive() {
           <p className="mt-1 max-w-[45ch] font-['DM_Mono:Light',sans-serif] text-[12px] leading-[normal] text-black">
             a living anthology of three-line poems, each translated into a portrait made of keyboard marks.
           </p>
-          <a href="https://mcc-bb.github.io/typographic-haiku-anthology/" className="inline-flex min-h-11 items-center gap-2 font-['DM_Mono:Regular',monospace] text-sm text-[#a13a31] underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-4">
+          <a href="https://mcc-bb.github.io/typographic-haiku-anthology/" className="inline-flex min-h-11 items-center gap-1.5 font-['DM_Mono:Regular',monospace] text-xs text-[#a13a31] underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-4">
             explore the anthology <span aria-hidden="true">↗</span>
           </a>
         </div>
