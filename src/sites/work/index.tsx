@@ -264,6 +264,15 @@ function Frame2Desktop() {
   return (
     <nav className="h-[34px] content-stretch flex items-center justify-between py-[7px] relative shrink-0 w-full" data-node-id="60:818" aria-label="Main navigation">
       <NavLinks ids={["60:819","60:820","67:1146"]} desktop />
+      <div className="-translate-x-1/2 -translate-y-1/2 absolute flex h-[83.742px] items-center justify-center left-[calc(50%-41.01px)] top-[calc(50%-15.13px)] w-[75.986px] pointer-events-none" data-node-id="60:850">
+        <div className="flex-none rotate-[121.54deg]">
+          <div className="h-[46.292px] relative w-[69.845px]" data-name="pink butterfly 1">
+            <div className="absolute inset-0 overflow-hidden pointer-events-none">
+              <SiteImage alt="" className="absolute h-[928.42%] left-[-288.37%] max-w-none top-[-451.05%] w-[439.53%]" src={imgPinkButterfly1} />
+            </div>
+          </div>
+        </div>
+      </div>
       <div className="-translate-x-1/2 -translate-y-1/2 absolute flex h-[51.674px] items-center justify-center left-[calc(50%+64.09px)] top-[calc(50%-4.94px)] w-[53.319px] pointer-events-none" data-node-id="60:851">
         <div className="-scale-y-100 flex-none rotate-[-79.78deg]">
           <div className="h-[46.217px] relative w-[44.178px]" data-name="Untitled-2 1">
