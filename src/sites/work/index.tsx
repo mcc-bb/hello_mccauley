@@ -214,21 +214,21 @@ function Frame9Mobile() {
   );
 }
 
-function WebAndInteractive() {
+function WebAndInteractive({ compactPreview = false }: { compactPreview?: boolean }) {
   return (
     <section aria-labelledby="web-interactive" className="w-full max-w-[960px] self-center pt-3">
       <h1 id="web-interactive" className="mb-3 font-['DM_Mono:Regular',monospace] text-sm tracking-[0.09em] text-[#a13a31]">
         web &amp; interactive
       </h1>
-      <article className="grid items-center gap-5 border-y border-[#e6cfc9] py-5 min-[900px]:grid-cols-[minmax(0,1.2fr)_minmax(0,1fr)] min-[900px]:gap-10">
+      <article className={`grid items-center gap-5 border-y border-[#e6cfc9] py-5 ${compactPreview ? "grid-cols-[minmax(0,340px)_minmax(0,1fr)] gap-x-10" : ""}`}>
         <div className="overflow-hidden rounded-lg border border-[#e6cfc9]">
-          <div aria-hidden="true" className="flex items-center gap-3 border-b border-[#e6cfc9] bg-[#f9eee9] px-3 py-2 text-[#793a32]">
+          <div aria-hidden="true" className={`flex items-center border-b border-[#e6cfc9] bg-[#f9eee9] text-[#793a32] ${compactPreview ? "gap-2 px-2 py-1 text-xs" : "gap-3 px-3 py-2 text-sm"}`}>
             <span className="flex shrink-0 gap-1">
               <span className="size-1.5 rounded-full bg-current" />
               <span className="size-1.5 rounded-full bg-current" />
               <span className="size-1.5 rounded-full bg-current" />
             </span>
-            <span className="min-w-0 break-all font-['DM_Mono:Regular',monospace] text-sm">mcc-bb.github.io</span>
+            <span className="min-w-0 break-all font-['DM_Mono:Regular',monospace]">mcc-bb.github.io</span>
           </div>
           <div className="relative aspect-[1262/892]">
             <SiteImage alt="A butterfly, heart, and scattered stars drawn with keyboard symbols" className="block size-full object-contain" src="/assets/haiku-anthology-cover.png" />
@@ -501,7 +501,7 @@ function HeroSectionDesktop() {
   return (
     <div className="bg-[#fffefc] content-stretch flex flex-col gap-[36px] items-start overflow-clip pt-[20px] pb-4 px-[28px] relative shrink-0 w-full" data-name="Hero Section" data-node-id="60:813">
       <Frame2Desktop />
-      <WebAndInteractive />
+      <WebAndInteractive compactPreview />
       <Frame5Desktop />
       <button type="button" onClick={returnToTop} className="group min-h-11 shrink-0 self-center cursor-pointer px-4" data-name="return to top" data-node-id="118:686">
         <div className="flex flex-row items-center justify-center size-full">
