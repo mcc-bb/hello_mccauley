@@ -220,16 +220,21 @@ function WebAndInteractive() {
       <h1 id="web-interactive" className="mb-3 font-['DM_Mono:Regular',monospace] text-sm tracking-[0.09em] text-[#a13a31]">
         web &amp; interactive
       </h1>
-      <article className="border-y border-[#e6cfc9] pt-3">
-        <h2 className="font-['Fraunces:Light_Italic',sans-serif] font-light italic leading-[normal] text-[13px] text-black tracking-[0.09em]" style={{ fontVariationSettings: '"SOFT" 0, "WONK" 1' }}>
-          typographic haiku anthology
-        </h2>
-        <p className="mt-2 max-w-[45ch] font-['DM_Mono:Regular',monospace] text-sm leading-relaxed text-black">
-          a living anthology of three-line poems, each translated into a portrait made of keyboard marks.
-        </p>
-        <a href="https://mcc-bb.github.io/typographic-haiku-anthology/" className="inline-flex min-h-11 items-center gap-2 font-['DM_Mono:Regular',monospace] text-sm text-[#a13a31] underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-4">
-          explore the anthology <span aria-hidden="true">↗</span>
-        </a>
+      <article className="flex items-center justify-between gap-3 border-y border-[#e6cfc9] pt-3">
+        <div className="min-w-0">
+          <h2 className="font-['Fraunces:Light_Italic',sans-serif] font-light italic leading-[normal] text-[13px] text-black tracking-[0.09em]" style={{ fontVariationSettings: '"SOFT" 0, "WONK" 1' }}>
+            typographic haiku anthology
+          </h2>
+          <p className="mt-1 max-w-[45ch] font-['DM_Mono:Light',sans-serif] text-[12px] leading-[normal] text-black">
+            a living anthology of three-line poems, each translated into a portrait made of keyboard marks.
+          </p>
+          <a href="https://mcc-bb.github.io/typographic-haiku-anthology/" className="inline-flex min-h-11 items-center gap-2 font-['DM_Mono:Regular',monospace] text-sm text-[#a13a31] underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-4">
+            explore the anthology <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+        <div className="relative mb-3 size-16 shrink-0 sm:size-[76px]">
+          <SiteImage alt="The anthology’s butterfly made of keyboard symbols" className="size-full object-contain" src="/assets/haiku-anthology-butterfly.png" />
+        </div>
       </article>
     </section>
   );
