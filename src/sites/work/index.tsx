@@ -216,11 +216,11 @@ function Frame9Mobile() {
 
 function WebAndInteractive({ compactPreview = false }: { compactPreview?: boolean }) {
   return (
-    <section aria-labelledby="web-interactive" className={`w-full self-center pt-3 ${compactPreview ? "max-w-[700px]" : "max-w-[480px]"}`}>
-      <h1 id="web-interactive" className="mb-3 text-center font-['DM_Mono:Regular',monospace] text-sm tracking-[0.09em] text-[#a13a31]">
+    <section aria-labelledby="web-interactive" className="w-full self-center border-b border-[#e6cfc9] pt-3">
+      <h1 id="web-interactive" className="border-b border-[#e6cfc9] pb-3 text-left font-['DM_Mono:Regular',monospace] text-xs tracking-[0.09em] text-[#a13a31]">
         web &amp; interactive
       </h1>
-      <article className={`grid items-center gap-5 border-y border-[#e6cfc9] py-5 ${compactPreview ? "grid-cols-[minmax(0,340px)_minmax(0,1fr)] gap-x-10" : ""}`}>
+      <article className={`mx-auto grid items-center gap-5 py-5 ${compactPreview ? "max-w-[700px] grid-cols-[minmax(0,340px)_minmax(0,1fr)] gap-x-10" : "max-w-[480px]"}`}>
         <div className="overflow-hidden rounded-lg border border-[#e6cfc9]">
           <div className={`flex items-center border-b border-[#e6cfc9] bg-[#f9eee9] text-[#793a32] ${compactPreview ? "gap-2 px-2 py-1 text-xs" : "gap-3 px-3 py-2 text-sm"}`}>
             <span aria-hidden="true" className="flex shrink-0 gap-1">
@@ -238,7 +238,7 @@ function WebAndInteractive({ compactPreview = false }: { compactPreview?: boolea
           <h2 className="font-['Fraunces:Light_Italic',sans-serif] font-light italic leading-[normal] text-[13px] text-black tracking-[0.09em]" style={{ fontVariationSettings: '"SOFT" 0, "WONK" 1' }}>
             typographic haiku anthology
           </h2>
-          <p className="mt-2 max-w-[45ch] font-['DM_Mono:Light',sans-serif] text-[12px] leading-[normal] text-black">
+          <p className="mt-3 max-w-[45ch] font-['DM_Mono:Light',sans-serif] text-[12px] leading-[normal] text-black">
             a living anthology of three-line poems, each translated into a portrait made of keyboard marks.
           </p>
           <a href="https://mcc-bb.github.io/typographic-haiku-anthology/" className="inline-flex min-h-11 items-center gap-1.5 font-['DM_Mono:Regular',monospace] text-xs text-[#a13a31] underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-4">
