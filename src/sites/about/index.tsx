@@ -87,7 +87,7 @@ function Frame24Mobile2() {
 
 function Frame24Mobile1() {
   return (
-    <div className="min-w-0" data-node-id="169:24">
+    <div className="min-w-0 sm:translate-y-2" data-node-id="169:24">
       <Frame24Mobile2 />
     </div>
   );
