@@ -220,7 +220,7 @@ function Frame9Mobile() {
 
 function WebAndInteractive({ compactPreview = false }: { compactPreview?: boolean }) {
   const projectTitle = (
-    <h2 className={`font-['Fraunces:Light_Italic',sans-serif] font-light italic leading-[normal] text-[13px] text-black tracking-[0.09em] ${compactPreview ? "" : "px-[16px] pt-[18px] pb-[18px] text-left"}`} style={{ fontVariationSettings: '"SOFT" 0, "WONK" 1' }}>
+    <h2 className={`text-left font-['Fraunces:Light_Italic',sans-serif] font-light italic leading-[normal] text-[13px] text-black tracking-[0.09em] ${compactPreview ? "p-0" : "px-[16px] pt-[18px] pb-[18px]"}`} style={{ fontVariationSettings: '"SOFT" 0, "WONK" 1' }}>
       typographic haiku anthology
     </h2>
   );
@@ -235,13 +235,12 @@ function WebAndInteractive({ compactPreview = false }: { compactPreview?: boolea
       <article className={`grid ${compactPreview ? "w-[420px] max-w-full justify-self-center gap-[15px] pt-[28px] pb-5" : "mx-auto max-w-[480px] grid-cols-[minmax(0,1fr)] gap-x-5 gap-y-0 py-0"}`}>
         {compactPreview && projectTitle}
         <div className={`overflow-hidden rounded-lg border border-[#e6cfc9] ${compactPreview ? "w-full max-w-[420px]" : "mx-3 my-0 h-fit w-[324px] max-w-[calc(100%-24px)] p-0"}`}>
-          <div className={`flex items-center bg-[#f9eee9] text-[#793a32] ${compactPreview ? "gap-2 px-2 py-1 text-xs" : "h-[17px] gap-3 px-3 py-2 text-sm"}`}>
+          <div className={`flex items-center bg-[#f9eee9] text-[#793a32] ${compactPreview ? "h-6 px-2" : "h-[17px] px-3 py-2"}`}>
             <span aria-hidden="true" className="flex shrink-0 gap-1">
               <span className="size-1.5 rounded-full bg-current" />
               <span className="size-1.5 rounded-full bg-current" />
               <span className="size-1.5 rounded-full bg-current" />
             </span>
-            <span className={`min-w-0 font-['DM_Mono:Regular',monospace] ${compactPreview ? "" : "w-[255px] text-[13px]"}`}>{compactPreview ? "small poems, strange portraits" : ""}</span>
           </div>
           <div className="relative aspect-[1262/892]">
             <SiteImage alt="A butterfly, heart, and scattered stars drawn with keyboard symbols" className="block size-full object-contain" src="/assets/haiku-anthology-cover.png" />
