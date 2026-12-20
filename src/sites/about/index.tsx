@@ -63,7 +63,7 @@ function Frame24Mobile() {
   return (
     <div className="[word-break:break-word] content-stretch flex flex-col font-['DM_Mono:Regular',sans-serif] gap-[4px] items-start leading-[0] not-italic relative shrink-0 text-[15px] text-black max-w-full break-all" data-node-id="132:840">
       <a className="block relative shrink-0" href="mailto:hello.mccauley@gmail.com" target="_self" data-node-id="132:842">
-        <p className="h-[33px] [text-underline-position:from-font] cursor-pointer decoration-from-font decoration-solid leading-[normal] underline">hello.mccauley@gmail.com</p>
+        <p className="h-[33px] [text-underline-position:from-font] cursor-pointer decoration-from-font decoration-solid leading-[normal] underline text-left mt-[2px] ml-[-4px]">hello.mccauley@gmail.com</p>
       </a>
     </div>
   );
@@ -108,7 +108,7 @@ function AboutHero({ desktop = false }: { desktop?: boolean }) {
       {desktop ? <Frame2Desktop /> : <Frame2Mobile />}
       <div className="grid w-full max-w-[360px] flex-1 grid-cols-1 content-center items-center gap-10 pt-10 pb-[74px] text-center sm:text-left sm:max-w-[760px] sm:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)] sm:gap-[clamp(16px,5vw,64px)] sm:py-0">
         <Frame24Mobile1 />
-        <div className="flex w-fit min-w-0 max-w-full flex-col items-start justify-self-center gap-2 sm:w-auto sm:justify-self-stretch md:-translate-x-4">
+        <div className="flex w-fit min-w-0 max-w-full flex-col items-start justify-self-center gap-2 sm:w-auto sm:justify-self-stretch md:-translate-x-4 ml-[-47px]">
           <div className="flex h-[29.384px] w-[85.678px] -translate-x-1/2 items-center justify-center pointer-events-none max-[310px]:-translate-x-1/4 sm:translate-x-0" data-node-id="132:844">
             <div className="flex-none rotate-[-7.91deg]">
               <p className="[word-break:break-word] font-['Fraunces:Light_Italic',sans-serif] font-light italic leading-[normal] relative translate-y-2 text-[15px] text-black tracking-[0.07em] whitespace-nowrap" style={{ fontVariationSettings: '"SOFT" 0, "WONK" 1' }}>
