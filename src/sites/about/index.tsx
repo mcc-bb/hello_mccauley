@@ -71,7 +71,7 @@ function Frame24Mobile() {
 
 function Frame23Mobile() {
   return (
-    <div className="min-w-0 max-sm:max-w-full [&_a]:grid [&_a]:min-h-11 [&_a]:max-w-full [&_a]:content-center" data-node-id="132:839">
+    <div className="min-w-0 max-[1280px]:gap-0 max-sm:max-w-full [&_a]:grid [&_a]:min-h-11 [&_a]:max-w-full [&_a]:content-center" data-node-id="132:839">
       <Frame24Mobile />
     </div>
   );
@@ -96,7 +96,7 @@ function Frame24Mobile2() {
 
 function Frame24Mobile1() {
   return (
-    <div className="min-w-0 sm:translate-y-2" data-node-id="169:24">
+    <div className="min-w-0 sm:translate-y-2 max-[1280px]:gap-0" data-node-id="169:24">
       <Frame24Mobile2 />
     </div>
   );
@@ -108,7 +108,7 @@ function AboutHero({ desktop = false }: { desktop?: boolean }) {
       {desktop ? <Frame2Desktop /> : <Frame2Mobile />}
       <div className="grid w-full max-w-[360px] flex-1 grid-cols-1 content-center items-center gap-10 pt-10 pb-[74px] text-center sm:text-left sm:max-w-[760px] sm:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)] sm:gap-[clamp(16px,5vw,64px)] sm:py-0">
         <Frame24Mobile1 />
-        <div className="flex min-w-0 flex-col items-start gap-2 sm:mt-0 sm:mr-0 sm:mb-0 sm:p-0 max-sm:w-fit max-sm:max-w-full max-sm:justify-self-center max-sm:ml-[-47px]">
+        <div className="flex min-w-0 flex-col items-start gap-x-2 gap-y-0 min-[1280px]:gap-y-2 sm:mt-0 sm:mr-0 sm:mb-0 sm:p-0 max-sm:w-fit max-sm:max-w-full max-sm:justify-self-center max-sm:ml-[-47px]">
           <div className="flex h-[29.384px] w-[85.678px] items-center justify-center pointer-events-none md:-translate-x-1/2 max-sm:-translate-x-1/2 max-[310px]:-translate-x-1/4" data-node-id="132:844">
             <div className="flex-none rotate-[-7.91deg]">
               <p className="[word-break:break-word] font-['Fraunces:Light_Italic',sans-serif] font-light italic leading-[normal] relative translate-y-2 text-[15px] text-black tracking-[0.07em] whitespace-nowrap" style={{ fontVariationSettings: '"SOFT" 0, "WONK" 1' }}>
