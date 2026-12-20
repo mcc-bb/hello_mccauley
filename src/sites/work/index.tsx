@@ -310,7 +310,7 @@ function Frame2Desktop() {
         <div className="flex-none rotate-[121.54deg]">
           <div className="h-[46.292px] relative w-[69.845px]" data-name="pink butterfly 1">
             <div className="absolute inset-0 overflow-hidden pointer-events-none">
-              <SiteImage alt="" className="absolute h-[338px] max-h-[530px] left-[-288.37%] max-w-none top-[-451.05%] w-[499px]" src={imgPinkButterfly1} />
+              <SiteImage alt="" className="absolute h-[928.42%] left-[-288.37%] max-w-none top-[-451.05%] w-[439.53%]" src={imgPinkButterfly1} />
             </div>
           </div>
         </div>
@@ -319,7 +319,7 @@ function Frame2Desktop() {
         <div className="-scale-y-100 flex-none rotate-[-79.78deg]">
           <div className="h-[46.217px] relative w-[44.178px]" data-name="Untitled-2 1">
             <div className="absolute inset-0 overflow-hidden pointer-events-none">
-              <SiteImage alt="" className="absolute h-[975.29%] left-[-313.79%] max-w-none top-[-445.55%] w-[564px]" src={imgUntitled21} />
+              <SiteImage alt="" className="absolute h-[975.29%] left-[-313.79%] max-w-none top-[-445.55%] w-[728.77%]" src={imgUntitled21} />
             </div>
           </div>
         </div>
