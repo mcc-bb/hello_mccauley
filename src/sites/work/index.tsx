@@ -270,7 +270,6 @@ function Frame5Mobile() {
       <Frame10Mobile />
       <Frame27Mobile />
       <Frame8Mobile />
-      <Frame20Mobile />
       <Frame9Mobile />
     </div>
   );
