@@ -18,6 +18,27 @@ const portfolioVideos = {
   tomatoGirls: { src: "/assets/the-tomato-girls.mp4", title: "the tomato girls" },
 };
 
+const projectDetails = {
+  duck: [2026, "type animation (adobe after effects)"],
+  sesamee: [2026, "stop-motion video (paper, colored pencils)"],
+  tomatoGirls: [2026, "video (premiere pro)"],
+  queen: [2025, "mixed media"],
+  greenFlash: [2025, "pastels"],
+  phantom: [2026, "mixed media"],
+  girls: [2025, "acrylic, watercolor"],
+  ladybug: [2025, "digital"],
+  annabel: [2025, "pen, watercolor"],
+} as const;
+
+function ProjectDetails({ project, nodeId }: { project: keyof typeof projectDetails; nodeId?: string }) {
+  const [year, medium] = projectDetails[project];
+  return (
+    <p className="max-w-full font-['DM_Mono:Light',sans-serif] text-[12px] leading-[normal] text-black" data-node-id={nodeId}>
+      {year} {"//"} {medium}
+    </p>
+  );
+}
+
 function Frame2Mobile() {
   return (
     <nav className="h-[14px] content-stretch flex items-center justify-between px-[11px] py-[7px] relative shrink-0 w-full" data-node-id="132:742" aria-label="Main navigation">
@@ -78,7 +99,7 @@ function DuckTypeMobile() {
         duck type animation
       </p>
       <PortfolioVideo {...portfolioVideos.duck} className="aspect-[4/3] w-full" name="water-duck-web 1" nodeId="149:38" />
-      <p className="font-['DM_Mono:Light',sans-serif] leading-[normal] text-[12px] text-black">{`2026 // adobe after effects`}</p>
+      <ProjectDetails project="duck" />
     </div>
   );
 }
@@ -90,9 +111,7 @@ function Frame6Mobile() {
         sesamee
       </p>
       <PortfolioVideo {...portfolioVideos.sesamee} fit="fill" className="h-[213px] relative shrink-0 w-[320px] bg-white" name="sesamee_timepiece_web_v2 1" nodeId="132:754" />
-      <div className="[word-break:break-word] font-['DM_Mono:Light',sans-serif] leading-[0] not-italic relative shrink-0 text-[12px] text-black whitespace-nowrap" data-node-id="132:755">
-        <p className="leading-[normal]">paper, colored pencils</p>
-      </div>
+      <ProjectDetails project="sesamee" nodeId="132:755" />
     </div>
   );
 }
@@ -104,7 +123,7 @@ function Frame32Mobile() {
         the tomato girls
       </p>
       <PortfolioVideo {...portfolioVideos.tomatoGirls} fit="fill" className="h-[213px] relative shrink-0 w-[320px]" name="sesamee_timepiece_web_v2 1" nodeId="176:51" />
-      <p className="[word-break:break-word] font-['DM_Mono:Light',sans-serif] leading-[normal] not-italic relative shrink-0 text-[12px] text-black whitespace-nowrap" data-node-id="176:52">{`2026 // video, premiere pro`}</p>
+      <ProjectDetails project="tomatoGirls" nodeId="176:52" />
     </div>
   );
 }
@@ -120,7 +139,7 @@ function Frame7Mobile() {
           <SiteImage alt="Queen, a collage of a crowned figure surrounded by butterflies" className="absolute h-[108.39%] left-0 max-w-none top-[-4.1%] w-[99.72%]" src={imgDressGirlButterfly1} />
         </div>
       </div>
-      <p className="[word-break:break-word] font-['DM_Mono:Light',sans-serif] leading-[normal] not-italic relative shrink-0 text-[12px] text-black w-[267px]" data-node-id="132:763">{`2025 // mixed media`}</p>
+      <ProjectDetails project="queen" nodeId="132:763" />
     </div>
   );
 }
@@ -134,7 +153,7 @@ function Frame10Mobile() {
       <div className="h-[232px] relative shrink-0 w-[291px]" data-name="home for summer 2 , i see the green flash 1" data-node-id="132:758">
         <SiteImage alt="Home for the summer, I see the green flash" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgHomeForSummer2ISeeTheGreenFlash1} />
       </div>
-      <p className="[word-break:break-word] font-['DM_Mono:Light',sans-serif] leading-[normal] not-italic relative shrink-0 text-[12px] text-black whitespace-nowrap" data-node-id="132:759">{`2025 // pastels`}</p>
+      <ProjectDetails project="greenFlash" nodeId="132:759" />
     </div>
   );
 }
@@ -148,7 +167,7 @@ function Frame27Mobile() {
       <div className="h-[418px] relative shrink-0 w-[278px]" data-name="Screenshot 2026-11-10 at 1.24.52 AM 1" data-node-id="132:766">
         <SiteImage alt="Phantom of the Opera silent film poster" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgScreenshot20261110At12452Am1} />
       </div>
-      <p className="[word-break:break-word] font-['DM_Mono:Light',sans-serif] leading-[normal] min-w-full not-italic relative shrink-0 text-[12px] text-black w-[min-content]" data-node-id="132:767">{`2026 // mixed media`}</p>
+      <ProjectDetails project="phantom" nodeId="132:767" />
     </div>
   );
 }
@@ -164,7 +183,7 @@ function Frame8Mobile() {
           <SiteImage alt="Girls" className="absolute h-full left-[-0.03%] max-w-none top-[-0.02%] w-[104.35%]" src={imgMeAndSoffffff51} />
         </div>
       </div>
-      <p className="[word-break:break-word] font-['DM_Mono:Light',sans-serif] leading-[normal] not-italic relative shrink-0 text-[12px] text-black whitespace-nowrap" data-node-id="132:783">{`2025 // acrylic, watercolor`}</p>
+      <ProjectDetails project="girls" nodeId="132:783" />
     </div>
   );
 }
@@ -180,7 +199,7 @@ function Frame20Mobile() {
           <SiteImage alt="Ladybug book cover design" className="absolute h-[121.52%] left-[-4.95%] max-w-none top-[-10.5%] w-[111.79%]" src={imgUntitledArtworkCopy111} />
         </div>
       </div>
-      <p className="[word-break:break-word] font-['DM_Mono:Light',sans-serif] leading-[normal] not-italic relative shrink-0 text-[12px] text-black whitespace-nowrap" data-node-id="132:795">{`2025 // digital`}</p>
+      <ProjectDetails project="ladybug" nodeId="132:795" />
     </div>
   );
 }
@@ -194,7 +213,7 @@ function Frame9Mobile() {
       <div className="h-[374px] relative shrink-0 w-[300px]" data-name="for annabel 1" data-node-id="132:811">
         <SiteImage alt="For Annabel" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgForAnnabel1} />
       </div>
-      <p className="[word-break:break-word] font-['DM_Mono:Light',sans-serif] leading-[normal] not-italic relative shrink-0 text-[12px] text-black whitespace-nowrap" data-node-id="132:812">{`2025 // pen, watercolor`}</p>
+      <ProjectDetails project="annabel" nodeId="132:812" />
     </div>
   );
 }
@@ -244,7 +263,7 @@ function WebAndInteractive({ compactPreview = false }: { compactPreview?: boolea
 
 function Frame5Mobile() {
   return (
-    <div className="grid-cols-[minmax(0,1fr)] auto-rows-auto inline-grid gap-x-0 gap-y-[13px] w-[368px] max-w-[calc(100vw-28px)] pl-[clamp(0px,calc(100vw-375px),20px)] pr-[clamp(0px,calc(100vw-375px),28px)] pt-5 relative shrink-0 [&>div]:max-w-full [&>div>div]:max-w-full max-[347px]:[&_p]:whitespace-normal" data-node-id="132:751">
+    <div className="grid-cols-[minmax(0,1fr)] auto-rows-auto inline-grid gap-x-0 gap-y-7 w-[368px] max-w-[calc(100vw-28px)] pl-[clamp(0px,calc(100vw-375px),20px)] pr-[clamp(0px,calc(100vw-375px),28px)] pt-5 relative shrink-0 [&>div]:max-w-full [&>div]:gap-3 [&>div>div]:max-w-full max-[347px]:[&_p]:whitespace-normal" data-node-id="132:751">
       <DuckTypeMobile />
       <Frame6Mobile />
       <Frame32Mobile />
@@ -348,7 +367,7 @@ function Frame31Desktop() {
         duck type animation
       </p>
       <PortfolioVideo {...portfolioVideos.duck} className="aspect-[503/377] relative shrink-0 w-[503px]" name="water-duck-web 1" nodeId="148:27" />
-      <p className="[word-break:break-word] font-['DM_Mono:Light',sans-serif] leading-[normal] not-italic relative shrink-0 text-[12px] text-black w-[509px]" data-node-id="146:36">{`2026 // adobe after effects`}</p>
+      <ProjectDetails project="duck" nodeId="146:36" />
     </div>
   );
 }
@@ -360,10 +379,7 @@ function Frame6Desktop() {
         sesamee
       </p>
       <PortfolioVideo {...portfolioVideos.sesamee} fit="fill" className="aspect-[557/366] relative shrink-0 w-[557px]" name="sesamee_timepiece_web_v2 1" nodeId="60:848" />
-      <div className="[word-break:break-word] font-['DM_Mono:Light',sans-serif] leading-[0] not-italic relative shrink-0 text-[12px] text-black whitespace-nowrap" data-node-id="60:1030">
-        <p className="leading-[normal] mb-0">{`2026 // stop motion video`}</p>
-        <p className="leading-[normal]">paper, colored pencils</p>
-      </div>
+      <ProjectDetails project="sesamee" nodeId="60:1030" />
     </div>
   );
 }
@@ -375,7 +391,7 @@ function Frame32Desktop() {
         the tomato girls
       </p>
       <PortfolioVideo {...portfolioVideos.tomatoGirls} fit="fill" className="aspect-[557/366] relative shrink-0 w-[557px]" name="sesamee_timepiece_web_v2 1" nodeId="176:47" />
-      <p className="[word-break:break-word] font-['DM_Mono:Light',sans-serif] leading-[normal] not-italic relative shrink-0 text-[12px] text-black whitespace-nowrap" data-node-id="176:48">{`2026 // video, premiere pro`}</p>
+      <ProjectDetails project="tomatoGirls" nodeId="176:48" />
     </div>
   );
 }
@@ -389,7 +405,7 @@ function Frame10Desktop() {
       <div className="aspect-[513/408] relative shrink-0 w-[513px]" data-name="home for summer 2 , i see the green flash 1" data-node-id="73:1231">
         <SiteImage alt="Home for the summer, I see the green flash" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgHomeForSummer2ISeeTheGreenFlash1} />
       </div>
-      <p className="[word-break:break-word] font-['DM_Mono:Light',sans-serif] leading-[normal] not-italic relative shrink-0 text-[12px] text-black whitespace-nowrap" data-node-id="63:1082">{`2025 // pastels`}</p>
+      <ProjectDetails project="greenFlash" nodeId="63:1082" />
     </div>
   );
 }
@@ -405,7 +421,7 @@ function Frame7Desktop() {
           <SiteImage alt="Queen, a collage of a crowned figure surrounded by butterflies" className="absolute h-[108.39%] left-0 max-w-none top-[-4.1%] w-[99.72%]" src={imgDressGirlButterfly1} />
         </div>
       </div>
-      <p className="[word-break:break-word] font-['DM_Mono:Light',sans-serif] leading-[normal] not-italic relative shrink-0 text-[12px] text-black w-[267px]" data-node-id="60:1050">{`2025 // mixed media`}</p>
+      <ProjectDetails project="queen" nodeId="60:1050" />
     </div>
   );
 }
@@ -419,7 +435,7 @@ function Frame27Desktop() {
       <div className="aspect-[353/531] relative shrink-0 w-[353px]" data-name="Screenshot 2026-11-10 at 1.24.52 AM 1" data-node-id="115:617">
         <SiteImage alt="Phantom of the Opera silent film poster" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgScreenshot20261110At12452Am1} />
       </div>
-      <p className="[word-break:break-word] font-['DM_Mono:Light',sans-serif] leading-[normal] min-w-full not-italic relative shrink-0 text-[12px] text-black w-[min-content]" data-node-id="115:625">{`2026 // mixed media`}</p>
+      <ProjectDetails project="phantom" nodeId="115:625" />
     </div>
   );
 }
@@ -435,7 +451,7 @@ function Frame8Desktop() {
           <SiteImage alt="Girls" className="absolute h-full left-[-0.03%] max-w-none top-[-0.02%] w-[104.35%]" src={imgMeAndSoffffff51} />
         </div>
       </div>
-      <p className="[word-break:break-word] font-['DM_Mono:Light',sans-serif] leading-[normal] not-italic relative shrink-0 text-[12px] text-black whitespace-nowrap" data-node-id="60:1062">{`2025 // acrylic, watercolor`}</p>
+      <ProjectDetails project="girls" nodeId="60:1062" />
     </div>
   );
 }
@@ -449,7 +465,7 @@ function Frame9Desktop() {
       <div className="aspect-[377/469.742] relative shrink-0 w-[377px]" data-name="for annabel 1" data-node-id="63:1066">
         <SiteImage alt="For Annabel" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgForAnnabel1} />
       </div>
-      <p className="[word-break:break-word] font-['DM_Mono:Light',sans-serif] leading-[normal] not-italic relative shrink-0 text-[12px] text-black whitespace-nowrap" data-node-id="63:1076">{`2025 // pen, watercolor`}</p>
+      <ProjectDetails project="annabel" nodeId="63:1076" />
     </div>
   );
 }
@@ -463,7 +479,7 @@ function Frame5Desktop() {
   return (
     <div className="grid w-full shrink-0 grid-cols-[repeat(2,minmax(0,1fr))] items-start gap-x-[41px] gap-y-[50px] pl-[43px] pr-[50px] pt-[28px]" data-node-id="60:1028">
       {desktopProjectColumns.map(({ id, projects }) => (
-        <div key={id} className="grid min-w-0 grid-cols-[minmax(0,1fr)] gap-y-[50px] [&>div]:max-w-full [&>div>*]:max-w-full max-[1280px]:[&>div>p]:whitespace-normal">
+        <div key={id} className="grid min-w-0 grid-cols-[minmax(0,1fr)] gap-y-11 [&>div]:max-w-full [&>div]:gap-3 [&>div>*]:max-w-full max-[1280px]:[&>div>p]:whitespace-normal">
           {projects.map((Project) => <Project key={Project.name} />)}
         </div>
       ))}
