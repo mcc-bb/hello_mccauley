@@ -106,7 +106,7 @@ function AboutHero({ desktop = false }: { desktop?: boolean }) {
       {desktop ? <Frame2Desktop /> : <Frame2Mobile />}
       <div className="grid w-full max-w-[360px] flex-1 grid-cols-1 content-center items-center gap-10 pt-10 pb-[74px] text-center sm:text-left sm:max-w-[760px] sm:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)] sm:gap-[clamp(16px,5vw,64px)] sm:py-0">
         <Frame24Mobile1 />
-        <div className="flex min-w-0 flex-col items-center gap-2 sm:items-start">
+        <div className="flex min-w-0 flex-col items-center gap-2 sm:items-start md:-translate-x-4">
           <div className="flex h-[29.384px] w-[85.678px] items-center justify-center pointer-events-none" data-node-id="132:844">
             <div className="flex-none rotate-[-7.91deg]">
               <p className="[word-break:break-word] font-['Fraunces:Light_Italic',sans-serif] font-light italic leading-[normal] relative translate-y-2 text-[15px] text-black tracking-[0.07em] whitespace-nowrap" style={{ fontVariationSettings: '"SOFT" 0, "WONK" 1' }}>
