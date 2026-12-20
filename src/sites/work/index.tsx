@@ -8,7 +8,6 @@ const imgRedButterfly1 = "/assets/7badd0d611bb7b2dc02dd5fd79dc31f40080fcda.png";
 const imgDressGirlButterfly1 = "/assets/04d46ac51d31c2e4fc2d3098b7d6eb4560f41573.png";
 const imgHomeForSummer2ISeeTheGreenFlash1 = "/assets/aaec431b4570461ce7d1458c825501c2fe7a824a.png";
 const imgScreenshot20261110At12452Am1 = "/assets/97ec6c815e2758b8f7fe86082348a48ebe515566.png";
-const imgFloralSesamee1 = "/assets/457f1a4ad021beea4091a571aed838ee212caeab.png";
 const imgMeAndSoffffff51 = "/assets/838702e4830da586505da63126a7914d401918a7.png";
 const imgUntitledArtworkCopy111 = "/assets/7a75668012b72d081af1be99ec64fdb575c3c5b7.png";
 const imgForAnnabel1 = "/assets/ce2c5dbf566f81b311353e180b1d6f5aaa4b7851.png";
@@ -154,20 +153,6 @@ function Frame27Mobile() {
   );
 }
 
-function Frame29Mobile() {
-  return (
-    <div className="content-stretch flex flex-col gap-[6px] items-start justify-self-center overflow-clip px-px relative self-center shrink-0" data-node-id="132:776">
-      <p className="[word-break:break-word] font-['Fraunces:Light_Italic',sans-serif] font-light italic leading-[normal] min-w-full relative shrink-0 text-[13px] text-black tracking-[0.09em] w-[min-content]" style={{ fontVariationSettings: '"SOFT" 0, "WONK" 1' }} data-node-id="132:777">
-        brooklyn arts poster design
-      </p>
-      <div className="h-[390px] relative shrink-0 w-[292px]" data-name="floral sesamee 1" data-node-id="132:778">
-        <SiteImage alt="Brooklyn arts poster design" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgFloralSesamee1} />
-      </div>
-      <p className="[word-break:break-word] font-['DM_Mono:Light',sans-serif] leading-[normal] min-w-full not-italic relative shrink-0 text-[12px] text-black w-[min-content]" data-node-id="132:779">{`2026 // mixed media`}</p>
-    </div>
-  );
-}
-
 function Frame8Mobile() {
   return (
     <div className="content-stretch flex flex-col gap-[12px] items-start justify-center justify-self-center relative self-center shrink-0" data-node-id="132:780">
@@ -266,7 +251,6 @@ function Frame5Mobile() {
       <Frame7Mobile />
       <Frame10Mobile />
       <Frame27Mobile />
-      <Frame29Mobile />
       <Frame8Mobile />
       <Frame20Mobile />
       <Frame9Mobile />
@@ -440,20 +424,6 @@ function Frame27Desktop() {
   );
 }
 
-function Frame29Desktop() {
-  return (
-    <div className="content-stretch flex flex-col gap-[6px] items-start justify-self-center overflow-clip px-px relative self-center shrink-0" data-node-id="124:700">
-      <p className="[word-break:break-word] font-['Fraunces:Light_Italic',sans-serif] font-light italic leading-[normal] min-w-full relative shrink-0 text-[13px] text-black tracking-[0.09em] w-[min-content]" style={{ fontVariationSettings: '"SOFT" 0, "WONK" 1' }} data-node-id="124:702">
-        brooklyn arts poster design
-      </p>
-      <div className="aspect-[388/517] relative shrink-0 w-[388px]" data-name="floral sesamee 1" data-node-id="124:698">
-        <SiteImage alt="Brooklyn arts poster design" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgFloralSesamee1} />
-      </div>
-      <p className="[word-break:break-word] font-['DM_Mono:Light',sans-serif] leading-[normal] min-w-full not-italic relative shrink-0 text-[12px] text-black w-[min-content]" data-node-id="124:706">{`2026 // mixed media`}</p>
-    </div>
-  );
-}
-
 function Frame8Desktop() {
   return (
     <div className="content-stretch flex flex-col gap-[12px] items-start justify-center justify-self-center relative self-center shrink-0" data-node-id="60:1060">
@@ -485,7 +455,7 @@ function Frame9Desktop() {
 }
 
 const desktopProjectColumns = [
-  { id: "left", projects: [Frame31Desktop, Frame32Desktop, Frame7Desktop, Frame29Desktop] },
+  { id: "left", projects: [Frame31Desktop, Frame32Desktop, Frame7Desktop] },
   { id: "right", projects: [Frame6Desktop, Frame10Desktop, Frame27Desktop, Frame9Desktop] },
 ];
 
