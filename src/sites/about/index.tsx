@@ -78,14 +78,16 @@ function Frame23Mobile() {
 }
 
 function Frame24Mobile2() {
+  const bioLineBreak = "hidden min-[380px]:max-sm:block lg:block";
+
   return (
     <div className="content-stretch my-1 flex shrink-0 flex-col items-center justify-start relative sm:mx-4 sm:px-[15px]" data-node-id="169:25">
-      <p className="[word-break:break-word] font-['DM_Mono:Regular',sans-serif] leading-[normal] not-italic relative top-0 right-0 bottom-0 sm:left-[10px] shrink-0 text-black w-full max-w-[38ch] text-pretty sm:mx-[18px] my-0 p-0 text-[14px] lg:w-[39ch] lg:max-w-none lg:text-wrap left-[0px] ml-[5px] mr-[5px] text-left" data-node-id="169:26">
-        {`hi, i'm mccauley — a designer and`}<br className="hidden lg:block" />{" "}
-        {`illustrator in brooklyn, currently`}<br className="hidden lg:block" />{" "}
-        {`getting my mfa in communications`}<br className="hidden lg:block" />{" "}
-        {`design at pratt. i make playful work`}<br className="hidden lg:block" />{" "}
-        {`across type, illustration, motion, and`}<br className="hidden lg:block" />{" "}
+      <p className="[word-break:break-word] font-['DM_Mono:Regular',sans-serif] leading-[normal] not-italic relative top-0 right-0 bottom-0 sm:left-[10px] shrink-0 text-black w-full max-w-[38ch] text-pretty sm:mx-[18px] my-0 p-0 text-[14px] min-[380px]:max-sm:text-wrap lg:w-[39ch] lg:max-w-none lg:text-wrap left-[0px] ml-[5px] mr-[5px] text-left" data-node-id="169:26">
+        {`hi, i'm mccauley — a designer and`}<br className={bioLineBreak} />{" "}
+        {`illustrator in brooklyn, currently`}<br className={bioLineBreak} />{" "}
+        {`getting my mfa in communications`}<br className={bioLineBreak} />{" "}
+        {`design at pratt. i make playful work`}<br className={bioLineBreak} />{" "}
+        {`across type, illustration, motion, and`}<br className={bioLineBreak} />{" "}
         {`collage, both by hand and digitally.`}
       </p>
     </div>
