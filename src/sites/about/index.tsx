@@ -107,7 +107,7 @@ function AboutHero({ desktop = false }: { desktop?: boolean }) {
   return (
     <div className="bg-[#fffefc] flex min-h-[max(791px,100dvh)] w-full shrink-0 flex-col items-center overflow-clip px-[28px] py-[20px] relative sm:grid sm:min-h-dvh sm:grid-rows-[minmax(min-content,1fr)_auto_minmax(0,1fr)] sm:items-start sm:justify-items-center" data-name="Hero Section" data-node-id={desktop ? "60:174" : "132:838"}>
       {desktop ? <Frame2Desktop /> : <Frame2Mobile />}
-      <div className="flex-1 grid grid-cols-1 content-center items-center text-center gap-y-[44px] sm:text-left sm:w-[760px] sm:max-w-full sm:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)] sm:gap-x-[141px] sm:py-0 max-sm:-translate-y-[64px] h-[308px] pb-[5px] pt-[5px]">
+      <div className="flex-1 grid grid-cols-1 content-center items-center text-center gap-y-[56px] sm:text-left sm:w-[760px] sm:max-w-full sm:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)] sm:gap-x-[141px] sm:py-0 max-sm:-translate-y-[64px] h-[308px] pb-[5px] pt-[5px]">
         <Frame24Mobile1 />
         <div className="flex min-w-0 flex-col min-[1280px]:gap-y-2 sm:mt-0 sm:mr-0 sm:mb-0 sm:p-0 md:-translate-y-2 max-sm:w-fit max-sm:max-w-full max-sm:justify-self-center max-sm:ml-[-47px] h-full gap-[0px_8px] pb-[0px] pt-[0px] items-start justify-center mb-[-50px] mr-[-14px] mt-[-33px] pr-[20px] pl-[30px]">
           <div className="flex h-[29.384px] w-[85.678px] items-center justify-center pointer-events-none md:-translate-x-1/2 max-sm:-translate-x-1/2 max-[310px]:-translate-x-1/4" data-node-id="132:844">
