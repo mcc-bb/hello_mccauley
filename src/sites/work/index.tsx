@@ -455,7 +455,7 @@ function Frame9Desktop() {
 }
 
 const desktopProjectColumns = [
-  { id: "left", projects: [Frame31Desktop, Frame32Desktop, Frame7Desktop] },
+  { id: "left", projects: [Frame31Desktop, Frame32Desktop, Frame7Desktop, Frame8Desktop] },
   { id: "right", projects: [Frame6Desktop, Frame10Desktop, Frame27Desktop, Frame9Desktop] },
 ];
 
@@ -467,9 +467,6 @@ function Frame5Desktop() {
           {projects.map((Project) => <Project key={Project.name} />)}
         </div>
       ))}
-      <div className="col-span-2 grid min-w-0">
-        <Frame8Desktop />
-      </div>
     </div>
   );
 }
