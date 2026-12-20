@@ -220,7 +220,7 @@ function Frame9Mobile() {
 
 function WebAndInteractive({ compactPreview = false }: { compactPreview?: boolean }) {
   const projectTitle = (
-    <h2 className={`font-['Fraunces:Light_Italic',sans-serif] font-light italic leading-[normal] text-[13px] text-black tracking-[0.09em] ${compactPreview ? "" : "pt-[18px] pb-[18px]"}`} style={{ fontVariationSettings: '"SOFT" 0, "WONK" 1', textAlign: "left", paddingLeft: "16px", paddingRight: "16px" }}>
+    <h2 className={`font-['Fraunces:Light_Italic',sans-serif] font-light italic leading-[normal] text-[13px] text-black tracking-[0.09em] ${compactPreview ? "" : "px-[16px] pt-[18px] pb-[18px] text-left"}`} style={{ fontVariationSettings: '"SOFT" 0, "WONK" 1' }}>
       typographic haiku anthology
     </h2>
   );
@@ -234,24 +234,24 @@ function WebAndInteractive({ compactPreview = false }: { compactPreview?: boolea
       <div className={compactPreview ? "grid grid-cols-[repeat(2,minmax(0,1fr))] gap-x-[41px] pl-[43px] pr-[50px]" : ""}>
       <article className={`grid ${compactPreview ? "w-[420px] max-w-full justify-self-center gap-[15px] pt-[28px] pb-5" : "mx-auto max-w-[480px] grid-cols-[minmax(0,1fr)] gap-x-5 gap-y-0 py-0"}`}>
         {compactPreview && projectTitle}
-        <div style={compactPreview ? { width: "324px", paddingLeft: "0px", paddingRight: "0px", height: "264px", marginLeft: "12px", marginRight: "12px" } : undefined} className={`overflow-hidden rounded-lg border border-[#e6cfc9] ${compactPreview ? "w-full max-w-[420px]" : "mx-3 my-0 h-fit w-[324px] max-w-[calc(100%-24px)] p-0"}`}>
+        <div className={`overflow-hidden rounded-lg border border-[#e6cfc9] ${compactPreview ? "w-full max-w-[420px]" : "mx-3 my-0 h-fit w-[324px] max-w-[calc(100%-24px)] p-0"}`}>
           <div className={`flex items-center bg-[#f9eee9] text-[#793a32] ${compactPreview ? "gap-2 px-2 py-1 text-xs" : "h-[17px] gap-3 px-3 py-2 text-sm"}`}>
             <span aria-hidden="true" className="flex shrink-0 gap-1">
               <span className="size-1.5 rounded-full bg-current" />
               <span className="size-1.5 rounded-full bg-current" />
               <span className="size-1.5 rounded-full bg-current" />
             </span>
-            <span className="min-w-0 font-['DM_Mono:Regular',monospace] w-[255px] text-[13px]">{compactPreview ? "small poems, strange portraits" : ""}</span>
+            <span className={`min-w-0 font-['DM_Mono:Regular',monospace] ${compactPreview ? "" : "w-[255px] text-[13px]"}`}>{compactPreview ? "small poems, strange portraits" : ""}</span>
           </div>
           <div className="relative aspect-[1262/892]">
             <SiteImage alt="A butterfly, heart, and scattered stars drawn with keyboard symbols" className="block size-full object-contain" src="/assets/haiku-anthology-cover.png" />
           </div>
         </div>
         <div className={`min-w-0 ${compactPreview ? "" : "justify-self-center text-center"}`}>
-          <p style={{ maxWidth: "367px", width: "100%", textAlign: "left", paddingLeft: "16px", paddingRight: "16px", marginLeft: "0px", marginRight: "0px" }} className={`max-w-[45ch] font-['DM_Mono:Light',sans-serif] text-[12px] leading-[normal] text-black ${compactPreview ? "p-0" : "mt-3 mb-0 py-0"}`}>
+          <p className={`w-full max-w-[367px] font-['DM_Mono:Light',sans-serif] text-[12px] leading-[normal] text-black ${compactPreview ? "p-0" : "mx-0 mt-3 mb-0 px-[16px] py-0 text-left"}`}>
             a living anthology of three-line poems, each translated into a portrait made of keyboard marks.
           </p>
-          <a href="https://mcc-bb.github.io/typographic-haiku-anthology/" className={`inline-flex min-h-11 items-center gap-1.5 font-['DM_Mono:Regular',monospace] text-xs text-[#a13a31] underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-4 text-left w-full pl-[16px] pr-[16px] ${compactPreview ? "" : "pt-[11px] pb-[18px]"}`}>
+          <a href="https://mcc-bb.github.io/typographic-haiku-anthology/" className={`inline-flex min-h-11 items-center gap-1.5 font-['DM_Mono:Regular',monospace] text-xs text-[#a13a31] underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-4 ${compactPreview ? "" : "w-full px-[16px] pt-[11px] pb-[18px] text-left"}`}>
             explore the anthology <span aria-hidden="true">↗</span>
           </a>
         </div>
