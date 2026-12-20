@@ -220,7 +220,7 @@ function Frame9Mobile() {
 
 function WebAndInteractive({ compactPreview = false }: { compactPreview?: boolean }) {
   const projectTitle = (
-    <h2 className={`text-left font-['Fraunces:Light_Italic',sans-serif] font-light italic leading-[normal] text-[13px] text-black tracking-[0.09em] ${compactPreview ? "p-0" : "px-[16px] pt-[18px] pb-[18px]"}`} style={{ fontVariationSettings: '"SOFT" 0, "WONK" 1' }}>
+    <h2 className={`text-left font-['Fraunces:Light_Italic',sans-serif] font-light italic leading-[normal] text-[13px] text-black tracking-[0.09em] ${compactPreview ? "p-0" : "mx-auto w-full max-w-[367px] px-[16px] pt-[18px] pb-[18px]"}`} style={{ fontVariationSettings: '"SOFT" 0, "WONK" 1' }}>
       typographic haiku anthology
     </h2>
   );
@@ -246,7 +246,7 @@ function WebAndInteractive({ compactPreview = false }: { compactPreview?: boolea
             <SiteImage alt="A butterfly, heart, and scattered stars drawn with keyboard symbols" className="block size-full object-contain" src="/assets/haiku-anthology-cover.png" />
           </div>
         </div>
-        <div className={`min-w-0 ${compactPreview ? "" : "justify-self-center text-center"}`}>
+        <div className={`min-w-0 ${compactPreview ? "" : "w-full max-w-[367px] justify-self-center text-center"}`}>
           <p className={`w-full max-w-[367px] font-['DM_Mono:Light',sans-serif] text-[12px] leading-[normal] text-black ${compactPreview ? "p-0" : "mx-0 mt-3 mb-0 px-[16px] py-0 text-left"}`}>
             a living anthology of three-line poems, each translated into a portrait made of keyboard marks.
           </p>
