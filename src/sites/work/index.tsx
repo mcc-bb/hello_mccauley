@@ -220,7 +220,7 @@ function Frame9Mobile() {
 
 function WebAndInteractive({ compactPreview = false }: { compactPreview?: boolean }) {
   const projectTitle = (
-    <h2 className={`text-left font-['Fraunces:Light_Italic',sans-serif] font-light italic leading-[normal] text-[13px] text-black tracking-[0.09em] ${compactPreview ? "p-0" : "mx-auto w-full max-w-[367px] px-[16px] pt-[18px] pb-[18px]"}`} style={{ fontVariationSettings: '"SOFT" 0, "WONK" 1' }}>
+    <h2 className={`text-left font-['Fraunces:Light_Italic',sans-serif] font-light italic leading-[normal] text-[13px] text-black tracking-[0.09em] ${compactPreview ? "p-0 pl-0! pr-0!" : "mx-auto w-full max-w-[367px] px-[16px] pt-[18px] pb-[18px]"}`} style={{ fontVariationSettings: '"SOFT" 0, "WONK" 1' }}>
       typographic haiku anthology
     </h2>
   );
