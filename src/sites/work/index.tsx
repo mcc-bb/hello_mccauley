@@ -287,8 +287,8 @@ function HeroSectionMobile() {
   return (
     <div className="bg-[#fffefc] content-stretch flex flex-col gap-[36px] items-start overflow-clip pt-[20px] pb-4 px-[28px] max-[347px]:px-[14px] relative shrink-0 w-full" data-name="Hero Section" data-node-id="132:741">
       <Frame2Mobile />
-      <WebAndInteractive />
       <SelectedWork />
+      <WebAndInteractive />
       <button type="button" onClick={returnToTop} className="group min-h-11 shrink-0 self-center cursor-pointer px-4" data-name="return to top" data-node-id="132:831">
         <div className="flex flex-row items-center justify-center max-w-[inherit] size-full">
           <div className="content-stretch flex items-center justify-center max-w-[inherit] relative size-full">
@@ -517,8 +517,8 @@ function HeroSectionDesktop() {
   return (
     <div className="bg-[#fffefc] content-stretch flex flex-col gap-[36px] items-start overflow-clip pt-[20px] pb-4 px-[28px] relative shrink-0 w-full" data-name="Hero Section" data-node-id="60:813">
       <Frame2Desktop />
-      <WebAndInteractive compactPreview />
       <SelectedWork desktop />
+      <WebAndInteractive compactPreview />
       <button type="button" onClick={returnToTop} className="group min-h-11 shrink-0 self-center cursor-pointer px-4" data-name="return to top" data-node-id="118:686">
         <div className="flex flex-row items-center justify-center size-full">
           <div className="content-stretch flex items-center justify-center relative size-full">
