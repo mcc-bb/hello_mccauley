@@ -65,7 +65,7 @@ function Frame24Mobile() {
       <a className="block relative shrink-0" href="mailto:hello.mccauley@gmail.com" target="_self" data-node-id="132:842">
         <p className="[text-underline-position:from-font] cursor-pointer decoration-from-font decoration-solid leading-[normal] underline mt-[2px] mr-0 mb-0 max-sm:h-[33px] max-sm:ml-[-4px] max-sm:text-left">hello.mccauley@gmail.com</p>
       </a>
-      <a className="block relative shrink-0 sm:!min-h-0 sm:mt-[6px] sm:-mb-[22px] max-sm:-mt-[10px] text-[12px] text-black/60 hover:text-black" href="https://www.instagram.com/hellomccauley/" target="_blank" rel="noopener noreferrer"><p className="leading-[normal] m-0 max-sm:ml-[-4px] max-sm:text-left">instagram @hellomccauley</p></a>
+      <a className="block relative shrink-0 sm:!min-h-0 sm:-mt-[3px] sm:-mb-[15px] max-sm:-mt-[22px] text-[14px] text-black/60 hover:text-black" href="https://www.instagram.com/hellomccauley/" target="_blank" rel="noopener noreferrer"><p className="leading-[normal] m-0 max-sm:ml-[-4px] max-sm:text-left">instagram @hellomccauley</p></a>
     </div>
   );
 }
