@@ -71,7 +71,7 @@ function Frame24Mobile() {
 
 function Frame23Mobile() {
   return (
-    <div className="min-w-0 md:-translate-y-[6px] max-[1280px]:gap-0 max-sm:max-w-full [&_a]:grid [&_a]:min-h-11 [&_a]:max-w-full [&_a]:content-center" data-node-id="132:839">
+    <div className="min-w-0 md:-translate-y-[6px] max-sm:mt-[6px] max-[1280px]:gap-0 max-sm:max-w-full [&_a]:grid [&_a]:min-h-11 [&_a]:max-w-full [&_a]:content-center" data-node-id="132:839">
       <Frame24Mobile />
     </div>
   );
