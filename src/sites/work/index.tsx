@@ -220,7 +220,7 @@ function Frame9Mobile() {
 
 function WebAndInteractive({ compactPreview = false }: { compactPreview?: boolean }) {
   const projectTitle = (
-    <h2 className="font-['Fraunces:Light_Italic',sans-serif] font-light italic leading-[normal] text-[13px] text-black tracking-[0.09em]" style={{ fontVariationSettings: '"SOFT" 0, "WONK" 1' }}>
+    <h2 className="font-['Fraunces:Light_Italic',sans-serif] font-light italic leading-[normal] text-[13px] text-black tracking-[0.09em]" style={{ fontVariationSettings: '"SOFT" 0, "WONK" 1', textAlign: "left", paddingLeft: "17px", paddingRight: "17px" }}>
       typographic haiku anthology
     </h2>
   );
@@ -248,7 +248,7 @@ function WebAndInteractive({ compactPreview = false }: { compactPreview?: boolea
         </div>
         <div className={`min-w-0 ${compactPreview ? "" : "justify-self-center text-center"}`}>
           {!compactPreview && projectTitle}
-          <p style={{ maxWidth: "367px", width: "942px" }} className={`max-w-[45ch] font-['DM_Mono:Light',sans-serif] text-[12px] leading-[normal] text-black ${compactPreview ? "p-0" : "mt-3"}`}>
+          <p style={{ maxWidth: "367px", width: "942px", textAlign: "left", paddingLeft: "17px", paddingRight: "17px", marginLeft: "3px", marginRight: "3px" }} className={`max-w-[45ch] font-['DM_Mono:Light',sans-serif] text-[12px] leading-[normal] text-black ${compactPreview ? "p-0" : "mt-3"}`}>
             a living anthology of three-line poems, each translated into a portrait made of keyboard marks.
           </p>
           <a href="https://mcc-bb.github.io/typographic-haiku-anthology/" className="inline-flex min-h-11 items-center gap-1.5 font-['DM_Mono:Regular',monospace] text-xs text-[#a13a31] underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-4">
