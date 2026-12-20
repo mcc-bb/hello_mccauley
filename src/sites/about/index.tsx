@@ -63,7 +63,7 @@ function Frame24Mobile() {
   return (
     <div className="[word-break:break-word] content-stretch flex flex-col font-['DM_Mono:Regular',sans-serif] gap-[4px] items-start leading-[0] not-italic relative shrink-0 text-[15px] text-black max-w-full break-all" data-node-id="132:840">
       <a className="block relative shrink-0" href="mailto:hello.mccauley@gmail.com" target="_self" data-node-id="132:842">
-        <p className="[text-underline-position:from-font] cursor-pointer decoration-from-font decoration-solid leading-[normal] underline">hello.mccauley@gmail.com</p>
+        <p className="h-[33px] [text-underline-position:from-font] cursor-pointer decoration-from-font decoration-solid leading-[normal] underline">hello.mccauley@gmail.com</p>
       </a>
     </div>
   );
