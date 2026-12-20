@@ -214,8 +214,6 @@ function Frame9Mobile() {
   );
 }
 
-const desktopLeftProjectAlignment = "w-[557px] max-w-full justify-self-center";
-
 function WebAndInteractive({ compactPreview = false }: { compactPreview?: boolean }) {
   const projectTitle = (
     <h2 className="font-['Fraunces:Light_Italic',sans-serif] font-light italic leading-[normal] text-[13px] text-black tracking-[0.09em]" style={{ fontVariationSettings: '"SOFT" 0, "WONK" 1' }}>
@@ -229,7 +227,7 @@ function WebAndInteractive({ compactPreview = false }: { compactPreview?: boolea
         web &amp; interactive
       </h1>
       <div className={compactPreview ? "grid grid-cols-[repeat(2,minmax(0,1fr))] gap-x-[41px] pl-[43px] pr-[50px]" : ""}>
-      <article className={`grid pb-5 ${compactPreview ? `${desktopLeftProjectAlignment} gap-[15px] pt-[28px]` : "mx-auto max-w-[480px] gap-5 pt-5"}`}>
+      <article className={`grid pb-5 ${compactPreview ? "w-[420px] max-w-full justify-self-center gap-[15px] pt-[28px]" : "mx-auto max-w-[480px] gap-5 pt-5"}`}>
         {compactPreview && projectTitle}
         <div className={`overflow-hidden rounded-lg border border-[#e6cfc9] ${compactPreview ? "w-full max-w-[420px]" : ""}`}>
           <div className={`flex items-center bg-[#f9eee9] text-[#793a32] ${compactPreview ? "gap-2 px-2 py-1 text-xs" : "gap-3 px-3 py-2 text-sm"}`}>
@@ -361,7 +359,7 @@ function Frame2Desktop() {
 
 function Frame31Desktop() {
   return (
-    <div className={`content-stretch flex flex-col gap-[15px] items-start relative self-center shrink-0 ${desktopLeftProjectAlignment}`} data-node-id="146:33">
+    <div className="content-stretch flex w-[503px] max-w-full flex-col gap-[15px] items-start justify-self-center relative self-center shrink-0" data-node-id="146:33">
       <p className="[word-break:break-word] font-['Fraunces:Light_Italic',sans-serif] font-light italic leading-[normal] relative shrink-0 text-[13px] text-black tracking-[0.09em] w-[509px]" style={{ fontVariationSettings: '"SOFT" 0, "WONK" 1' }} data-node-id="146:25">
         duck type animation
       </p>
