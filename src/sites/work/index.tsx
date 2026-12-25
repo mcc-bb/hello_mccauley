@@ -1,5 +1,6 @@
 import { useActiveBreakpoint } from "./breakpoint";
 import { NavLinks, PortfolioVideo, SiteImage, returnToTop } from "../SiteControls";
+import imgHorsesCover from "../../../horses-have-faces-cover.jpg";
 const imgPinkButterfly1 = "/assets/94da57e83009c760d414bca5deb93c62be779d96.png";
 const imgUntitled21 = "/assets/da934278f7e9e7153679731fa74ebaf412490c70.png";
 const imgBlueButterfly1 = "/assets/da6c72b52a0d40b21bb5962a3612c4d02a969944.png";
@@ -218,6 +219,43 @@ function Frame9Mobile() {
   );
 }
 
+function HorsesHaveFaces({ compactPreview = false }: { compactPreview?: boolean }) {
+  const projectTitle = (
+    <h2 className={`text-left font-['Fraunces:Light_Italic',sans-serif] font-light italic leading-[normal] text-[13px] text-black tracking-[0.09em] ${compactPreview ? "p-0 pl-0! pr-0!" : "mx-auto w-full max-w-[367px] px-[16px] pt-[18px] pb-[18px]"}`} style={{ fontVariationSettings: '"SOFT" 0, "WONK" 1' }}>
+      the horses have faces
+    </h2>
+  );
+
+  return (
+    <>
+      {!compactPreview && projectTitle}
+    <article className={`grid ${compactPreview ? "w-[420px] max-w-full justify-self-center gap-[15px] pt-[28px] pb-5" : "mx-auto max-w-[480px] grid-cols-[minmax(0,1fr)] gap-x-5 gap-y-0 py-0"}`}>
+      {compactPreview && projectTitle}
+    <div className={`overflow-hidden rounded-lg border border-[#e6cfc9] ${compactPreview ? "w-full max-w-[420px]" : "mx-3 my-0 h-fit w-[324px] max-w-[calc(100%-24px)] p-0"}`}>
+    <div className={`flex items-center bg-[#f9eee9] text-[#793a32] ${compactPreview ? "h-6 px-2" : "h-[17px] px-3 py-2"}`}>
+    <span aria-hidden="true" className="flex shrink-0 gap-1">
+    <span className="size-1.5 rounded-full bg-current" />
+    <span className="size-1.5 rounded-full bg-current" />
+    <span className="size-1.5 rounded-full bg-current" />
+    </span>
+    </div>
+    <div className="relative aspect-[1262/892]">
+    <SiteImage alt="Blue Mountain by Vasily Kandinsky: riders on horseback in front of a blue mountain" className="block size-full object-cover object-bottom" src={imgHorsesCover} />
+    </div>
+    </div>
+    <div className={`min-w-0 ${compactPreview ? "" : "w-full max-w-[367px] justify-self-center text-center"}`}>
+    <p className={`w-full max-w-[367px] font-['DM_Mono:Light',sans-serif] text-[12px] leading-[normal] text-black ${compactPreview ? "p-0" : "mx-0 mt-3 mb-0 px-[16px] py-0 text-left"}`}>
+    a close read of <em>blue mountain</em> by vasily kandinsky, 1908–09
+    </p>
+    <a href="https://www.figma.com/proto/TTRCdlRx4E7qDVh6mXUztD/mccauley-bair---the-horses-have-faces-final?node-id=2-2&p=f&viewport=235%2C387%2C0.08&t=6jLvpySsqBMgoeOm-1&scaling=contain&content-scaling=fixed&starting-point-node-id=2%3A2&page-id=0%3A1" className={`inline-flex min-h-11 items-center gap-1.5 font-['DM_Mono:Regular',monospace] text-xs text-[#a13a31] underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-4 ${compactPreview ? "" : "w-full px-[16px] pt-[11px] pb-[18px] text-left"}`}>
+    explore the close read <span aria-hidden="true">↗</span>
+    </a>
+    </div>
+    </article>
+    </>
+  );
+}
+
 function WebAndInteractive({ compactPreview = false }: { compactPreview?: boolean }) {
   const projectTitle = (
     <h2 className={`text-left font-['Fraunces:Light_Italic',sans-serif] font-light italic leading-[normal] text-[13px] text-black tracking-[0.09em] ${compactPreview ? "p-0 pl-0! pr-0!" : "mx-auto w-full max-w-[367px] px-[16px] pt-[18px] pb-[18px]"}`} style={{ fontVariationSettings: '"SOFT" 0, "WONK" 1' }}>
@@ -255,6 +293,7 @@ function WebAndInteractive({ compactPreview = false }: { compactPreview?: boolea
           </a>
         </div>
       </article>
+        <HorsesHaveFaces compactPreview={compactPreview} />
       </div>
     </section>
   );
