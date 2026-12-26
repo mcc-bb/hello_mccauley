@@ -1,5 +1,5 @@
 import AppleBookCarousel from "./AppleBookCarousel";
-import SusanKareCarousel from "../../../SusanKareCarousel-1";
+import SusanKareCarousel from "../../../HelloSusanKare";
 
 import { useActiveBreakpoint } from "./breakpoint";
 import { NavLinks, PortfolioVideo, SiteImage, returnToTop } from "../SiteControls";
@@ -292,7 +292,7 @@ function Frame27Mobile() {
       </p>
       <div
         className="h-[418px] relative shrink-0 w-[278px]"
-        data-name="Screenshot 2026-11-10 at 1.24.52 AM 1"
+        data-name="Screenshot 2026-11-10 at 1.24.52 AM 1"
         data-node-id="132:766"
       >
         <SiteImage
@@ -843,7 +843,7 @@ function Frame27Desktop() {
       </p>
       <div
         className="aspect-[353/531] relative shrink-0 w-[353px]"
-        data-name="Screenshot 2026-11-10 at 1.24.52 AM 1"
+        data-name="Screenshot 2026-11-10 at 1.24.52 AM 1"
         data-node-id="115:617"
       >
         <SiteImage
