@@ -1,5 +1,5 @@
 import AppleBookCarousel from "./AppleBookCarousel";
-import SusanKareCarousel from "../../../HelloSusanKareSpread";
+import SusanKareCarousel from "../../../HelloSusanKareSpread2";
 
 import { useActiveBreakpoint } from "./breakpoint";
 import { NavLinks, PortfolioVideo, SiteImage, returnToTop } from "../SiteControls";
