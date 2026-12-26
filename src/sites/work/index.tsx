@@ -1,5 +1,5 @@
 import AppleBookCarousel from "./AppleBookCarousel";
-import SusanKareCarousel from "../../../HelloSusanKare";
+import SusanKareCarousel from "../../../HelloSusanKareSpread";
 
 import { useActiveBreakpoint } from "./breakpoint";
 import { NavLinks, PortfolioVideo, SiteImage, returnToTop } from "../SiteControls";
@@ -918,8 +918,8 @@ function Frame9Desktop() {
 }
 
 const desktopProjectColumns = [
-  { id: "left", projects: [SusanKareCarousel, Frame31Desktop, Frame32Desktop, Frame27Desktop, Frame8Desktop, AppleBookCarousel] },
-  { id: "right", projects: [Frame6Desktop, Frame10Desktop, Frame7Desktop, Frame9Desktop] },
+  { id: "left", projects: [SusanKareCarousel, Frame31Desktop, Frame32Desktop, Frame27Desktop, Frame8Desktop] },
+  { id: "right", projects: [Frame6Desktop, Frame10Desktop, Frame7Desktop, Frame9Desktop, AppleBookCarousel] },
 ];
 
 function Frame5Desktop() {
