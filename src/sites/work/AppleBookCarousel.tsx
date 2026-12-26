@@ -14,7 +14,7 @@ export default function AppleBookCarousel({
   open = openImage,
   back = backImage,
   title = "apple book",
-  caption = "2026 // handmade book (decorative paper)",
+  caption = "2026 // handmade apple book (paper made from apple pulp)",
 }: Props) {
   const slides = [
     {
