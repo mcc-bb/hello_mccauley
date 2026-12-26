@@ -1,5 +1,5 @@
 import AppleBookCarousel from "./AppleBookCarousel";
-
+import SusanKareCarousel from "../../../SusanKareCarousel-1";
 
 import { useActiveBreakpoint } from "./breakpoint";
 import { NavLinks, PortfolioVideo, SiteImage, returnToTop } from "../SiteControls";
@@ -437,7 +437,7 @@ function HorsesHaveFaces({ compactPreview = false }: { compactPreview?: boolean 
         <div
           className={`min-w-0 ${compactPreview ? "" : "w-full max-w-[367px] justify-self-center text-center"}`}
         >
-          <p
+          <p style={{ paddingLeft: "2px", paddingRight: "2px" }}
             className={`w-full max-w-[367px] font-['DM_Mono:Light',sans-serif] text-[12px] leading-[normal] text-black ${compactPreview ? "p-0" : "mx-0 mt-3 mb-0 px-[16px] py-0 text-left"}`}
           >
             a close read of <em>blue mountain</em> by vasily kandinsky, 1908–09
@@ -533,6 +533,7 @@ function Frame5Mobile() {
       className="grid-cols-[minmax(0,1fr)] auto-rows-auto inline-grid gap-x-0 gap-y-7 w-[368px] max-w-[calc(100vw-28px)] pl-[clamp(0px,calc(100vw-375px),20px)] pr-[clamp(0px,calc(100vw-375px),28px)] pt-5 relative shrink-0 [&>div]:max-w-full [&>div]:gap-3 [&>div>div]:max-w-full max-[347px]:[&_p]:whitespace-normal"
       data-node-id="132:751"
     >
+      <SusanKareCarousel />
       <DuckTypeMobile />
       <Frame6Mobile />
       <Frame32Mobile />
@@ -541,6 +542,7 @@ function Frame5Mobile() {
       <Frame27Mobile />
       <Frame8Mobile />
       <Frame9Mobile />
+      <AppleBookCarousel />
     </div>
   );
 }
@@ -916,7 +918,7 @@ function Frame9Desktop() {
 }
 
 const desktopProjectColumns = [
-  { id: "left", projects: [Frame31Desktop, Frame32Desktop, Frame27Desktop, Frame8Desktop, AppleBookCarousel] },
+  { id: "left", projects: [SusanKareCarousel, Frame31Desktop, Frame32Desktop, Frame27Desktop, Frame8Desktop, AppleBookCarousel] },
   { id: "right", projects: [Frame6Desktop, Frame10Desktop, Frame7Desktop, Frame9Desktop] },
 ];
 
