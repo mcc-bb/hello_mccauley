@@ -1,5 +1,6 @@
 import { useActiveBreakpoint } from "./breakpoint";
 import { NavLinks, SiteImage } from "../SiteControls";
+import AboutLinks from "../../../AboutLinks";
 const imgUntitled21 = "/assets/da934278f7e9e7153679731fa74ebaf412490c70.png";
 const imgPinkButterfly1 = "/assets/94da57e83009c760d414bca5deb93c62be779d96.png";
 const imgBlueButterfly1 = "/assets/da6c72b52a0d40b21bb5962a3612c4d02a969944.png";
@@ -65,7 +66,8 @@ function Frame24Mobile() {
       <a className="block relative shrink-0" href="mailto:hello.mccauley@gmail.com" target="_self" data-node-id="132:842">
         <p className="[text-underline-position:from-font] cursor-pointer decoration-from-font decoration-solid leading-[normal] underline mt-[2px] mr-0 mb-0 max-sm:h-[33px] max-sm:ml-[-4px] max-sm:text-left">hello.mccauley@gmail.com</p>
       </a>
-      <a className="block relative shrink-0 sm:!min-h-0 sm:-mt-[9px] sm:-mb-[9px] max-sm:-mt-[27px] text-[14px] text-[#c94a2f] hover:text-[#b0281c]" href="https://www.instagram.com/hellomccauley/" target="_blank" rel="noopener noreferrer"><p className="leading-[normal] m-0 max-sm:ml-[-4px] max-sm:text-left">instagram @hellomccauley</p></a>
+      <a className="max-sm:!-mt-[18px] max-sm:!min-h-[27px] block relative shrink-0 sm:!min-h-0 sm:-mt-[9px] sm:-mb-[9px] max-sm:-mt-[27px] text-[14px] text-[#c94a2f] hover:text-[#b0281c]" href="https://www.instagram.com/hellomccauley/" target="_blank" rel="noopener noreferrer"><p className="leading-[normal] m-0 max-sm:ml-[-4px] max-sm:text-left">instagram @hellomccauley</p></a>
+      <AboutLinks />
     </div>
   );
 }
