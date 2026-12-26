@@ -1,5 +1,6 @@
 import { useActiveBreakpoint } from "./breakpoint";
 import { NavLinks, SiteImage } from "../SiteControls";
+import HomeScribble from "../../../HomeScribble";
 const imgGreenButterfly1 = "/assets/2b90a19abf5de93eaecbc2949b51c0fb337517fc.png";
 const imgUntitled21 = "/assets/da934278f7e9e7153679731fa74ebaf412490c70.png";
 const imgBlueButterfly1 = "/assets/da6c72b52a0d40b21bb5962a3612c4d02a969944.png";
@@ -17,7 +18,7 @@ function Frame2Mobile() {
 
 function HeroSectionMobile() {
   return (
-    <div className="bg-[#fffefc] content-stretch flex flex-col h-[815px] items-start justify-between overflow-clip px-[28px] py-[20px] relative shrink-0 w-full" data-name="Hero Section" data-node-id="132:726">
+    <div className="bg-[#fffefc]/0 content-stretch flex flex-col h-[815px] items-start justify-between overflow-clip px-[28px] py-[20px] relative shrink-0 w-full" data-name="Hero Section" data-node-id="132:726">
       <div className="absolute flex h-[50.359px] items-center justify-center left-[36px] top-[40px] w-[55.494px] pointer-events-none" data-node-id="132:727">
         <div className="flex-none rotate-[161.99deg]">
           <div className="h-[38px] relative w-[46px]" data-name="green butterfly 1">
@@ -74,7 +75,7 @@ function HeroSectionMobile() {
 function MobileMobile() {
   return (
     <div className="bg-white content-stretch flex flex-col items-start relative min-h-[868px] w-full" data-breakpoint="true" data-breakpoint-id="node-132_725" data-height="868" data-name="Mobile" data-node-id="132:725" data-width="375">
-      <HeroSectionMobile />
+      <HomeScribble /><HeroSectionMobile />
     </div>
   );
 }
@@ -89,7 +90,7 @@ function Frame2Desktop() {
 
 function HeroSectionDesktop() {
   return (
-    <div className="bg-[#fffefc] content-stretch flex flex-col h-[815px] items-start justify-between overflow-clip px-[28px] py-[20px] relative shrink-0 w-full" data-name="Hero Section" data-node-id="60:117">
+    <div className="bg-[#fffefc]/0 content-stretch flex flex-col h-[815px] items-start justify-between overflow-clip px-[28px] py-[20px] relative shrink-0 w-full" data-name="Hero Section" data-node-id="60:117">
       <div className="absolute flex h-[50.359px] items-center justify-center left-[36px] top-[40px] w-[55.494px] pointer-events-none" data-node-id="60:161">
         <div className="flex-none rotate-[161.99deg]">
           <div className="h-[38px] relative w-[46px]" data-name="green butterfly 1">
@@ -146,6 +147,7 @@ function HeroSectionDesktop() {
 function DesktopDesktop() {
   return (
     <div className="bg-white content-stretch flex flex-col items-start relative min-h-[868px] w-full" data-breakpoint="true" data-breakpoint-id="node-60_116" data-height="868" data-name="Desktop" data-node-id="60:116" data-width="1280">
+      <HomeScribble />
       <HeroSectionDesktop />
     </div>
   );
