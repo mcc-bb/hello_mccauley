@@ -5,16 +5,16 @@ export default function WatchedPot({ compactPreview = false }: { compactPreview?
   return (
     <div className={compactPreview ? "min-w-0" : ""}>
       <article
-        className={compactPreview ? "grid grid-cols-[minmax(0,1fr)] gap-[15px] pt-[28px] pb-5" : "mx-auto max-w-[367px] pb-[10px]"}
+        className={compactPreview ? "grid grid-cols-[minmax(0,1fr)] gap-[15px] pt-[28px] pb-5" : "pb-[10px]"}
       >
         <h2
-          className={`text-left font-['Fraunces:Light_Italic',sans-serif] font-light italic leading-[normal] text-[13px] text-black tracking-[0.09em] ${compactPreview ? "" : "px-[16px] py-[18px]"}`}
+          className={`text-left font-['Fraunces:Light_Italic',sans-serif] font-light italic leading-[normal] text-[13px] text-black tracking-[0.09em] ${compactPreview ? "" : "py-[18px]"}`}
           style={{ fontVariationSettings: '"SOFT" 0, "WONK" 1' }}
         >
           a watched pot never boils
         </h2>
         <div
-          className={`overflow-hidden rounded-lg border border-[#e6cfc9] ${compactPreview ? "" : "mx-3 w-[324px] max-w-[calc(100%-24px)]"}`}
+          className={`overflow-hidden rounded-lg border border-[#e6cfc9] ${compactPreview ? "" : "w-full"}`}
         >
           <div
             className={`flex items-center bg-[#f9eee9] text-[#793a32] ${compactPreview ? "h-6 px-2" : "h-[17px] px-3 py-2"}`}
@@ -34,7 +34,7 @@ export default function WatchedPot({ compactPreview = false }: { compactPreview?
           />
         </div>
         <div
-          className={`font-['DM_Mono:Light',sans-serif] text-[12px] leading-[normal] text-black ${compactPreview ? "" : "mt-3 px-[16px]"}`}
+          className={`font-['DM_Mono:Light',sans-serif] text-[12px] leading-[normal] text-black ${compactPreview ? "" : "mt-3"}`}
         >
           <p>2026 {"//"} interactive animation (p5.js, webcam)</p>
           <p className="mt-3">

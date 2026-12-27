@@ -186,7 +186,7 @@ function Frame6Mobile() {
       <PortfolioVideo
         {...portfolioVideos.sesamee}
         fit="fill"
-        className="h-[213px] relative shrink-0 w-[320px] bg-white"
+        className="aspect-[320/213] relative shrink-0 w-full bg-white"
         name="sesamee_timepiece_web_v2 1"
         nodeId="132:754"
       />
@@ -211,7 +211,7 @@ function Frame32Mobile() {
       <PortfolioVideo
         {...portfolioVideos.tomatoGirls}
         fit="fill"
-        className="h-[213px] relative shrink-0 w-[320px]"
+        className="aspect-[320/213] relative shrink-0 w-full"
         name="sesamee_timepiece_web_v2 1"
         nodeId="176:51"
       />
@@ -234,7 +234,7 @@ function Frame7Mobile() {
         queen
       </p>
       <div
-        className="h-[393px] relative shrink-0 w-[305px]"
+        className="aspect-[305/393] relative shrink-0 w-full"
         data-name="dress girl butterfly 1"
         data-node-id="132:762"
       >
@@ -265,7 +265,7 @@ function Frame10Mobile() {
         home for the summer, i see the green flash
       </p>
       <div
-        className="h-[232px] relative shrink-0 w-[291px]"
+        className="aspect-[291/232] relative shrink-0 w-full"
         data-name="home for summer 2 , i see the green flash 1"
         data-node-id="132:758"
       >
@@ -294,7 +294,7 @@ function Frame27Mobile() {
         phantom of the opera silent film poster
       </p>
       <div
-        className="h-[418px] relative shrink-0 w-[278px]"
+        className="aspect-[278/418] relative shrink-0 w-full"
         data-name="Screenshot 2026-11-10 at 1.24.52 AM 1"
         data-node-id="132:766"
       >
@@ -323,7 +323,7 @@ function Frame8Mobile() {
         girls
       </p>
       <div
-        className="h-[216px] relative shrink-0 w-[314px]"
+        className="aspect-[314/216] relative shrink-0 w-full"
         data-name="me and soffffff-5 1"
         data-node-id="132:782"
       >
@@ -385,7 +385,7 @@ function Frame9Mobile() {
         for annabel
       </p>
       <div
-        className="h-[374px] relative shrink-0 w-[300px]"
+        className="aspect-[300/374] relative shrink-0 w-full"
         data-name="for annabel 1"
         data-node-id="132:811"
       >
@@ -403,7 +403,7 @@ function Frame9Mobile() {
 function HorsesHaveFaces({ compactPreview = false }: { compactPreview?: boolean }) {
   const projectTitle = (
     <h2
-      className={`text-left font-['Fraunces:Light_Italic',sans-serif] font-light italic leading-[normal] text-[13px] text-black tracking-[0.09em] ${compactPreview ? "p-0 pl-0! pr-0!" : "mx-auto w-full max-w-[367px] px-[16px] pt-[18px] pb-[18px]"}`}
+      className={`text-left font-['Fraunces:Light_Italic',sans-serif] font-light italic leading-[normal] text-[13px] text-black tracking-[0.09em] ${compactPreview ? "p-0 pl-0! pr-0!" : "w-full pt-[18px] pb-[18px]"}`}
       style={{ fontVariationSettings: '"SOFT" 0, "WONK" 1' }}
     >
       the horses have faces
@@ -418,7 +418,7 @@ function HorsesHaveFaces({ compactPreview = false }: { compactPreview?: boolean 
       >
         {compactPreview && projectTitle}
         <div
-          className={`overflow-hidden rounded-lg border border-[#e6cfc9] ${compactPreview ? "w-full" : "mx-3 my-0 h-fit w-[324px] max-w-[calc(100%-24px)] p-0"}`}
+          className={`overflow-hidden rounded-lg border border-[#e6cfc9] ${compactPreview ? "w-full" : "h-fit w-full"}`}
         >
           <div
             className={`flex items-center bg-[#f9eee9] text-[#793a32] ${compactPreview ? "h-6 px-2" : "h-[17px] px-3 py-2"}`}
@@ -438,16 +438,16 @@ function HorsesHaveFaces({ compactPreview = false }: { compactPreview?: boolean 
           </div>
         </div>
         <div
-          className={`min-w-0 ${compactPreview ? "" : "w-full max-w-[367px] justify-self-center text-center"}`}
+          className={`min-w-0 ${compactPreview ? "" : "w-full"}`}
         >
           <p
-            className={`w-full font-['DM_Mono:Light',sans-serif] text-[12px] leading-[normal] text-black ${compactPreview ? "p-0" : "mx-0 mt-3 mb-0 px-[16px] py-0 text-left"}`}
+            className={`w-full font-['DM_Mono:Light',sans-serif] text-[12px] leading-[normal] text-black ${compactPreview ? "p-0" : "mt-3 text-left"}`}
           >
             a close read of <em>blue mountain</em> by vasily kandinsky, 1908–09
           </p>
           <a
             href="https://www.figma.com/proto/TTRCdlRx4E7qDVh6mXUztD/mccauley-bair---the-horses-have-faces-final?node-id=2-2&p=f&viewport=235%2C387%2C0.08&t=6jLvpySsqBMgoeOm-1&scaling=contain&content-scaling=fixed&starting-point-node-id=2%3A2&page-id=0%3A1"
-            className={`inline-flex min-h-11 items-center gap-1.5 font-['DM_Mono:Regular',monospace] text-xs text-[#a13a31] underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-4 ${compactPreview ? "" : "w-full px-[16px] pt-[11px] pb-[18px] text-left"}`}
+            className={`inline-flex min-h-11 items-center gap-1.5 font-['DM_Mono:Regular',monospace] text-xs text-[#a13a31] underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-4 ${compactPreview ? "" : "w-full pt-[11px] pb-[18px] text-left"}`}
           >
             explore the close read <span aria-hidden="true">↗</span>
           </a>
@@ -460,7 +460,7 @@ function HorsesHaveFaces({ compactPreview = false }: { compactPreview?: boolean 
 function WebAndInteractive({ compactPreview = false }: { compactPreview?: boolean }) {
   const projectTitle = (
     <h2
-      className={`text-left font-['Fraunces:Light_Italic',sans-serif] font-light italic leading-[normal] text-[13px] text-black tracking-[0.09em] ${compactPreview ? "p-0 pl-0! pr-0!" : "mx-auto w-full max-w-[367px] px-[16px] pt-[18px] pb-[18px]"}`}
+      className={`text-left font-['Fraunces:Light_Italic',sans-serif] font-light italic leading-[normal] text-[13px] text-black tracking-[0.09em] ${compactPreview ? "p-0 pl-0! pr-0!" : "w-full pt-[18px] pb-[18px]"}`}
       style={{ fontVariationSettings: '"SOFT" 0, "WONK" 1' }}
     >
       typographic haiku anthology
@@ -468,7 +468,7 @@ function WebAndInteractive({ compactPreview = false }: { compactPreview?: boolea
   );
 
   return (
-    <section aria-labelledby="web-interactive" className="w-full self-center pt-3">
+    <section aria-labelledby="web-interactive" className={`w-full self-center pt-3 ${compactPreview ? "" : "max-w-[420px]"}`}>
       <h1
         id="web-interactive"
         className="border-b border-[#e6cfc9] pb-3 text-left font-['DM_Mono:Regular',monospace] text-xs tracking-[0.09em] text-[#a13a31]"
@@ -490,7 +490,7 @@ function WebAndInteractive({ compactPreview = false }: { compactPreview?: boolea
         >
           {compactPreview && projectTitle}
           <div
-            className={`overflow-hidden rounded-lg border border-[#e6cfc9] ${compactPreview ? "w-full" : "mx-3 my-0 h-fit w-[324px] max-w-[calc(100%-24px)] p-0"}`}
+            className={`overflow-hidden rounded-lg border border-[#e6cfc9] ${compactPreview ? "w-full" : "h-fit w-full"}`}
           >
             <div
               className={`flex items-center bg-[#f9eee9] text-[#793a32] ${compactPreview ? "h-6 px-2" : "h-[17px] px-3 py-2"}`}
@@ -510,17 +510,17 @@ function WebAndInteractive({ compactPreview = false }: { compactPreview?: boolea
             </div>
           </div>
           <div
-            className={`min-w-0 ${compactPreview ? "" : "w-full max-w-[367px] justify-self-center text-center"}`}
+            className={`min-w-0 ${compactPreview ? "" : "w-full"}`}
           >
             <p
-              className={`w-full font-['DM_Mono:Light',sans-serif] text-[12px] leading-[normal] text-black ${compactPreview ? "p-0" : "mx-0 mt-3 mb-0 px-[16px] py-0 text-left"}`}
+              className={`w-full font-['DM_Mono:Light',sans-serif] text-[12px] leading-[normal] text-black ${compactPreview ? "p-0" : "mt-3 text-left"}`}
             >
               a living anthology of three-line poems, each translated into a portrait made of
               keyboard marks.
             </p>
             <a
               href="https://mcc-bb.github.io/typographic-haiku-anthology/"
-              className={`inline-flex min-h-11 items-center gap-1.5 font-['DM_Mono:Regular',monospace] text-xs text-[#a13a31] underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-4 ${compactPreview ? "" : "w-full px-[16px] pt-[11px] pb-[18px] text-left"}`}
+              className={`inline-flex min-h-11 items-center gap-1.5 font-['DM_Mono:Regular',monospace] text-xs text-[#a13a31] underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-4 ${compactPreview ? "" : "w-full pt-[11px] pb-[18px] text-left"}`}
             >
               explore the anthology <span aria-hidden="true">↗</span>
             </a>
@@ -535,7 +535,7 @@ function WebAndInteractive({ compactPreview = false }: { compactPreview?: boolea
 function Frame5Mobile() {
   return (
     <div
-      className="grid-cols-[minmax(0,1fr)] auto-rows-auto inline-grid gap-x-0 gap-y-7 w-[368px] max-w-[calc(100vw-28px)] pl-[clamp(0px,calc(100vw-375px),20px)] pr-[clamp(0px,calc(100vw-375px),28px)] pt-5 relative shrink-0 [&>div]:max-w-full [&>div]:gap-3 [&>div>div]:max-w-full max-[347px]:[&_p]:whitespace-normal"
+      className="grid-cols-[minmax(0,1fr)] auto-rows-auto inline-grid gap-x-0 gap-y-7 w-full max-w-[420px] self-center pt-5 relative shrink-0 [&>div]:w-full [&>div]:max-w-full! [&_[aria-live]+button]:-mr-[9px] [&>div:last-child_[aria-live]+button]:-mr-[14px] [&>div]:gap-3 [&>div>div]:max-w-full max-[347px]:[&_p]:whitespace-normal"
       data-node-id="132:751"
     >
       <SusanKareCarousel />
