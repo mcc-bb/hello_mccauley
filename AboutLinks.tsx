@@ -1,4 +1,4 @@
-import resume from "./mccauley-bair-resume.pdf";
+import resume from "./mccauley-bair-resume-1.pdf";
 
 const links = [
   { label: "linkedin", href: "https://www.linkedin.com/in/mccauley-bair/" },
