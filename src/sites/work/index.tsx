@@ -5,6 +5,7 @@ import WatchedPot from "../../../WatchedPot";
 
 import { useActiveBreakpoint } from "./breakpoint";
 import { NavLinks, PortfolioVideo, SiteImage, returnToTop } from "../SiteControls";
+import imgHaikuCover from "../../../haiku-anthology-cover-2.png";
 import imgHorsesCover from "../../../horses-have-faces-cover.jpg";
 const imgPinkButterfly1 = "/assets/94da57e83009c760d414bca5deb93c62be779d96.png";
 const imgUntitled21 = "/assets/da934278f7e9e7153679731fa74ebaf412490c70.png";
@@ -413,11 +414,11 @@ function HorsesHaveFaces({ compactPreview = false }: { compactPreview?: boolean 
     <>
       {!compactPreview && projectTitle}
       <article
-        className={`grid ${compactPreview ? "w-[420px] max-w-full justify-self-center gap-[15px] pt-[28px] pb-5" : "mx-auto max-w-[480px] grid-cols-[minmax(0,1fr)] gap-x-5 gap-y-0 py-0"}`}
+        className={`grid ${compactPreview ? "w-[560px] max-w-full justify-self-center gap-[15px] pt-[28px] pb-5" : "mx-auto max-w-[480px] grid-cols-[minmax(0,1fr)] gap-x-5 gap-y-0 py-0"}`}
       >
         {compactPreview && projectTitle}
         <div
-          className={`overflow-hidden rounded-lg border border-[#e6cfc9] ${compactPreview ? "w-full max-w-[420px]" : "mx-3 my-0 h-fit w-[324px] max-w-[calc(100%-24px)] p-0"}`}
+          className={`overflow-hidden rounded-lg border border-[#e6cfc9] ${compactPreview ? "w-full" : "mx-3 my-0 h-fit w-[324px] max-w-[calc(100%-24px)] p-0"}`}
         >
           <div
             className={`flex items-center bg-[#f9eee9] text-[#793a32] ${compactPreview ? "h-6 px-2" : "h-[17px] px-3 py-2"}`}
@@ -428,7 +429,7 @@ function HorsesHaveFaces({ compactPreview = false }: { compactPreview?: boolean 
               <span className="size-1.5 rounded-full bg-current" />
             </span>
           </div>
-          <div className="relative aspect-[1262/892]">
+          <div className="relative aspect-[1600/998]">
             <SiteImage
               alt="Blue Mountain by Vasily Kandinsky: riders on horseback in front of a blue mountain"
               className="block size-full object-cover object-bottom"
@@ -439,8 +440,8 @@ function HorsesHaveFaces({ compactPreview = false }: { compactPreview?: boolean 
         <div
           className={`min-w-0 ${compactPreview ? "" : "w-full max-w-[367px] justify-self-center text-center"}`}
         >
-          <p style={{ paddingLeft: "2px", paddingRight: "2px" }}
-            className={`w-full max-w-[367px] font-['DM_Mono:Light',sans-serif] text-[12px] leading-[normal] text-black ${compactPreview ? "p-0" : "mx-0 mt-3 mb-0 px-[16px] py-0 text-left"}`}
+          <p
+            className={`w-full font-['DM_Mono:Light',sans-serif] text-[12px] leading-[normal] text-black ${compactPreview ? "p-0" : "mx-0 mt-3 mb-0 px-[16px] py-0 text-left"}`}
           >
             a close read of <em>blue mountain</em> by vasily kandinsky, 1908–09
           </p>
@@ -479,16 +480,16 @@ function WebAndInteractive({ compactPreview = false }: { compactPreview?: boolea
       <div
         className={
           compactPreview
-            ? "grid grid-cols-[repeat(2,minmax(0,1fr))] gap-x-[41px] pl-[43px] pr-[50px]"
+            ? "grid grid-cols-[minmax(0,1fr)] pl-[43px] pr-[50px]"
             : ""
         }
       >
         <article
-          className={`grid ${compactPreview ? "w-[420px] max-w-full justify-self-center gap-[15px] pt-[28px] pb-5" : "mx-auto max-w-[480px] grid-cols-[minmax(0,1fr)] gap-x-5 gap-y-0 py-0"}`}
+          className={`grid ${compactPreview ? "w-[560px] max-w-full justify-self-center gap-[15px] pt-[28px] pb-5" : "mx-auto max-w-[480px] grid-cols-[minmax(0,1fr)] gap-x-5 gap-y-0 py-0"}`}
         >
           {compactPreview && projectTitle}
           <div
-            className={`overflow-hidden rounded-lg border border-[#e6cfc9] ${compactPreview ? "w-full max-w-[420px]" : "mx-3 my-0 h-fit w-[324px] max-w-[calc(100%-24px)] p-0"}`}
+            className={`overflow-hidden rounded-lg border border-[#e6cfc9] ${compactPreview ? "w-full" : "mx-3 my-0 h-fit w-[324px] max-w-[calc(100%-24px)] p-0"}`}
           >
             <div
               className={`flex items-center bg-[#f9eee9] text-[#793a32] ${compactPreview ? "h-6 px-2" : "h-[17px] px-3 py-2"}`}
@@ -499,11 +500,11 @@ function WebAndInteractive({ compactPreview = false }: { compactPreview?: boolea
                 <span className="size-1.5 rounded-full bg-current" />
               </span>
             </div>
-            <div className="relative aspect-[1262/892]">
+            <div className="relative aspect-[1600/998]">
               <SiteImage
-                alt="A butterfly, heart, and scattered stars drawn with keyboard symbols"
-                className="block size-full object-contain"
-                src="/assets/haiku-anthology-cover.png"
+                alt="The anthology's opening page, with the words small poems, strange portraits beside an envelope and a butterfly drawn with keyboard symbols"
+                className="block size-full object-cover"
+                src={imgHaikuCover}
               />
             </div>
           </div>
@@ -511,7 +512,7 @@ function WebAndInteractive({ compactPreview = false }: { compactPreview?: boolea
             className={`min-w-0 ${compactPreview ? "" : "w-full max-w-[367px] justify-self-center text-center"}`}
           >
             <p
-              className={`w-full max-w-[367px] font-['DM_Mono:Light',sans-serif] text-[12px] leading-[normal] text-black ${compactPreview ? "p-0" : "mx-0 mt-3 mb-0 px-[16px] py-0 text-left"}`}
+              className={`w-full font-['DM_Mono:Light',sans-serif] text-[12px] leading-[normal] text-black ${compactPreview ? "p-0" : "mx-0 mt-3 mb-0 px-[16px] py-0 text-left"}`}
             >
               a living anthology of three-line poems, each translated into a portrait made of
               keyboard marks.
