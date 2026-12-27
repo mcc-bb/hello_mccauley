@@ -3,9 +3,9 @@ import video from "./watched-pot.mp4";
 
 export default function WatchedPot({ compactPreview = false }: { compactPreview?: boolean }) {
   return (
-    <div className={compactPreview ? "pl-[43px] pr-[50px]" : ""}>
+    <div className={compactPreview ? "min-w-0" : ""}>
       <article
-        className={compactPreview ? "mx-auto grid max-w-[560px] gap-[15px] pt-[28px] pb-5" : "mx-auto max-w-[367px] pb-[10px]"}
+        className={compactPreview ? "grid grid-cols-[minmax(0,1fr)] gap-[15px] pt-[28px] pb-5" : "mx-auto max-w-[367px] pb-[10px]"}
       >
         <h2
           className={`text-left font-['Fraunces:Light_Italic',sans-serif] font-light italic leading-[normal] text-[13px] text-black tracking-[0.09em] ${compactPreview ? "" : "px-[16px] py-[18px]"}`}

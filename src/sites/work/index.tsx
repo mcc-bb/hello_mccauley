@@ -414,7 +414,7 @@ function HorsesHaveFaces({ compactPreview = false }: { compactPreview?: boolean 
     <>
       {!compactPreview && projectTitle}
       <article
-        className={`grid ${compactPreview ? "w-[560px] max-w-full justify-self-center gap-[15px] pt-[28px] pb-5" : "mx-auto max-w-[480px] grid-cols-[minmax(0,1fr)] gap-x-5 gap-y-0 py-0"}`}
+        className={`grid ${compactPreview ? "min-w-0 grid-cols-[minmax(0,1fr)] content-start gap-[15px] pt-[28px] pb-5" : "mx-auto max-w-[480px] grid-cols-[minmax(0,1fr)] gap-x-5 gap-y-0 py-0"}`}
       >
         {compactPreview && projectTitle}
         <div
@@ -475,17 +475,18 @@ function WebAndInteractive({ compactPreview = false }: { compactPreview?: boolea
       >
         web &amp; interactive
       </h1>
-      <WatchedPot compactPreview={compactPreview} />
+      {!compactPreview && <WatchedPot />}
       {!compactPreview && projectTitle}
       <div
         className={
           compactPreview
-            ? "grid grid-cols-[minmax(0,1fr)] pl-[43px] pr-[50px]"
+            ? "grid grid-cols-[repeat(3,minmax(0,1fr))] gap-x-[32px] pl-[43px] pr-[50px]"
             : ""
         }
       >
+        {compactPreview && <WatchedPot compactPreview />}
         <article
-          className={`grid ${compactPreview ? "w-[560px] max-w-full justify-self-center gap-[15px] pt-[28px] pb-5" : "mx-auto max-w-[480px] grid-cols-[minmax(0,1fr)] gap-x-5 gap-y-0 py-0"}`}
+          className={`grid ${compactPreview ? "min-w-0 grid-cols-[minmax(0,1fr)] content-start gap-[15px] pt-[28px] pb-5" : "mx-auto max-w-[480px] grid-cols-[minmax(0,1fr)] gap-x-5 gap-y-0 py-0"}`}
         >
           {compactPreview && projectTitle}
           <div
