@@ -1,6 +1,6 @@
 import { useActiveBreakpoint } from "./breakpoint";
 import { NavLinks, SiteImage } from "../SiteControls";
-import HomeScribble from "../../../HomeScribble";
+import HomeScribble from "../../../HomeScribble2";
 const imgGreenButterfly1 = "/assets/2b90a19abf5de93eaecbc2949b51c0fb337517fc.png";
 const imgUntitled21 = "/assets/da934278f7e9e7153679731fa74ebaf412490c70.png";
 const imgBlueButterfly1 = "/assets/da6c72b52a0d40b21bb5962a3612c4d02a969944.png";
