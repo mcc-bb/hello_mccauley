@@ -1,5 +1,6 @@
 import AppleBookCarousel from "./AppleBookCarousel";
 import SusanKareCarousel from "../../../HelloSusanKareSpread3";
+import { WorkImage } from "../../../LargerView";
 
 import { useActiveBreakpoint } from "./breakpoint";
 import { NavLinks, PortfolioVideo, SiteImage, returnToTop } from "../SiteControls";
@@ -236,7 +237,7 @@ function Frame7Mobile() {
         data-node-id="132:762"
       >
         <div className="absolute inset-0 overflow-hidden pointer-events-none">
-          <SiteImage
+          <WorkImage
             alt="Queen, a collage of a crowned figure surrounded by butterflies"
             className="absolute h-[108.39%] left-0 max-w-none top-[-4.1%] w-[99.72%]"
             src={imgDressGirlButterfly1}
@@ -266,7 +267,7 @@ function Frame10Mobile() {
         data-name="home for summer 2 , i see the green flash 1"
         data-node-id="132:758"
       >
-        <SiteImage
+        <WorkImage
           alt="Home for the summer, I see the green flash"
           className="absolute inset-0 max-w-none object-cover pointer-events-none size-full"
           src={imgHomeForSummer2ISeeTheGreenFlash1}
@@ -295,7 +296,7 @@ function Frame27Mobile() {
         data-name="Screenshot 2026-11-10 at 1.24.52 AM 1"
         data-node-id="132:766"
       >
-        <SiteImage
+        <WorkImage
           alt="Phantom of the Opera silent film poster"
           className="absolute inset-0 max-w-none object-cover pointer-events-none size-full"
           src={imgScreenshot20261110At12452Am1}
@@ -325,7 +326,7 @@ function Frame8Mobile() {
         data-node-id="132:782"
       >
         <div className="absolute inset-0 overflow-hidden pointer-events-none">
-          <SiteImage
+          <WorkImage
             alt="Girls"
             className="absolute h-full left-[-0.03%] max-w-none top-[-0.02%] w-[104.35%]"
             src={imgMeAndSoffffff51}
@@ -386,7 +387,7 @@ function Frame9Mobile() {
         data-name="for annabel 1"
         data-node-id="132:811"
       >
-        <SiteImage
+        <WorkImage
           alt="For Annabel"
           className="absolute inset-0 max-w-none object-cover pointer-events-none size-full"
           src={imgForAnnabel1}
@@ -786,7 +787,7 @@ function Frame10Desktop() {
         data-name="home for summer 2 , i see the green flash 1"
         data-node-id="73:1231"
       >
-        <SiteImage
+        <WorkImage
           alt="Home for the summer, I see the green flash"
           className="absolute inset-0 max-w-none object-cover pointer-events-none size-full"
           src={imgHomeForSummer2ISeeTheGreenFlash1}
@@ -816,7 +817,7 @@ function Frame7Desktop() {
         data-node-id="60:1040"
       >
         <div className="absolute inset-0 overflow-hidden pointer-events-none">
-          <SiteImage
+          <WorkImage
             alt="Queen, a collage of a crowned figure surrounded by butterflies"
             className="absolute h-[108.39%] left-0 max-w-none top-[-4.1%] w-[99.72%]"
             src={imgDressGirlButterfly1}
@@ -846,7 +847,7 @@ function Frame27Desktop() {
         data-name="Screenshot 2026-11-10 at 1.24.52 AM 1"
         data-node-id="115:617"
       >
-        <SiteImage
+        <WorkImage
           alt="Phantom of the Opera silent film poster"
           className="absolute inset-0 max-w-none object-cover pointer-events-none size-full"
           src={imgScreenshot20261110At12452Am1}
@@ -876,7 +877,7 @@ function Frame8Desktop() {
         data-node-id="60:1054"
       >
         <div className="absolute inset-0 overflow-hidden pointer-events-none">
-          <SiteImage
+          <WorkImage
             alt="Girls"
             className="absolute h-full left-[-0.03%] max-w-none top-[-0.02%] w-[104.35%]"
             src={imgMeAndSoffffff51}
@@ -906,7 +907,7 @@ function Frame9Desktop() {
         data-name="for annabel 1"
         data-node-id="63:1066"
       >
-        <SiteImage
+        <WorkImage
           alt="For Annabel"
           className="absolute inset-0 max-w-none object-cover pointer-events-none size-full"
           src={imgForAnnabel1}

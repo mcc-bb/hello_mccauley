@@ -1,5 +1,6 @@
 import { useRef, useState } from "react";
 import type { KeyboardEvent, PointerEvent } from "react";
+import { LargerView } from "../../../LargerView";
 
 type Props = {
   cover?: string;
@@ -31,6 +32,7 @@ export default function AppleBookCarousel({
     },
   ];
   const [index, setIndex] = useState(0);
+  const [larger, setLarger] = useState(false);
   const startX = useRef<number | null>(null);
   const swiped = useRef(false);
 
@@ -58,7 +60,7 @@ export default function AppleBookCarousel({
   };
   const onImageClick = () => {
     if (swiped.current) swiped.current = false;
-    else go(1);
+    else setLarger(true);
   };
 
   const arrow =
@@ -82,12 +84,13 @@ export default function AppleBookCarousel({
 
       <button
         type="button"
-        aria-label="Show next picture"
+        aria-label="Open larger view"
+        aria-haspopup="dialog"
         onClick={onImageClick}
         onPointerDown={onPointerDown}
         onPointerUp={onPointerUp}
         onPointerCancel={() => (startX.current = null)}
-        className="relative block aspect-[7/5] w-full cursor-pointer touch-pan-y select-none overflow-hidden bg-[#9a7f62]"
+        className="relative block aspect-[7/5] w-full cursor-zoom-in touch-pan-y select-none overflow-hidden bg-[#9a7f62]"
       >
         {slides.map((slide, i) => (
           <img
@@ -122,6 +125,10 @@ export default function AppleBookCarousel({
           </button>
         </div>
       </div>
+
+      {larger && (
+        <LargerView title={title} pictures={slides} index={index} onStep={go} onClose={() => setLarger(false)} />
+      )}
     </div>
   );
 }
