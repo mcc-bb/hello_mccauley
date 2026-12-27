@@ -1,6 +1,7 @@
 import AppleBookCarousel from "./AppleBookCarousel";
 import SusanKareCarousel from "../../../HelloSusanKareSpread3";
 import { WorkImage } from "../../../LargerView";
+import WatchedPot from "../../../WatchedPot";
 
 import { useActiveBreakpoint } from "./breakpoint";
 import { NavLinks, PortfolioVideo, SiteImage, returnToTop } from "../SiteControls";
@@ -473,6 +474,7 @@ function WebAndInteractive({ compactPreview = false }: { compactPreview?: boolea
       >
         web &amp; interactive
       </h1>
+      <WatchedPot compactPreview={compactPreview} />
       {!compactPreview && projectTitle}
       <div
         className={
