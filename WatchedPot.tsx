@@ -38,10 +38,8 @@ export default function WatchedPot({ compactPreview = false }: { compactPreview?
         <div
           className={`font-['DM_Mono:Light',sans-serif] text-[12px] leading-[normal] text-black ${compactPreview ? "" : "mt-3"}`}
         >
-          <p>2026 {"//"} interactive animation (p5.js, webcam)</p>
-          <p className="mt-3">
-            a pot that boils over into vines, flowers and squares, but only while no one is watching. it uses your
-            webcam to tell.
+          <p>
+            an interactive animation of a pot that boils over into vines, flowers and squares when no one is watching.
           </p>
           <a
             href="https://editor.p5js.org/mcc_bb/full/L6pHmoXY9"
