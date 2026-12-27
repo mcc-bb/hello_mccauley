@@ -1,11 +1,12 @@
 import { useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
-import type { KeyboardEvent, PointerEvent } from "react";
-import { SiteImage } from "./src/sites/SiteControls";
+import type { ComponentProps, KeyboardEvent, PointerEvent, ReactNode } from "react";
+import { PortfolioVideo, SiteImage } from "./src/sites/SiteControls";
 
 type ViewProps = {
   title: string;
-  pictures: { src: string; alt: string }[];
+  pictures?: { src: string; alt: string }[];
+  children?: ReactNode;
   index?: number;
   onStep?: (step: number) => void;
   onClose: () => void;
@@ -13,7 +14,8 @@ type ViewProps = {
 
 // Shows a work over the whole window. Work with several pictures passes onStep,
 // so a click or swipe moves to another picture. With one picture, a click closes the view.
-export function LargerView({ title, pictures, index = 0, onStep, onClose }: ViewProps) {
+// A video goes in as children, so its own controls get the clicks.
+export function LargerView({ title, pictures = [], children, index = 0, onStep, onClose }: ViewProps) {
   const dialog = useRef<HTMLDivElement>(null);
   const startX = useRef<number | null>(null);
   const swiped = useRef(false);
@@ -37,8 +39,8 @@ export function LargerView({ title, pictures, index = 0, onStep, onClose }: View
     else if (e.key === "ArrowLeft" && onStep) onStep(-1);
     else if (e.key === "Tab") {
       // Keeps the Tab key inside the view.
-      const buttons = Array.from(dialog.current?.querySelectorAll("button") ?? []);
-      const at = buttons.indexOf(document.activeElement as HTMLButtonElement);
+      const buttons = Array.from(dialog.current?.querySelectorAll<HTMLElement>("button, video") ?? []);
+      const at = buttons.indexOf(document.activeElement as HTMLElement);
       const next = e.shiftKey ? (at <= 0 ? buttons.length - 1 : at - 1) : (at + 1) % buttons.length;
       buttons[next]?.focus();
     } else return;
@@ -82,28 +84,32 @@ export function LargerView({ title, pictures, index = 0, onStep, onClose }: View
           close
         </button>
       </div>
-      <button
-        type="button"
-        aria-label={onStep ? "Show next picture" : "Close larger view"}
-        onClick={onPictureClick}
-        onPointerDown={onPointerDown}
-        onPointerUp={onPointerUp}
-        onPointerCancel={() => (startX.current = null)}
-        className={`relative mx-[12px] min-h-0 flex-1 touch-pan-y touch-pinch-zoom select-none ${onStep ? "cursor-pointer" : "cursor-zoom-out"}`}
-      >
-        {pictures.map((picture, i) => (
-          <img
-            key={i}
-            src={picture.src}
-            alt={picture.alt}
-            aria-hidden={i !== index}
-            draggable={false}
-            className={`absolute inset-0 size-full object-contain transition-opacity duration-300 motion-reduce:transition-none ${
-              i === index ? "opacity-100" : "opacity-0"
-            }`}
-          />
-        ))}
-      </button>
+      {children ? (
+        <div className="relative mx-[12px] min-h-0 flex-1">{children}</div>
+      ) : (
+        <button
+          type="button"
+          aria-label={onStep ? "Show next picture" : "Close larger view"}
+          onClick={onPictureClick}
+          onPointerDown={onPointerDown}
+          onPointerUp={onPointerUp}
+          onPointerCancel={() => (startX.current = null)}
+          className={`relative mx-[12px] min-h-0 flex-1 touch-pan-y touch-pinch-zoom select-none ${onStep ? "cursor-pointer" : "cursor-zoom-out"}`}
+        >
+          {pictures.map((picture, i) => (
+            <img
+              key={i}
+              src={picture.src}
+              alt={picture.alt}
+              aria-hidden={i !== index}
+              draggable={false}
+              className={`absolute inset-0 size-full object-contain transition-opacity duration-300 motion-reduce:transition-none ${
+                i === index ? "opacity-100" : "opacity-0"
+              }`}
+            />
+          ))}
+        </button>
+      )}
       <div className="flex h-[44px] shrink-0 items-center justify-center mb-[env(safe-area-inset-bottom)]">
         {onStep && (
           <>
@@ -139,5 +145,39 @@ export function WorkImage({ alt, className, src }: { alt: string; className: str
       />
       {open && <LargerView title={alt} pictures={[{ src, alt }]} onClose={() => setOpen(false)} />}
     </>
+  );
+}
+
+// A silent looping video on the page that opens the larger view, with controls and sound, when clicked.
+export function WorkVideo({ className, ...video }: ComponentProps<typeof PortfolioVideo>) {
+  const frame = useRef<HTMLDivElement>(null);
+  const [openAt, setOpenAt] = useState<number | null>(null);
+  const open = openAt !== null;
+  return (
+    <div ref={frame} className={`relative ${className}`}>
+      <PortfolioVideo {...video} className="size-full" controls={false} paused={open} />
+      <button
+        type="button"
+        aria-label={`Open larger view: ${video.title}`}
+        aria-haspopup="dialog"
+        onClick={() => setOpenAt(frame.current?.querySelector("video")?.currentTime ?? 0)}
+        className="absolute inset-0 cursor-zoom-in focus-visible:-outline-offset-2"
+      />
+      {open && (
+        <LargerView title={video.title} onClose={() => setOpenAt(null)}>
+          <video
+            src={video.src}
+            aria-label={video.title}
+            onLoadedMetadata={(e) => (e.currentTarget.currentTime = openAt)}
+            autoPlay
+            loop
+            muted
+            playsInline
+            controls
+            className="absolute inset-0 m-auto max-h-full max-w-full"
+          />
+        </LargerView>
+      )}
+    </div>
   );
 }

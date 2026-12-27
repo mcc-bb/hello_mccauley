@@ -56,11 +56,14 @@ function subscribeToMotion(onChange: () => void) {
   return () => preference.removeEventListener('change', onChange)
 }
 
-export function PortfolioVideo({ className, fit = 'cover', name, nodeId, src, title }: {
+// With controls off, the video is a silent loop that plays while it's on screen.
+export function PortfolioVideo({ className, controls = true, fit = 'cover', name, nodeId, paused = false, src, title }: {
   className: string
+  controls?: boolean
   fit?: 'cover' | 'fill'
   name: string
   nodeId: string
+  paused?: boolean
   src: string
   title: string
 }) {
@@ -69,8 +72,30 @@ export function PortfolioVideo({ className, fit = 'cover', name, nodeId, src, ti
   const reduceMotion = useSyncExternalStore(subscribeToMotion, () => window.matchMedia(motionQuery).matches, () => false)
 
   useEffect(() => {
-    if (reduceMotion) video.current?.pause()
-  }, [reduceMotion])
+    const player = video.current
+    if (!player) return
+    if (reduceMotion || paused) {
+      player.pause()
+      return
+    }
+    if (controls) return
+    let onScreen = false
+    const play = () => {
+      if (onScreen && player.paused) player.play().catch(() => {})
+    }
+    const observer = new IntersectionObserver(([entry]) => {
+      onScreen = entry.isIntersecting
+      if (onScreen) play()
+      else player.pause()
+    })
+    observer.observe(player)
+    // iPhones in Low Power Mode block autoplay until the page is touched.
+    document.addEventListener('touchend', play)
+    return () => {
+      observer.disconnect()
+      document.removeEventListener('touchend', play)
+    }
+  }, [controls, failed, paused, reduceMotion])
 
   return failed ? <UnavailableVideo className={className} name={name} nodeId={nodeId} /> : (
     <div className={className} data-name={name} data-node-id={nodeId}>
@@ -83,7 +108,7 @@ export function PortfolioVideo({ className, fit = 'cover', name, nodeId, src, ti
         loop
         muted
         playsInline
-        controls
+        controls={controls}
         preload="metadata"
         onError={() => setFailed(true)}
       />

@@ -1,7 +1,9 @@
+import { WorkVideo } from "./LargerView";
 import { PortfolioVideo } from "./src/sites/SiteControls";
 import video from "./watched-pot.mp4";
 
 export default function WatchedPot({ compactPreview = false }: { compactPreview?: boolean }) {
+  const Video = compactPreview ? PortfolioVideo : WorkVideo;
   return (
     <div className={compactPreview ? "min-w-0" : ""}>
       <article
@@ -25,7 +27,7 @@ export default function WatchedPot({ compactPreview = false }: { compactPreview?
               <span className="size-1.5 rounded-full bg-current" />
             </span>
           </div>
-          <PortfolioVideo
+          <Video
             src={video}
             title="A pot sits still while it is observed. Once it is unobserved, vines, flowers and colored squares grow out of it."
             className="aspect-[1600/998] w-full"

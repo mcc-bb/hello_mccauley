@@ -1,6 +1,6 @@
 import AppleBookCarousel from "./AppleBookCarousel";
 import SusanKareCarousel from "../../../HelloSusanKareSpread3";
-import { WorkImage } from "../../../LargerView";
+import { WorkImage, WorkVideo } from "../../../LargerView";
 import WatchedPot from "../../../WatchedPot";
 
 import { useActiveBreakpoint } from "./breakpoint";
@@ -159,7 +159,7 @@ function DuckTypeMobile() {
       >
         duck type animation
       </p>
-      <PortfolioVideo
+      <WorkVideo
         {...portfolioVideos.duck}
         className="aspect-[4/3] w-full"
         name="water-duck-web 1"
@@ -183,7 +183,7 @@ function Frame6Mobile() {
       >
         sesamee
       </p>
-      <PortfolioVideo
+      <WorkVideo
         {...portfolioVideos.sesamee}
         fit="fill"
         className="aspect-[320/213] relative shrink-0 w-full bg-white"
@@ -208,7 +208,7 @@ function Frame32Mobile() {
       >
         the tomato girls
       </p>
-      <PortfolioVideo
+      <WorkVideo
         {...portfolioVideos.tomatoGirls}
         fit="fill"
         className="aspect-[320/213] relative shrink-0 w-full"
