@@ -5,7 +5,7 @@ export default function WatchedPot({ compactPreview = false }: { compactPreview?
   return (
     <div className={compactPreview ? "pl-[43px] pr-[50px]" : ""}>
       <article
-        className={compactPreview ? "mx-auto grid w-[min(100%,calc(50%+440.5px))] max-w-[1160px] gap-[15px] pt-[28px] pb-5" : "mx-auto max-w-[367px] pb-[10px]"}
+        className={compactPreview ? "mx-auto grid max-w-[560px] gap-[15px] pt-[28px] pb-5" : "mx-auto max-w-[367px] pb-[10px]"}
       >
         <h2
           className={`text-left font-['Fraunces:Light_Italic',sans-serif] font-light italic leading-[normal] text-[13px] text-black tracking-[0.09em] ${compactPreview ? "" : "px-[16px] py-[18px]"}`}
