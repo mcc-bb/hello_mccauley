@@ -23,6 +23,7 @@ react(),
       tailwindcss(),
       figmaSiteConfiguration(siteConfiguration),
       aboutPageEntries(),
+      absoluteSocialImage(),
       figmaPublicDirSync(),
       figmaErrorOverlayReplay(),
       figmaMissedUpdateReload(),
@@ -52,6 +53,21 @@ react(),
     },
   }
 })
+
+// Link previews need the social image's full web address, not a relative path.
+function absoluteSocialImage(): Plugin {
+  return {
+    name: 'absolute-social-image',
+    apply: 'build',
+    transformIndexHtml: {
+      order: 'post',
+      handler: (html) =>
+        process.env.FIGMA_PUBLIC_URL
+          ? html
+          : html.replace(/image" content="(?!http)/g, 'image" content="https://hellomccauley.com'),
+    },
+  }
+}
 
 function aboutPageEntries(): Plugin {
   return {

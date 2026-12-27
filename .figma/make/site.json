@@ -1,8 +1,14 @@
 {
   "title": "hello mccauley",
-  "description": "Recreates the website from an archived site package, providing visitors with a faithful, accessible browsing experience.",
+  "description": "my portfolio website",
   "robots": {
     "index": false
+  },
+  "icons": {
+    "icon": "/.figma/make/favicon.png"
+  },
+  "openGraph": {
+    "image": "/.figma/make/social-image.png"
   },
   "accessibility": {
     "addBypassLinks": false,
