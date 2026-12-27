@@ -210,8 +210,7 @@ function Frame32Mobile() {
       </p>
       <WorkVideo
         {...portfolioVideos.tomatoGirls}
-        fit="fill"
-        className="aspect-[320/213] relative shrink-0 w-full"
+        className="aspect-[4/3] relative shrink-0 w-full"
         name="sesamee_timepiece_web_v2 1"
         nodeId="176:51"
       />
@@ -763,8 +762,7 @@ function Frame32Desktop() {
       </p>
       <PortfolioVideo
         {...portfolioVideos.tomatoGirls}
-        fit="fill"
-        className="aspect-[557/366] relative shrink-0 w-[557px]"
+        className="aspect-[4/3] relative shrink-0 w-[557px]"
         name="sesamee_timepiece_web_v2 1"
         nodeId="176:47"
       />
